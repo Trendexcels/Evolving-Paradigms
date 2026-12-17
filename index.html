@@ -1,0 +1,1542 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<footer style="text-align: center; margin-top: 3.5rem; padding-top: 2rem; border-top: 1px solid rgba(245, 201, 107, 0.25); color: #cfd4e2; font-size: 0.92rem;">
+  <p>Staying focused on what truly matters rather than chasing outside metrics.</p>
+  <p style="margin-top: 0.45rem; color: #94a3b8;">#InnerGrit #QuietWork #BeyondMetrics #StayGrounded</p>
+  <p style="margin-top: 0.75rem; color: #f5c96b; font-weight: 600;">&copy; 2026 Lifexcels / Vashi Chandi &bull; &#128220; Verbatim Original Archive by @Lifexcels / Vashi Chandi</p>
+</footer>
+
+<body>
+  <div class="container">
+    <!-- Master English Anchor -->
+    <section class="hero">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.75rem;">
+        <span class="badge" style="margin-bottom:0;">Principal English Anchor</span>
+        <button class="copy-btn" onclick="copyMaster(this)">Copy English</button>
+      </div>
+      <h1>101 Languages &amp; Dialects</h1>
+      <div class="anchor-lines" id="masterText">
+        <p>So you know what I am doing... who is the one doing it? 🔍</p>
+        <p>To show the world what I am doing... who is the one doing it? 🌍</p>
+        <p>Who is who, how much, where are they—just sitting and looking over there? 👀</p>
+        <p>How do I hold myself to the real core? ⚓</p>
+        <p>📌 Stop watching the crowd. Their pace is not your path.</p>
+        <p>🔥 Trust your own work. What you build in silence is what is real.</p>
+        <p>⚓ Stand firm. Character and persistence weigh more than any numbers.</p>
+      </div>
+      <p class="anchor-core">—staying focused on what truly matters rather than chasing outside metrics.</p>
+      <p class="hashtags">#InnerGrit #QuietWork #BeyondMetrics #StayGrounded</p>
+    </section>
+
+    <!-- Sticky Search & A-Z Filter -->
+    <div class="controls">
+      <div class="search-row">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search by language or dialect (e.g., Cantonese, Mandarin, Russian, Zulu)..."
+          aria-label="Search languages"
+        />
+        <span class="count-pill" id="countDisplay">Showing all languages</span>
+      </div>
+      <div class="az-bar" id="azBar"></div>
+    </div>
+
+    <!-- Language Cards Grid -->
+    <main class="grid" id="cardsGrid"></main>
+    <div class="empty-state" id="emptyState">
+      No matching language found. Try another spelling or click "All" above.
+    </div>
+
+    <footer>
+      <p>Staying focused on what truly matters rather than chasing outside metrics.</p>
+      <p style="margin-top:0.35rem;">#InnerGrit #QuietWork #BeyondMetrics #StayGrounded</p>
+    </footer>
+  </div>
+
+  <script>
+    const translations = [
+      {
+        lang: "🇿🇦 Afrikaans",
+        lines: [
+          "Sodat jy weet wat ek doen... wie is dit wat dit doen? 🔍",
+          "Om vir die wêreld te wys wat ek doen... wie is dit wat dit doen? 🌍",
+          "Wie wie, hoeveel, waar is hulle—net daarheen bly kyk? 👀",
+          "Hoe hou ek myself vas aan die ware kern? ⚓",
+          "📌 Hou op om na die skare te kyk. Hulle pas is nie jou pad nie.",
+          "🔥 Vertrou op jou eie moeite. Wat jy in stilte bou, is die waarheid.",
+          "⚓ Staan vas. Karakter en deursettingsvermoë weeg swaarder as enige syfers."
+        ]
+      },
+      {
+        lang: "🇦🇱 Albanian",
+        lines: [
+          "Që ti ta dish se çfarë po bëj... kush është ai që po e bën? 🔍",
+          "Që t'i tregoj botës se çfarë po bëj... kush është ai që po e bën? 🌍",
+          "Kush kush, sa, ku janë—thjesht të shikosh nga ajo anë? 👀",
+          "Si ta mbaj veten të lidhur pas thelbit të vërtë? ⚓",
+          "📌 Ndalo së pari turmën. Ritmi i tyre nuk është rruga jote.",
+          "🔥 Beso në mundin tënd. Ajo që ndërton në heshtje është e vërteta.",
+          "⚓ Qëndro i palëkundur. Karakteri dhe këmbëngulja peshojnë më shumë se çdo shifër."
+        ]
+      },
+      {
+        lang: "🇪🇹 Amharic",
+        lines: [
+          "Ante enditawk min eyaderegu new... yemiyadergew man new? 🔍",
+          "Le'alem lemasayet min eyaderegu new... yemiyadergew man new? 🌍",
+          "Man man, min yahel, yet dersewal—bicha wedeziya me'ayet? 👀",
+          "Be'ewnetegnaw guday lay rasen endet adirige liyaz? ⚓",
+          "📌 Hizbun me'ayet akim. Ye'enesu fitnet ye'ante menged aydelem.",
+          "🔥 Be'rasih lifat temamen. Manim sayayeh yemitiseraw neger ewnet new.",
+          "⚓ Tseniteh kum. Siba'ena tsinat kemanim kutir yibelitalu."
+        ]
+      },
+      {
+        lang: "🇦🇪 Arabic",
+        lines: [
+          "Ashan te'raf ana ba'mel eih... meen elli biya'mel keda? 🔍",
+          "Ashan awarri el-alam ana ba'mel eih... meen elli biya'mel keda? 🌍",
+          "Meen meen, add eih, wasalo fein—bas nefdal neboss henak? 👀",
+          "Ezzay amsek nafsi fi aslal mawdoo'? ⚓",
+          "📌 Matbossesh lel-zahma. Sor'ethom mesh taree'ak.",
+          "🔥 Etsiq fi ta'abak. Elli betebneeh fi el-hodo' howa el-ha'ee'a.",
+
+Use code with caution.
+"⚓ Khalleek sabet. El-mabda' wel-estemrar akbar men ay arqam."
+]
+},
+{
+lang: "🇦🇲 Armenian",
+lines: [
+"Vor du imanas te inch em anum... ov e ayn mard@ ov da anum e? 🔍",
+"Vor ashkharhin cuyc tam te inch em anum... ov e ayn mard@ ov da anum e? 🌍",
+"Ov ov, inchqan, ur en hasel—ughghaki ayntegh nayel? 👀",
+"Inchpes pahem indz irakan eutyan vra? ⚓",
+"📌 Dadarir nayel ambokhin. Nranc temp@ qo tchanaparh@ che.",
+"🔥 Vstahir qo ashkhatanqin. Ayn inch karucum es lrutyan mej, da e irakan@.",
+"⚓ Kangir amur. Bnavorutyunn u hamarutyun@ aveli shat en kshrum qan cankacac tiv."
+]
+},
+{
+lang: "🇮🇳 Assamese",
+lines: [
+"Tumak jonaboloi moi ki kori asu... korise nu kune? 🔍",
+"Prithibik dekhuaboloi moi ki kori asu... korise nu kune? 🌍",
+"Kun kun, kiman, kot ase—mathu xei phale sai thaka? 👀",
+"Asol kothat nijoke kenekoi dhori rakhim? ⚓",
+"📌 Bhiror phale nasaba. Xihotor goti tumar baat nohoy.",
+"🔥 Nijor porishromot bishwas rakha. Kuneu nadekha somoyot tumi ki gohisa, xeituye xosa.",
+"⚓ Thiyo hoi thaka. Xahox aru dhoirjyo jikunu hisapotkoi dangor."
+]
+},
+{
+lang: "🇦🇿 Azerbaijani",
+lines: [
+"Sən biləsən deyə mən nə edirəm... bunu edən kimdir? 🔍",
+"Dünyaya göstərmək üçün mən nə edirəm... bunu edən kimdir? 🌍",
+"Kim kim, nə qədər, haradadır—sadəcə ora baxıb durmaq? 👀",
+"Özümü əsl mahiyyətdə necə möhkəm saxlayım? ⚓",
+"📌 Kütləyə baxmağı dayandır. Onların sürəti sənin yolun deyil.",
+"🔥 Öz zəhmətinə güvən. Heç kim baxmayanda nə qurursansa, həqiqət odur.",
+"⚓ Möhkəm dayan. Xarakter və əzm istənilən rəqəmdən daha ağırdır."
+]
+},
+{
+lang: "🇪🇸 Basque (Euskara)",
+lines: [
+"Nik zer egiten dudan jakin dezazun... nor da egiten duena? 🔍",
+"Munduak nik zer egiten dudan ikus dezan... nor da egiten duena? 🌍",
+"Nor nor, zenbat, non dauden—hara begira egotea besterik ez? 👀",
+"Nola eutsi neure buruari benetako muinean? ⚓",
+"📌 Utzi jendetzari begiratzeari. Haien erritmoa ez da zure bidea.",
+"🔥 Konfiantza izan zure ahaleginean. Isiltasunean eraikitzen duzuna da benetakoa.",
+"⚓ Eutsi tinko. Izaerak eta iraunkortasunak edozein zenbakik baino gehiago pisatzen dute."
+]
+},
+{
+lang: "🇩🇪 Bavarian (Boarisch)",
+lines: [
+"Damid du woaßt wos i doa... wer is des der des mocht? 🔍",
+"Um da Wöd zum zoagn wos i doa... wer is des der des mocht? 🌍",
+"Wer wer, wia vui, wo san's—oafach nua dohi schaun? 👀",
+"Wia hoid i mi am eigentlichen Kern fest? ⚓",
+"📌 Hear auf auf d'Massn zum schaun. Eana Tempo is ned dei Weg.",
+"🔥 Vertrau auf dei eigene Orbat. Wos d' in da Ruah aufbaust, des zöht.",
+"⚓ Bleib fest steh. Charakter und Ausdauer wiegn mehr ois jede Zoi."
+]
+},
+{
+lang: "🇮🇳 Bengali",
+lines: [
+"Tomake jananor jonno ami ki korchi... korche ta ke? 🔍",
+"Prithibike dekhanor jonno ami ki korchi... korche ta ke? 🌍",
+"Ke ke, koto, kothay ache—shudhu shetai okhane takiye dekha? 👀",
+"Asol bishoyer upor nijeke kivabe dhore rakhbo? ⚓",
+"📌 Bhirer dike takiyo na. Tader goti tomar poth noy.",
+"🔥 Nijer porishrome bishwas rakho. Keu jokhon dekhche na, tokhon tumi ki gorcho shetai asol.",
+"⚓ Shokto hoye darao. Sahosh ar dhairyoi jekono hishaber cheye boro."
+]
+},
+{
+lang: "🇮🇳 Bhojpuri",
+lines: [
+"Tohra pata chale hum ka karat bani... kare wala ke ba? 🔍",
+"Duniya ke dekhawe khatir hum ka karat bani... kare wala ke ba? 🌍",
+"Ke ke, ketna, kaha pahunchal ba—bas ohi or takat rahal ja? 👀",
+"Asali baat par apna ke kaise pakad ke rakhi? ⚓",
+"📌 Bheed or mat tak. Unkar raftaar tohar raasta naikhe.",
+"🔥 Apna mehnat par bharosa rakh. Jab kehu naikhe dekhat, tab tu ka banawat bara, uhe sach ba.",
+"⚓ Majboot khada rah. Himmat au lagan kono ginti se bad hola."
+]
+},
+{
+lang: "🇧🇦 Bosnian",
+lines: [
+"Da bi ti znao šta radim... ko je taj koji to radi? 🔍",
+"Da bih pokazao svijetu šta radim... ko je taj koji to radi? 🌍",
+"Ko ko, koliko, gdje su—samo gledati tamo? 👀",
+"Kako da se zadržim na samoj suštini? ⚓",
+"📌 Prestani gledati u gomilu. Njihov tempo nije tvoj put.",
+"🔥 Vjeruj u vlastiti trud. Ono što gradiš u tišini je ono što je stvarno.",
+"⚓ Stoj čvrsto. Karakter i istrajnost teže više od bilo kojih brojki."
+]
+},
+{
+lang: "🇧🇬 Bulgarian",
+lines: [
+"Za da znaesh kakvo pravya... koy e tozi, koyto go pravi? 🔍",
+"Za da pokazha na sveta kakvo pravya... koy e tozi, koyto go pravi? 🌍",
+"Koy koy, kolko, kade sa—prosto da gledam natam? 👀",
+"Kak da se zadarzha za samata sashtnost? ⚓",
+"📌 Spri da gledash talpata. Tyakhnoto tempo ne e tvoyat pat.",
+"🔥 Vyarvay v sobstveniya si trud. Tova, koeto gradish v tishina, e istinskoto.",
+"⚓ Stoy tvardo. Kharakterat i uporitostta tezhat poveche ot vsyakakvi tsifri."
+]
+},
+{
+lang: "🇲🇲 Burmese",
+lines: [
+"Min thi chin loh ngar bar lote nay lae... lote nay tar bae thu lae? 🔍",
+"Kabar ko pya chin loh ngar bar lote nay lae... lote nay tar bae thu lae? 🌍",
+"Bae thu bae thu, bae lout, bae mar shi nay lae—ae dar ko bae kyi nay mhar lar? 👀",
+"A-yinn a-myit a-hnit-thar paw mar ko-ko-ko bae lo htein htar ma lae? ⚓",
+"📌 Lu-oat gyi ko kyi tar yat lite top. Thu doh yate a-myan hnone ka min yate lan ma hote buu.",
+"🔥 Ko yate kyo-sar-hmu ko yone kyi par. Bae thu mha ma kyi nay chain mhar min ti-sauk tar ka a-hman tarar bae.",
+"⚓ Khine-mar swar yat ti par. Seik-dat nae zwe-lun-la ka bae ganan a-yay-a-twet htet ma-so a-lay-chain poy see par tae."
+]
+},
+{
+lang: "🇭🇰 Cantonese (粵語)",
+lines: [
+"為你知我做緊乜嘢⋯⋯做緊嘅係邊個？ 🔍",
+"為世界睇我做緊乜嘢⋯⋯做緊嘅係邊個？ 🌍",
+"邊個邊個、幾多、喺邊度——成日望住嗰度？ 👀",
+"點樣先可以揸緊個重點？ ⚓",
+"📌 唔好再望人哋。佢哋嘅抱負唔係你嘅路。",
+"🔥 信自己嘅努力。冇人睇住嘅時候你做嘅嘢先係真。",
+"⚓ 企穩個心。毅力同真心永遠大過數字。"
+]
+},
+{
+lang: "🇭🇰 Cantonese (Jyutping)",
+lines: [
+"Wai nei zi ngo zou gan mat je... zou gan ge hai bin go? 🔍",
+"Wai sai gaai tai ngo zou gan mat je... zou gan ge hai bin go? 🌍",
+"Bin go bin go, gei do, hai bin dou—seng yat mong zyu go dou? 👀",
+"Dim joeng sin ho ji zaa gan go zung dim? ⚓",
+"📌 M hou zoi mong jan dei. Keoi dei ge pou fuk m hai nei ge lou.",
+"🔥 Seon zi gei ge nou lik. Mou jan tai zyu ge si hau nei zou ge je sin hai zan.",
+"⚓ Kei wan go sam. Ngaai lik tung zan sam wing jyun daai gwo so zi."
+]
+},
+{
+lang: "🇪🇸 Catalan (Català)",
+lines: [
+"Perquè sàpigues què estic fent... qui és el que ho fa? 🔍",
+"Per mostrar al món què estic fent... qui és el que ho fa? 🌍",
+"Qui qui, quant, on són—només quedar-se mirant cap allà? 👀",
+"Com em mantinc ferm en el que realment importa? ⚓",
+"📌 Deixa de mirar la multitud. El seu ritme no és el teu camí.",
+"🔥 Confia en el teu esforç. El que construeixes en silenci és el que és real.",
+"⚓ Mantén-te ferm. El caràcter i la constància pesen més que qualsevol xifra."
+]
+},
+{
+lang: "🇵🇭 Cebuano (Bisaya)",
+lines: [
+"Aron makahibalo ka sa akong gibuhat... kinsa man ang nagbuhat niini? 🔍",
+"Aron ipakita sa kalibutan ang akong gibuhat... kinsa man ang nagbuhat niini? 🌍",
+"Kinsa-kinsa, pila, asa na sila—magtan-aw na lang ba didto? 👀",
+"Unsaon nako pagkupot ang akong kaugalingon sa tinuod nga unod? ⚓",
+"📌 Hunonga ang pagtan-aw sa panon. Ang ilang dagan dili imong dalan.",
+"🔥 Salig sa imong kaugalingong paningkamot. Ang imong gitukod sa kahilom mao ang tinuod.",
+"⚓ Barog nga lig-on. Ang kinaiya ug paglahutay mas bug-at pa kaysa bisan unsang numero."
+]
+},
+{
+lang: "🇮🇳 Chhattisgarhi",
+lines: [
+"Tola pata chale main ka karat hawon... kare wala kon he? 🔍",
+"Duniya la dekhae bar main ka karat hawon... kare wala kon he? 🌍",
+"Kon kon, katka, kahan pahunche hen—bas ohi kati takat rahina? 👀",
+"Asli baat ma apan aap la kaise pakad ke rakhon? ⚓",
+"📌 Bheed kati jhan dekh. Onkhar raftaar tor rasta nohe.",
+"🔥 Apan mehnat ma bharosa rakh. Jab kono nahi dekhay, tab tain ka banathas, ohi sach he.",
+"⚓ Majboot khada rah. Himmat au lagan kono ginti le bade hothe."
+]
+},
+{
+lang: "🇭🇷 Croatian",
+lines: [
+"Da bi ti znao što radim... tko je taj koji to radi? 🔍",
+"Da bih pokazao svijetu što radim... tko je taj koji to radi? 🌍",
+"Tko tko, koliko, gdje su—samo gledati tamo? 👀",
+<footer style="text-align: center; margin-top: 3.5rem; padding-top: 2rem; border-top: 1px solid rgba(245, 201, 107, 0.25); color: #cfd4e2; font-size: 0.92rem;">
+  <p>Staying focused on what truly matters rather than chasing outside metrics.</p>
+  <p style="margin-top: 0.45rem; color: #94a3b8;">#InnerGrit #QuietWork #BeyondMetrics #StayGrounded</p>
+  <p style="margin-top: 0.75rem; color: #f5c96b; font-weight: 600;">&copy; 2026 Lifexcels / Vashi Chandi &bull; &#128220; Verbatim Original Archive by @Lifexcels / Vashi Chandi</p>
+</footer>
+	
+]
+},
+{
+lang: "🇨🇿 Czech",
+lines: [
+"Abys věděl co dělám... kdo je ten kdo to dělá? 🔍",
+"Abych ukázal světu co dělám... kdo je ten kdo to dělá? 🌍",
+"Kdo kdo, kolik, kde jsou—jen se tam pořád dívat? 👀",
+"Jak se udržet u samotné podstaty věci? ⚓",
+"📌 Přestaň se dívat na dav. Jejich tempo není tvoje cesta.",
+"🔥 Věř vlastnímu úsilí. To, co buduješ v tichu, je skutečné.",
+"⚓ Stůj pevně. Charakter a vytrvalost váží víc než jakákoli čísla."
+]
+},
+{
+lang: "🇩🇰 Danish",
+lines: [
+"Så du ved hvad jeg laver... hvem er det der gør det? 🔍",
+"For at vise verden hvad jeg laver... hvem er det der gør det? 🌍",
+"Hvem hvem, hvor meget, hvor er de—bare sidde og kigge derhen? 👀",
+"Hvordan holder jeg fast i selve sagen? ⚓",
+"📌 Stop med at kigge på mængden. Deres tempo er ikke din vej.",
+"🔥 Stol på din egen indsats. Det du bygger i stilhed, er det der tæller.",
+"⚓ Stå fast. Karakter og udholdenhed vejer tungere end nogen tal."
+]
+},
+{
+lang: "🇮🇳 Dogri",
+lines: [
+"Tugi pata lagge main ke karda aan... karne aala kaun ae? 🔍",
+"Duniya gi dikhaane aaste main ke karda aan... karne aala kaun ae? 🌍",
+"Kaun kaun, kinna, kuthe pujje ne—bas ohi uthe dekhde rehna? 👀",
+"Asli gall par apne aap gi kiyan pakdi ye rakhna? ⚓",
+"📌 Bheed aale paase mat dekh. Undi raftaar tera rasta neyi ae.",
+"🔥 Apni mehnat par bharosa rakh. Jadon koi neyi dekhda, tadon tu ke banaanda aen, ohi sach ae.",
+"⚓ Mazboot khada reh. Himmat te lagan kise bi ginti sha badde hunde ne."
+]
+},
+{
+lang: "🇳🇱 Dutch",
+lines: [
+"Zodat jij weet wat ik aan het doen ben... wie is het die dat doet? 🔍",
+"Om de wereld te laten zien wat ik aan het doen ben... wie is het die dat doet? 🌍",
+"Wie wie, hoeveel, waar zijn ze—gewoon daar naar blijven staren? 👀",
+"Hoe houd ik mezelf vast aan de echte kern? ⚓",
+"📌 Stop met kijken naar de menigte. Hun tempo is niet jouw pad.",
+"🔥 Vertrouw op je eigen inzet. Wat je in stilte opbouwt, is wat telt.",
+"⚓ Blijf stevig staan. Karakter en doorzettingsvermogen wegen zwaarder dan elk cijfer."
+]
+},
+{
+lang: "🇪🇴 Esperanto",
+lines: [
+"Por ke vi sciu kion mi faras... kiu estas tiu kiu faras ĝin? 🔍",
+"Por montri al la mondo kion mi faras... kiu estas tiu kiu faras ĝin? 🌍",
+"Kiu kiu, kiom, kie ili estas—nur rigardi tien? 👀",
+"Kiel mi tenu min al la vera esenco? ⚓",
+"📌 Ĉesu rigardi la homamason. Ilia ritmo ne estas via vojo.",
+"🔥 Fidu al via propra laboro. Tio, kion vi konstruas en silento, estas vera.",
+"⚓ Staru firme. Karaktero kaj persistemo pezas pli ol ajnaj nombroj."
+]
+},
+{
+lang: "🇪🇪 Estonian",
+lines: [
+"Et sa teaksid mida ma teen... kes on see kes seda teeb? 🔍",
+"Et näidata maailmale mida ma teen... kes on see kes seda teeb? 🌍",
+"Kes kes, kui palju, kus nad on—lihtsalt sinna poole vaadata? 👀",
+"Kuidas hoida end kinni asja tegelikust tuumast? ⚓",
+"📌 Lõpeta rahvamassi vaatamine. Nende tempo ei ole sinu tee.",
+"🔥 Usalda omaenda vaeva. See, mida ehitad vaikuses, on tõeline.",
+"⚓ Seisa kindlalt. Iseloom ja visadus kaaluvad rohkem kui mis tahes numbrid."
+]
+},
+{
+lang: "🇫🇯 Fijian",
+lines: [
+"Mo kila na ka au cakava tiko... o cei e cakava tiko? 🔍",
+"Me vakaraitaka ki vuravura na ka au cakava tiko... o cei e cakava tiko? 🌍",
+"O cei o cei, e vica, era tiko evei—me rai tu ga ki kea? 👀",
+"Me'u taura vakacava na yaloqu ena uto dina ni ka? ⚓",
+"📌 Kua ni rai tiko ki na ilawalawa levu. Na nodra totolo e sega ni nomu sala.",
+"🔥 Vakararavi ki na nomu cakacaka. Na ka o tara ena galugalu e ka dina.",
+"⚓ Tu dei. Na itovo vinaka kei na vosota e bibi cake mai na dua na iwiliwili."
+]
+},
+{
+lang: "🇫🇮 Finnish",
+lines: [
+"Että sä tiedät mitä mä teen... kuka sen tekee? 🔍",
+"Että maailma näkee mitä mä teen... kuka sen tekee? 🌍",
+"Ketkä, kuinka paljon, missä ne on—vaan tuijottaa sinnepäin? 👀",
+"Miten mä pidän kiinni itse asiasta? ⚓",
+"📌 Älä tuijota massaa. Niiden vauhti ei ole sun tie.",
+"🔥 Luota omaan työhösi. Se mitä rakennat hiljaisuudessa, on aitoa.",
+"⚓ Pysy lujana. Luonne ja sitkeys painavat enemmän kuin mitkään numerot."
+]
+},
+{
+lang: "🇧🇪 Flemish (Belgian Dutch)",
+lines: [
+"Zodat ge weet wa da'k aan 't doen ben... wie is 't die da doet? 🔍",
+"Om aan de wereld te tonen wa da'k aan 't doen ben... wie is 't die da doet? 🌍",
+"Wie wie, hoeveel, waar zijn ze—gewoon daar naar blijven staren? 👀",
+"Hoe houd ik mezelf vast aan de kern van de zaak? ⚓",
+"📌 Stop me kijken naar de massa. Hun tempo is uwe weg nie.",
+"🔥 Vertrouw op uw eigen werk. Wa da ge in stilte opbouwt, da telt.",
+"⚓ Blijf staan. Karakter en doorzettingsvermogen wegen zwaarder dan eender welk cijfer."
+]
+},
+{
+lang: "🇫🇷 French",
+lines: [
+"Pour que tu saches ce que je fais... qui est celui qui agit vraiment ? 🔍",
+"Pour que le monde voie ce que je fais... qui est celui qui agit vraiment ? 🌍",
+"Qui fait quoi, combien, où ils en sont—à quoi bon regarder tout ça là-bas ? 👀",
+"Comment garder prise sur l'essentiel ? ⚓",
+"📌 Cesse de surveiller la foule. Leur rythme n'est pas ta route.",
+"🔥 Fais confiance à ton effort. Ce que tu bâtis dans l'ombre est ta vraie force.",
+"⚓ Reste ancré. Le caractère et la persévérance surpassent tous les chiffres."
+]
+},
+{
+lang: "🇪🇸 Galician (Galego)",
+lines: [
+"Para que saibas o que estou facendo... quen é o que o fai? 🔍",
+"Para mostrarlle ao mundo o que estou facendo... quen é o que o fai? 🌍",
+"Quen quen, canto, onde están—só quedar mirando cara alá? 👀",
+"Como me manteño firme no que realmente importa? ⚓",
+"📌 Deixa de mirar a multitude. O seu ritmo non é o teu camiño.",
+"🔥 Confía no teu esforzo. O que constrúes en silencio é o que é real.",
+"⚓ Mantente firme. O carácter e a constancia pesan máis ca calquera cifra."
+]
+},
+{
+lang: "🇬🇪 Georgian",
+lines: [
+"Rom icode ras vaketeb... vin aris is vinc amas aketebs? 🔍",
+"Rom vachveno samyaros ras vaketeb... vin aris is vinc amas aketebs? 🌍",
+"Vin vin, ramdeni, sad arian—ubralod iqit yureba? 👀",
+"Rogor shevinarchuno tavi namdvil ars-ze? ⚓",
+"📌 Shewyvite brbos yureba. Mati tempi sheni gza ar aris.",
+"🔥 Ende shens shromas. Rasac sichumeshi asheneb, is aris namdvili.",
+"⚓ Mtkiced ideqi. Khasiati da sheupovroba nebismier cifrze mets iwonis."
+]
+},
+{
+lang: "🇩🇪 German",
+lines: [
+"Damit du weißt was ich mache... wer ist es der das macht? 🔍",
+"Um es der Welt zu zeigen was ich mache... wer ist es der das macht? 🌍",
+"Wer wer, wie viel, wo sind sie—einfach nur so dorthin schauen? 👀",
+"Wie halte ich mich an die eigentliche Sache? ⚓",
+"📌 Hör auf, auf die Masse zu schauen. Ihr Tempo ist nicht dein Weg.",
+"🔥 Vertrau auf deine Arbeit. Was du im Stillen aufbaust, ist das, was zählt.",
+"⚓ Bleib standhaft. Haltung und Ausdauer wiegen schwerer als jede Zahl."
+]
+},
+{
+lang: "🇬🇷 Greek",
+lines: [
+"Gia na xereis ti kano... poios einai autos pou to kanei? 🔍",
+"Gia na deixō ston kosmo ti kano... poios einai autos pou to kanei? 🌍",
+"Poios poios, poso, pou einai—apla na koitas ekei? 👀",
+"Pos na kratitho pano stin ousia? ⚓",
+"📌 Stamata na koitas to plithos. O rythmos tous den einai o dromos sou.",
+"🔥 Empistepsou ton kopo sou. Auto pou chtizeis sti siopi einai to alithino.",
+"⚓ Stasou statheros. O charaktiras kai i epimoni varainoun perissotero apo kathe arithmo."
+]
+},
+{
+lang: "🇮🇳 Gujarati",
+lines: [
+"Tane khabar pade ke hu shu karu chhu... karnar kon chhe? 🔍",
+"Duniya ne dekhadvama hu shu karu chhu... karnar kon chhe? 🌍",
+"Kon kon, ketlu, kya pahonchya chhe—bas e j tya joya karvu? 👀",
+"Asli vaat par jaat ne kevi rite pakdi rakhvi? ⚓",
+"📌 Bheed ne na jo. Emni gati taro rasto nathi.",
+"🔥 Tari mehnat par bharoso rakh. Koi nathi jotu tyare tu shu ghade chhe, e j sachu chhe.",
+"⚓ Majboot ubho reh. Himmat ane lagan koi pan aankda karta mota chhe."
+]
+},
+{
+lang: "🇭🇹 Haitian Creole",
+lines: [
+"Pou ou ka konnen sa m ap fè... kiyès ki ap fè l la? 🔍",
+"Pou montre lemonn sa m ap fè... kiyès ki ap fè l la? 🌍",
+"Kiyès kiyès, konbyen, ki kote yo ye—jis rete ap gade lòtbò a? 👀",
+"Kòman pou m kenbe tèt mwen fèm sou sa ki vrèman enpòtan an? ⚓",
+"📌 Sispann gade foul la. Vitès pa yo se pa chemen pa w.",
+"🔥 Fè pwòp efò w konfyans. Sa w ap bati an silans lan se sa ki reyèl.",
+"⚓ Kanpe fèm. Karaktè ak pèseverans peze pi lou pase nenpòt chif."
+]
+},
+{
+lang: "🇮🇳 Haryanvi",
+lines: [
+"Tanne bera pate main ke karun su... karan aala kaun se? 🔍",
+"Duniya ne dikhaane khatir main ke karun su... karan aala kaun se? 🌍",
+"Kaun kaun, kitna, kitt pahunch gaye—bas ude ne dekhte rehna? 👀",
+"Asli baat pe khud ne kyukar pakad ke rakhun? ⚓",
+"📌 Bheed ne mat dekhe. Unki raftaar tera raasta konya.",
+"🔥 Apni mehnat pe bharosa rakh. Jad koi na dekhda, tad tu ke banaave se, wohi sach se.",
+"⚓ Majboot khada reh. Himmat ar lagan kise bhi ginti te bade hove hain."
+]
+},
+{
+lang: "🇳🇬 Hausa",
+lines: [
+"Don ka san abin da nake yi... wane ne yake yi? 🔍",
+"Don in nuna wa duniya abin da nake yi... wane ne yake yi? 🌍",
+"Wane da wane, nawa, ina suka kai—kawai a tsaya ana kallon can? 👀",
+"Ta yaya zan riƙe kaina a kan ainihin abin da ke da muhimmanci? ⚓",
+"📌 Daina kallon taron jama'a. Gudunsu ba hanyarka ba ce.",
+"🔥 Ka dogara da ƙoƙarinka. Abin da kake ginawa a cikin shiru shi ne gaskiya.",
+"⚓ Ka tsaya da ƙarfi. Halin kirki da juriya sun fi kowane lamba nauyi."
+]
+},
+{
+lang: "🇺🇸 Hawaiian (ʻŌlelo Hawaiʻi)",
+lines: [
+"I ʻike ai ʻoe i kaʻu mea e hana nei... ʻo wai ka mea nāna e hana? 🔍",
+"I hōʻike ai i ke ao i kaʻu mea e hana nei... ʻo wai ka mea nāna e hana? 🌍",
+"ʻO wai ʻo wai, ʻehia, aia i hea lākou—e nānā wale aku nō i laila? 👀",
+"Pehea wau e paʻa ai iaʻu iho ma ke kumu ʻoiaʻiʻo? ⚓",
+"📌 E oki ka nānā ʻana i ka lehulehu. ʻAʻole ko lākou wikiwiki kou ala.",
+"🔥 E hilinaʻi i kāu hana ponoʻī. ʻO kāu e kūkulu ai i loko o ka hāmau ka mea ʻoiaʻiʻo.",
+"⚓ E kū paʻa. ʻOi aku ke kaumaha o ke ʻano a me ka hoʻomanawanui mamua o nā helu a pau."
+]
+},
+{
+lang: "🇮🇱 Hebrew",
+lines: [
+"Kedei sheteda ma ani ose... mi ze sheose et ze? 🔍",
+"Kedei lehar'ot laolam ma ani ose... mi ze sheose et ze? 🌍",
+"Mi mi, kama, eifo hem—rak lehistakel lesham? 👀",
+"Eich le'echaz be'atzmi al ha'ikar ba'emet? ⚓",
+"📌 Tafsik lehistakel al ha'hamon. Haketzev shelahem hu lo haderech shelcha.",
+"🔥 Tismoch al ha'avoda shelcha. Ma she'ata bone besheket ze ha'emet.",
+"⚓ Ta'amod yatziv. Ofi ve'hatmada shoklim yoter mikol mispar."
+]
+},
+{
+lang: "🇮🇳 Hindi",
+lines: [
+"Tujhe pata chale main kya kar raha hoon... karne wala kaun hai? 🔍",
+"Duniya ko dikhane ke liye main kya kar raha hoon... karne wala kaun hai? 🌍",
+"Kaun kaun, kitna, kahan pahuncha hai—bas wahi dekhte rehna? 👀",
+"Asli baat par khud ko kaise pakad ke rakhoon? ⚓",
+"📌 Bheed ka hisaab mat rakh. Unki raftaar tera raasta nahi hai.",
+"🔥 Apni mehnat par tik. Jab koi nahi dekh raha, tab tu kya bana raha hai, wahi sach hai.",
+"⚓ Khud par bharosa rakh. Himmat aur junoon kisi bhi ginti se bade hote hain."
+]
+},
+{
+lang: "🇭🇺 Hungarian",
+lines: [
+"Hogy tudd mit csinálok... ki az aki csinálja? 🔍",
+"Hogy megmutassam a világnak mit csinálok... ki az aki csinálja? 🌍",
+"Ki ki, mennyit, hol vannak—csak oda nézni folyton? 👀",
+"Hogyan tartsam magam a lényeghez? ⚓",
+"📌 Ne a tömeget figyeld. Az ő tempójuk nem a te utad.",
+"🔥 Bízz a saját munkádban. Amit csendben építesz, az az igazi.",
+"⚓ Állj szilárdan. A jellem és a kitartás többet nyom minden számnál."
+]
+},
+{
+lang: "🇮🇸 Icelandic",
+lines: [
+"Svo þú vitir hvað ég er að gera... hver er það sem gerir það? 🔍",
+"Til að sýna heiminum hvað ég er að gera... hver er það sem gerir það? 🌍",
+"Hver hver, hversu mikið, hvar eru þau—bara að horfa þangað? 👀",
+"Hvernig held ég mér við kjarna málsins? ⚓",
+"📌 Hættu að horfa á fjöldann. Þeirra hraði er ekki þín leið.",
+"🔥 Treystu á þína eigin vinnu. Það sem þú byggir í hljóði er það sem skiptir máli.",
+"⚓ Stattu fast. Karakter og þrautseigja vega þyngra en allar tölur."
+]
+},
+{
+lang: "🇳🇬 Igbo",
+lines: [
+"Ka i wee mara ihe m na-eme... onye bu onye na-eme ya? 🔍",
+"Iji gosi uwa ihe m na-eme... onye bu onye na-eme ya? 🌍",
+"Onye na onye, ole, ebee ka ha no—naani ile anya n'ebe ahu? 👀",
+"Kedu ka m ga-esi jide onwe m n'ihe bu ezi isi okwu? ⚓",
+"📌 Kwusi ile igwe mmadu anya. Oso ha abughi uzo gi.",
+"🔥 Tukwasi obi na mgbali gi. Ihe i na-ewu na nzuzo bu eziokwu.",
+"⚓ Guzosie ike. Agwa na ntachi obi di aro karia onu ogugu obula."
+]
+},
+{
+lang: "🇮🇩 Indonesian",
+lines: [
+"Supaya kamu tahu apa yang sedang kulakukan... siapa yang melakukannya? 🔍",
+"Supaya dunia melihat apa yang sedang kulakukan... siapa yang melakukannya? 🌍",
+"Siapa saja, seberapa banyak, di mana mereka—cuma terus melihat ke sana? 👀",
+"Bagaimana cara menahan diriku tetap pada inti yang sebenarnya? ⚓",
+"📌 Berhenti melihat keramaian. Kecepatan mereka bukan jalanmu.",
+"🔥 Percaya pada usahamu sendiri. Apa yang kamu bangun dalam diam itulah yang nyata.",
+"⚓ Berdiri kokoh. Karakter dan ketekunan lebih berat daripada angka mana pun."
+]
+},
+{
+lang: "🇮🇪 Irish (Gaeilge)",
+lines: [
+"Chun go mbeadh a fhios agat cad atá ar siúl agam... cé hé an té atá á dhéanamh? 🔍",
+"Chun a thaispeáint don domhan cad atá ar siúl agam... cé hé an té atá á dhéanamh? 🌍",
+"Cé cé, cá mhéad, cá bhfuil siad—ach a bheith ag féachaint anonn ansin? 👀",
+"Conas a choinneoidh mé mé féin greamaithe den fhíor-bhrí? ⚓",
+"📌 Stop ag féachaint ar an slua. Ní hé a luas-san do bhealachsa.",
+"🔥 Cuir muinín i do shaothar féin. Is é an rud a thógann tú sa chiúnas an fhírinne.",
+"⚓ Seas go daingean. Tá níos mó meáchain i gcarachtar agus i mbuanseasmhacht ná in aon uimhir."
+]
+},
+{
+lang: "🇮🇹 Italian",
+lines: [
+"Perché tu sappia cosa sto facendo... chi è che lo fa davvero? 🔍",
+"Per mostrare al mondo cosa sto facendo... chi è che lo fa davvero? 🌍",
+"Chi chi, quanto, dove sono—stare lì solo a guardare da quella parte? 👀",
+"Come faccio a tenermi stretto all'essenza delle cose? ⚓",
+"📌 Smetti di guardare la folla. Il loro passo non è la tua strada.",
+"🔥 Fidati del tuo impegno. Quello che costruisci nel silenzio è ciò che conta.",
+"⚓ Resta saldo. Carattere e costanza pesano più di qualsiasi numero."
+]
+},
+{
+lang: "🇯🇵 Japanese",
+lines: [
+"Kimi ni shitte morau tame ni nani wo shiteru no ka... yatteiru no wa dare da? 🔍",
+"Sekai ni miseru tame ni nani wo shiteru no ka... yatteiru no wa dare da? 🌍",
+"Dare ga, dore dake, doko ni iru no ka—soko bakari mite iru no ka? 👀",
+"Dou yatte honshitsu ni jibun wo tsunagitomeru no ka? ⚓",
+"📌 Hitogomi wo miru na. Karera no supiido wa kimi no michi janai.",
+"🔥 Jibun no doryoku wo shinjiro. Dare mo mite inai toki ni tsukuru mono koso ga shinjitsu da.",
+"⚓ Yuru ga zu ni tate. Shinnen to nintai wa donna suuji yori mo ookii."
+]
+},
+{
+lang: "🇮🇳 Kannada",
+lines: [
+"Ninage gottagali anta naanu enu maadtidini... maadovru yaaru? 🔍",
+"Oorige gottagali anta naanu enu maadtidini... maadovru yaaru? 🌍",
+"Yaar yaaru, eshtu, elli iddaare—adanna ashtu alli nodta iroda? 👀",
+"Asli vishayada mele nanna hege hididu ittkollodu? ⚓",
+"📌 Gumpannu nodabeda. Avara vega ninna daari alla.",
+"🔥 Ninna shramavannu nambu. Yaaru nodade iruvaga nee enu maadtiya annode mukhya.",
+"⚓ Gattiyagi nillu. Niyattu mattu parishrama yaava lekkakkintaalu doddadu."
+]
+},
+{
+lang: "🇮🇳 Kashmiri",
+lines: [
+"Tse pata lagni khotir bi kya chus karan... karan wol kus chu? 🔍",
+"Duniyahas haawni khotir bi kya chus karan... karan wol kus chu? 🌍",
+"Kus kus, kootah, kati chi—bas tiy tatyan wuchaan roozun? 👀",
+"Asal kath peth panun paan kithkin ratith thavun? ⚓",
+"📌 Bheed kun ma wuch. Tihinz raftaar chani wath chani.",
+"🔥 Panani mehnati peth bharosa thav. Yeli na kanh wuchaan aasi, teli yi tsi banaawaan chukh tiy chu poz.",
+"⚓ Mazboot rooz. Himmat ti sabar chi har hisaab khoti badi."
+]
+},
+{
+lang: "🇰🇿 Kazakh",
+lines: [
+"Sen bilsin dep men ne istep zhatyrmyn... istep zhatqan kim? 🔍",
+"Alemge korsetu ushin men ne istep zhatyrmyn... istep zhatqan kim? 🌍",
+"Kim kim, qansha, qayda zhetti—tek sol zhaqqa qaray beru me? 👀",
+"Negizgi mánge ozimdi qalay bekem ustap turamyn? ⚓",
+"📌 Topqa qarama. Olardyn qarqyn-zhyldamdygy senin zholyn emes.",
+"🔥 Oz enbegine sen. Eshkim kormegende ne qurasan, sol shyn.",
+"⚓ Berik tur. Minez ben tabandylyq kez kelgen sannan biyik turady."
+]
+},
+{
+lang: "🇮🇳 Khasi",
+lines: [
+"Ba phin tip aiu nga leh... uei uba leh ia kata? 🔍",
+"Ban pyni ha ka pyrthei aiu nga leh... uei uba leh ia kata? 🌍",
+"Uei uei, katno, hangno ki don—shu peit beit sha kata? 👀",
+"Kumno ngan bat skhem ia lade ha ka nongrim kaba shisha? ⚓",
+"📌 Sangeh ka peit ia u paidbah. Ka jingstet jong ki kam dei ka lynti jong phi.",
+"🔥 Shaniah ha ka jingtrei shitom jong phi. Kaei kaba phi tei ha ka jingjar-jar ka dei kaba shisha.",
+"⚓ Ieng skhem. Ka jinglong bad ka jingiaishah ki khia ban ia kino kino ki jingkhein."
+]
+},
+{
+lang: "🇰🇭 Khmer",
+lines: [
+"Daembi oy anak doeng tha khnhom kompong tveu avey... tae ner na chea anak tveu vea? 🔍",
+"Daembi bonghanh piphop lok tha khnhom kompong tveu avey... tae ner na chea anak tveu vea? 🌍",
+"Ner na ner na, ponman, nov aena—kran tae ong-kuy sam-loeng tov ti nuh? 👀",
+"Tae khnhom trov tveu doch mdech daembi chab yao klem sar pit brakad? ⚓",
+"📌 Chhob sam-loeng merl hvoong monus. Lboen robos puok ke min men chea phlov robos anak te.",
+"🔥 Chuea chhak ler kar khom brong robos khluon aeng. Avey dael anak sang knong phiep sngiem sngat kue chea kar pit.",
+"⚓ Chhor oy roeng moam. Acharak lakkhana ning kar ot thmat mean tomngon chreun cheang toulay na teang os."
+]
+},
+{
+lang: "🇮🇶 Kurdish (Kurmanji)",
+lines: [
+"Ji bo ku tu bizanî ez çi dikim... kî ye ew kesê ku dike? 🔍",
+"Ji bo ku nîşanî cîhanê bidim ez çi dikim... kî ye ew kesê ku dike? 🌍",
+"Kî kî, çiqas, li ku ne—tenê rûniştin û li wir mêze kirin? 👀",
+"Ez çawa xwe bi cewhera rastîn ve girê bidim? ⚓",
+"📌 Dev ji temaşekirina elaletê berde. Leza wan ne riya te ye.",
+"🔥 Baweriya xwe bi keda xwe bîne. Tiştê ku tu di bêdengiyê de ava dikî rast e.",
+"⚓ Xurt bisekine. Karakter û sebir ji her hejmarê girantir in."
+]
+},
+{
+lang: "🇰🇬 Kyrgyz",
+lines: [
+"Sen bilsin dep men emne kylyp zhatam... muny kylyp zhatkan kim? 🔍",
+"Düynögö körsötüü üchün men emne kylyp zhatam... muny kylyp zhatkan kim? 🌍",
+"Kim kim, kancha, kayda zhetti—zhön gana oshol zhakty karap oturuu? 👀",
+"Özümdü chynaky manyzga kandaycha bekem karmaym? ⚓",
+"📌 Elge karagandy toktot. Alardyn tempy senin zholun emes.",
+"🔥 Öz emgegine ishen. Ech kim körbögöndö emne kursan, oshol chyn.",
+"⚓ Bekem tur. Minez zhana tuzhuruuluk baardyk sandardan ooruraak."
+]
+},
+{
+lang: "🇱🇦 Lao",
+lines: [
+"Pheua hai chao hu wa khoy kamlang het nyang... maen phai thi kamlang het? 🔍",
+"Pheua sadeng hai lok hen wa khoy kamlang het nyang... maen phai thi kamlang het? 🌍",
+"Phai phai, thao dai, yu sai—phiang tae nang boeng pai thang nan? 👀",
+"Khoy cha nyuet man tua eng wai kap kaen thae dai naeo dai? ⚓",
+"📌 Yut boeng fung chon. Khwam wai khong phuak khao bo maen thang khong chao.",
+"🔥 Seua man nai khwam phanyanyam khong tua eng. Sing thi chao sang nai khwam ngiap maen khwam ching.",
+"⚓ Yeun hai man khong. Nitsai lae khwam ot thon mi nam nak mak kwa tua lek dai dai."
+]
+},
+{
+lang: "🇱🇻 Latvian",
+lines: [
+"Lai tu zinātu ko es daru... kurš ir tas kurš to dara? 🔍",
+"Lai parādītu pasaulei ko es daru... kurš ir tas kurš to dara? 🌍",
+"Kurš kurš, cik daudz, kur viņi ir—vienkārši sēdēt un skatīties uz turieni? 👀",
+"Kā lai es pieturos pie patiesās būtības? ⚓",
+"📌 Beidz skatīties uz pūli. Viņu temps nav tavs ceļš.",
+"🔥 Uzticies savam darbam. Tas, ko tu uzbūvē klusumā, ir īsts.",
+"⚓ Stāvi stingri. Raksturs un neatlaidība sver vairāk par jebkādiem skaitļiem."
+]
+},
+{
+lang: "🇱🇹 Lithuanian",
+lines: [
+"Kad tu žinotum ką aš darau... kas yra tas kuris tai daro? 🔍",
+"Kad parodyčiau pasauliui ką aš darau... kas yra tas kuris tai daro? 🌍",
+"Kas kas, kiek, kur jie yra—tiesiog sėdėti ir žiūrėti ten? 👀",
+"Kaip man išlaikyti save prie tikrosios esmės? ⚓",
+"📌 Nustok žiūrėti į minią. Jų tempas nėra tavo kelias.",
+"🔥 Pasitikėk savo paties darbu. Tai, ką sukuri tyloje, yra tikra.",
+"⚓ Stovėk tvirtai. Charakteris ir atkaklumas sveria daugiau nei bet kokie skaičiai."
+]
+},
+{
+lang: "🇱🇺 Luxembourgish",
+lines: [
+"Fir datt s du weess wat ech maachen... wien ass et deen et mécht? 🔍",
+"Fir der Welt ze weisen wat ech maachen... wien ass et deen et mécht? 🌍",
+"Wien wien, wéi vill, wou sinn se—einfach nëmmen dohinner kucken? 👀",
+"Wéi halen ech mech um richtege Kär fest? ⚓",
+"📌 Hal op op d'Mass ze kucken. Hiren Tempo ass net däi Wee.",
+"🔥 Vertrau op deng eegen Aarbecht. Wat s du an der Rou opbaus, ass dat wat zielt.",
+"⚓ Bleif fest stoen. Charakter an Ausdauer weie méi wéi all Zuel."
+]
+},
+{
+lang: "🇲🇰 Macedonian",
+lines: [
+"Za da znaeš što pravam... koj e toj što go pravi toa? 🔍",
+"Za da mu pokažam na svetot što pravam... koj e toj što go pravi toa? 🌍",
+"Koj koj, kolku, kade se—samo da sediš i da gledaš natamu? 👀",
+"Kako da se držam do vistinskata suština? ⚓",
+"📌 Prestani da ja gledaš tolpata. Nivnoto tempo ne e tvojot pat.",
+"🔥 Veruvaj vo sopstveniot trud. Ona što go gradiš vo tišina e ona što e vistinsko.",
+"⚓ Stoj cvrsto. Karakterot i upornosta težat poveće od koi bilo brojki."
+]
+},
+{
+lang: "🇲🇬 Malagasy",
+lines: [
+"Mba hahafantaranao izay ataoko... iza no manao izany? 🔍",
+"Mba hanehoana amin'izao tontolo izao izay ataoko... iza no manao izany? 🌍",
+"Iza iza, ohatrinona, aiza izy ireo—mipetraka sy mijery any fotsiny ve? 👀",
+"Ahoana no hitazonako ny tenako amin'ny tena votoatiny? ⚓",
+"📌 Atsaharo ny fijerena ny vahoaka. Ny hafainganam-pandehany dia tsy lalanao.",
+"🔥 Matokia ny asanao manokana. Izay aorinao ao anatin'ny fahanginana no tena izy.",
+"⚓ Mijoroa mafy. Ny toetra sy ny faharetana dia milanja mihoatra noho ny isa rehetra."
+]
+},
+{
+lang: "🇲🇸 Malay (Bahasa Melayu)",
+lines: [
+"Supaya kamu tahu apa yang aku buat... siapa yang melakukannya? 🔍",
+"Supaya dunia lihat apa yang aku buat... siapa yang melakukannya? 🌍",
+"Siapa siapa, berapa banyak, di mana mereka—sekadar duduk dan memandang ke sana? 👀",
+"Bagaimana untuk aku pegang diriku pada inti yang sebenar? ⚓",
+"📌 Berhenti melihat orang ramai. Kelajuan mereka bukan jalanmu.",
+"🔥 Percaya pada usaha sendiri. Apa yang kamu bina dalam diam itulah yang nyata.",
+"⚓ Berdiri teguh. Keperibadian dan ketekunan lebih berat daripada sebarang angka."
+]
+},
+{
+lang: "🇮🇳 Malayalam",
+lines: [
+"Njan enthu cheyyunnu ennu ninakku ariyan... aaraanu athu cheyyunnathu? 🔍",
+"Lokathinu kaanikkan njan enthu cheyyunnu ennu... aaraanu athu cheyyunnathu? 🌍",
+"Aaraaraanu, ethrayundu, evide ethi—veruthe angottu nokki irikkuka maathramo? 👀",
+"Yathaartha kaaryathil enne thanne engane urappichu nirthum? ⚓",
+"📌 Aalkkoottathe nokkunnathu nirthu. Avarude vegatha ninte vazhiyalla.",
+"🔥 Ninte swantham adhwanathil vishwasikku. Aarum kaanaathe nee enthu paniyunno athaanu sathyam.",
+"⚓ Urachu nilkku. Swabhaavavum sthirathayum ethu kanakkinekkalum valuthanu."
+]
+},
+{
+lang: "🇲🇹 Maltese",
+lines: [
+"Biex int tkun taf x'qed nagħmel... min hu dak li qed jagħmlu? 🔍",
+"Biex nuri lid-dinja x'qed nagħmel... min hu dak li qed jagħmlu? 🌍",
+"Min min, kemm, fejn huma—sempliċement toqgħod tħares 'l hemm? 👀",
+"Kif inżomm lili nnifsi mal-qalba vera? ⚓",
+"📌 Ieqaf ħares lejn il-folla. Il-pass tagħhom mhuwiex it-triq tiegħek.",
+"🔥 Afda fix-xogħol tiegħek stess. Dak li tibni fis-skiet huwa dak li hu veru.",
+"⚓ Oqgħod sod. Il-karattru u l-perseveranza jiżnu aktar minn kwalunkwe numru."
+]
+},
+{
+lang: "🇨🇳 Mandarin (普通话)",
+lines: [
+"是为了让你知道我在做什么……还是为了让你看到我是谁？ 🔍",
+"是为了做给世界看……还是为了证明自己是谁？ 🌍",
+"谁跟谁、有多少、在哪里——整天盯着那些数字？ 👀",
+"到底怎样才能抓住真正的重点？ ⚓",
+"📌 别再盯着别人了。他们的抱负不是你的路。",
+"🔥 相信自己的努力。没人看着的时候，你做的事才最真实。",
+"⚓ 稳住内心。毅力与真心永远大于数字。"
+]
+},
+{
+lang: "🇨🇳 Mandarin (Pinyin)",
+lines: [
+"Shì wèi le ràng nǐ zhī dào wǒ zài zuò shén me... hái shì wèi le ràng nǐ kàn dào wǒ shì shéi? 🔍",
+"Shì wèi le zuò gěi shì jiè kàn... hái shì wèi le zhèng míng zì jǐ shì shéi? 🌍",
+"Shéi gēn shéi, yǒu duō shǎo, zài nǎ lǐ—zhěng tiān dīng zhe nà xiē shù zì? 👀",
+"Dào dǐ zěn yàng cái néng zhuā zhù zhēn zhèng de zhòng diǎn? ⚓",
+"📌 Bié zài dīng zhe bié rén le. Tā men de bào fù bú shì nǐ de lù.",
+"🔥 Xiāng xìn zì jǐ de nǔ lì. Méi rén kàn zhe de shí hou, nǐ zuò de shì cái zuì zhēn shí.",
+"⚓ Wěn zhù nèi xīn. Yì lì yǔ zhēn xīn yǒng yuǎn dà yú shù zì."
+]
+},
+{
+lang: "🇳🇿 Māori",
+lines: [
+"Kia mōhio ai koe ki tāku e mahi nei... ko wai te tangata e mahi ana? 🔍",
+"Hei whakaatu ki te ao i tāku e mahi nei... ko wai te tangata e mahi ana? 🌍",
+"Ko wai mā, e hia, kei hea rātou—he noho noa iho ki te titiro atu ki reira? 👀",
+"Me pēhea taku pupuri i ahau anō ki te tino ngako? ⚓",
+"📌 Kāti te titiro ki te tini. Ehara tō rātou tere i tōu ara.",
+"🔥 Whakawhirinaki ki tōu ake mahi. Ko tāu e hanga ana i roto i te ngū te mea pono.",
+"⚓ Tū pakari. He taumaha ake te āhua o te tangata me te manawanui i ngā tau katoa."
+]
+},
+{
+lang: "🇮🇳 Marathi",
+lines: [
+"Tula kalave ki mi kay karat aahe... karnara kon aahe? 🔍",
+"Jagala dakhavnyasathi mi kay karat aahe... karnara kon aahe? 🌍",
+"Kon kon, kiti, kuthe pohochle aahet—fakt tikde baghat basayche? 👀",
+"Kharya goshtivar swatahala kase pakdun thevu? ⚓",
+"📌 Gardikade baghne thambav. Tyancha veg tuza rasta nahi.",
+"🔥 Tuzya mehnatit vishwas thev. Koni baghat nastana tu kay ghadavtos, tech khare aahe.",
+"⚓ Thambun ubha raha. Swabhav ani chikati konatya hi ankdyapeksha mothi aste."
+]
+},
+{
+lang: "🇲🇳 Mongolian",
+lines: [
+"Chamd bi yu hiij baigaag meduulehiin tuld... tuuniig hiij baigaa hun ni hen be? 🔍",
+"Delkhiid bi yu hiij baigaag haruulahiin tuld... tuuniig hiij baigaa hun ni hen be? 🌍",
+"Hen hen, hed, haana baina—zugeer l tiishee harj suuh uu? 👀",
+"Bi ooriigoo jinhene mon chanart herhen bat barih ve? ⚓",
+"📌 Olon tumen ruu harahaa boli. Tednii hurd chinii zam bish.",
+"🔥 Ooriin hodolmortoo itge. Hen ch harahgui baihad chi yu buteene, ter ni unen.",
+"⚓ Bat zogso. Zan chanar ba tuushtai baidal yamar ch toonoos iluu jintei."
+]
+},
+{
+lang: "🇳🇵 Nepali",
+lines: [
+"Timilai thaha hos ma k gardai chu... garne manche ko ho? 🔍",
+"Sansarlai dekhauna ma k gardai chu... garne manche ko ho? 🌍",
+"Ko ko, kati, kaha puge—bas tyahi tira heri rahanu? 👀",
+"Asali kurama afulai kasari samatera rakhne? ⚓",
+"📌 Bhid tira herna choda. Uniharuko gati timro bato hoina.",
+"🔥 Afno mehnatma bishwas rakha. Kasaile na herdah timi k banauchau, tyahi satya ho.",
+"⚓ Darilo bhaera ubhiu. Charitra ra nirantarata kunai pani ankabhanda thulo huncha."
+]
+},
+{
+lang: "🇳🇴 Norwegian",
+lines: [
+"Så du vet hva jeg gjør... hvem er det som gjør det? 🔍",
+"For å vise verden hva jeg gjør... hvem er det som gjør det? 🌍",
+"Hvem hvem, hvor mye, hvor er de—bare sitte og se ditover? 👀",
+"Hvordan holder jeg meg fast til selve kjernen? ⚓",
+"📌 Slutt å se på mengden. Deres tempo er ikke din vei.",
+"🔥 Stol på ditt eget arbeid. Det du bygger i stillhet er det som er ekte.",
+"⚓ Stå støtt. Karakter og utholdenhet veier tyngre enn noen tall."
+]
+},
+{
+lang: "🇮🇳 Odia",
+lines: [
+"Tumaku janiba pain mu kana karuchi... karuchi ta kie? 🔍",
+"Duniyaku dekhaiba pain mu kana karuchi... karuchi ta kie? 🌍",
+"Kie kie, kete, kouthi achanti—khali seipate chahin rahiba? 👀",
+"Asala kathare nijaku kemiti dhari rakhibi? ⚓",
+"📌 Bhida aade chahinna. Semananka gati tumara bata nuhen.",
+"🔥 Nijara parishramare bishwas rakha. Kehi dekhu nathiba bele tume kana gadhucha, seita hi satya.",
+"⚓ Drudha hoi thia hua. Charitra o dhairya jekonasi hisabatharu bada."
+]
+},
+{
+lang: "🇪🇹 Oromo",
+lines: [
+"Akka ati waan ani hojjechaa jiru beektuuf... kan hojjechaa jiru eenyu? 🔍",
+"Addunyaatti agarsiisuuf waan ani hojjechaa jiru... kan hojjechaa jiru eenyu? 🌍",
+"Eenyu eenyu, meeqa, eessa jiru—callisanii achitti ilaaluu qofaa? 👀",
+"Akkamittan dhugaa bu'uuraa irratti of qabadha? ⚓",
+"📌 Tuuta ilaaluu dhiisi. Saffisni isaanii karaa kee miti.",
+"🔥 Hojii kee irratti amantaa qabaadhu. Wanti ati callisa keessatti ijaartu isa dhugaa dha.",
+"⚓ Jabaadhuu dhaabbadhu. Amalli fi obsi lakkoofsa kamirraayyuu ni ulfaatu."
+]
+},
+{
+lang: "🇦🇫 Pashto",
+lines: [
+"Che ta poh she ze sa kawam... kawonkey sok dey? 🔍",
+"Dunya ta da khodalo dapara che ze sa kawam... kawonkey sok dey? 🌍",
+"Sok sok, sumra, charta di—sirf halta katal? 👀",
+"Sanga za khpal zaan pa asli maqsad ke klak wosatam? ⚓",
+"📌 Gane gune ta katal preda. Da haghui raftar sta laar na da.",
+"🔥 Pa khpal mehnat bawar wosata. Che sok na gori no ta sa joraway, hagha rikhya da.",
+"⚓ Klak wadregha. Kirdar ao sabar da har shmer na der wazan lari."
+]
+},
+{
+lang: "🇮🇷 Persian (Farsi)",
+lines: [
+"Baraye inke bedani man che mikonam... che kasi ast ke in kar ra mikonad? 🔍",
+"Baraye neshan dadan be donya ke man che mikonam... che kasi ast ke in kar ra mikonad? 🌍",
+"Che kasi, cheghadr, koja hastand—faghat neshastan va be anja negah kardan? 👀",
+"Chetor khodam ra be asle matlab negah daram? ⚓",
+"📌 Digar be jamiat negah nakon. Sorate anha masire to nist.",
+"🔥 Be talashe khodat etemad kon. Anche dar sokoot misazi vagheiat ast.",
+"⚓ Mohkam beist. Shakhsiyat va poshtkar az har adadi sangintar ast."
+]
+},
+{
+lang: "🇵🇱 Polish",
+lines: [
+"Żebyś wiedział co robię... kto jest tym który to robi? 🔍",
+"Żeby pokazać światu co robię... kto jest tym który to robi? 🌍",
+"Kto kto, ile, gdzie są—tylko siedzieć i patrzeć w tamtą stronę? 👀",
+"Jak utrzymać siebie przy prawdziwej istocie rzeczy? ⚓",
+"📌 Przestań patrzeć na tłum. Ich tempo to nie twoja droga.",
+"🔥 Zaufaj własnej pracy. To, co budujesz w ciszy, jest prawdziwe.",
+"⚓ Stój twardo. Charakter i wytrwałość ważą więcej niż jakiekolwiek liczby."
+]
+},
+{
+lang: "🇵🇹 Portuguese (European)",
+lines: [
+"Para que saibas o que estou a fazer... quem é que o está a fazer? 🔍",
+"Para mostrar ao mundo o que estou a fazer... quem é que o está a fazer? 🌍",
+"Quem quem, quanto, onde estão—apenas ficar ali a olhar para lá? 👀",
+"Como me mantenho preso à verdadeira essência? ⚓",
+"📌 Para de olhar para a multidão. O ritmo deles não é o teu caminho.",
+"🔥 Confia no teu próprio esforço. O que constróis em silêncio é o que é real.",
+"⚓ Mantém-te firme. Carácter e persistência pesam mais do que quaisquer números."
+]
+},
+{
+lang: "🇧🇷 Portuguese (Brazilian)",
+lines: [
+"Para você saber o que eu estou fazendo... quem é que está fazendo? 🔍",
+"Para mostrar ao mundo o que eu estou fazendo... quem é que está fazendo? 🌍",
+"Quem é quem, quanto têm, onde estão—só ficar olhando para lá? 👀",
+"Como me manter firme no que realmente importa? ⚓",
+"📌 Pare de olhar para a multidão. O ritmo deles não é o seu caminho.",
+"🔥 Confie no seu esforço. O que você constrói em silêncio é o que é real.",
+"⚓ Mantenha-se firme. Caráter e constância pesam mais que qualquer número."
+]
+},
+{
+lang: "🇮🇳 Punjabi",
+lines: [
+"Tenu pata lagge main ki kar reha haan... karan wala kaun hai? 🔍",
+"Duniya nu dikhaun layi main ki kar reha haan... karan wala kaun hai? 🌍",
+"Kaun kaun, kinna, kithe pahunche ne—bas othe hi vekhde rehna? 👀",
+"Asli gall te apne aap nu kiven fad ke rakhaan? ⚓",
+"📌 Bheed wal vekhna band kar. Ohna di raftaar tera rasta nahi hai.",
+"🔥 Apni mehnat te bharosa rakh. Jadon koi nahi vekhda, odon tu ki banauna hain, ohi sach hai.",
+"⚓ Mazboot khada reh. Kirdar te lagan kise vi ginti naalon wadde hunde ne."
+]
+},
+{
+lang: "🇵🇪 Quechua",
+lines: [
+"Qam yachanaykipaq imatachus ruwachkani... pitaq ruwachkan? 🔍",
+"Tiksimuyuman rikuchinaykipaq imatachus ruwachkani... pitaq ruwachkan? 🌍",
+"Pitaq pitaq, hayka, maypitaq kachkanku—chayllatachu qhawachkayman? 👀",
+"Imaynatataq kikillayta chiqaq sunqunman hap'ipakuyman? ⚓",
+"📌 Amaña achkha runakunata qhawaychu. Paykunap utqhayninqa manam ñanniykichu.",
+"🔥 Kikillaykip llamk'ayninpi iñiy. Ch'inllapi wasichasqaykim chiqaqqa.",
+"⚓ Qaqata sayay. Allin kaywan muchuywanqa ima yupaymantapas aswan llasam."
+]
+},
+{
+lang: "🇮🇳 Rajasthani",
+lines: [
+"Thane bero pade main kai kar riyo hoon... karan walo kun hai? 🔍",
+"Duniya ne dikhaane khaatir main kai kar riyo hoon... karan walo kun hai? 🌍",
+"Kun kun, kitno, kathe pahuncho hai—bas wahi uthe dekhta rehno? 👀",
+"Asli baat maathe khud ne kiyan pakad ne raakhun? ⚓",
+"📌 Bheed ne mat dekh. Waan ki raftaar tharo rasto koni.",
+"🔥 Apni mehnat maathe bharoso raakh. Jad koi ni dekhe, jad tu kai banaave hai, wohi saach hai.",
+"⚓ Majboot khado reh. Himmat ar lagan kisi bhi ginti su badi howe hai."
+]
+},
+{
+lang: "🇷🇴 Romanian",
+lines: [
+"Ca să știi ce fac... cine este cel care o face? 🔍",
+"Ca să arăt lumii ce fac... cine este cel care o face? 🌍",
+"Cine cine, cât, unde sunt—doar să stai și să te uiți într-acolo? 👀",
+"Cum să mă țin ancorat de adevărata esență? ⚓",
+"📌 Nu te mai uita la mulțime. Ritmul lor nu este drumul tău.",
+"🔥 Ai încredere în munca ta. Ceea ce construiești în tăcere este ceea ce e real.",
+"⚓ Stai ferm. Caracterul și perseverența cântăresc mai mult decât orice cifre."
+]
+},
+{
+lang: "🇷🇺 Russian (Transliteration)",
+lines: [
+"Chtoby ty znal, chto ya delayu... kto tot, kto eto delayet? 🔍",
+"Chtoby pokazat' miru, chto ya delayu... kto tot, kto eto delayet? 🌍",
+"Kto kto, skol'ko, gde oni—prosto sidet' i smotret' tuda? 👀",
+"Kak mne derzhat'sya za nastoyashchuyu sut'? ⚓",
+"📌 Perestan' smotret' na tolpu. Ikh temp — ne tvoy put'.",
+"🔥 Ver' v svoy trud. To, chto ty stroish' v tishine — vot chto nastoyashcheye.",
+"⚓ Stoy tverdo. Kharakter i upornost' vesyat bol'she lyubykh tsifr."
+]
+},
+{
+lang: "🇷🇺 Russian (Cyrillic)",
+lines: [
+"Чтобы ты знал, что я делаю... кто тот, кто это делает? 🔍",
+"Чтобы показать миру, что я делаю... кто тот, кто это делает? 🌍",
+"Кто кто, сколько, где они — просто сидеть и смотреть туда? 👀",
+"Как мне держаться за настоящую суть? ⚓",
+"📌 Перестань смотреть на толпу. Их темп — не твой путь.",
+"🔥 Верь в свой труд. То, что ты строишь в тишине — вот что настоящее.",
+"⚓ Стой твёрдо. Характер и упорство весят больше любых цифр."
+]
+},
+{
+lang: "🇼🇸 Samoan",
+lines: [
+"Ina ia e iloa le mea o loʻo ou faia... o ai le tagata o loʻo faia? 🔍",
+"Ina ia faʻaali atu i le lalolagi le mea o loʻo ou faia... o ai le tagata o loʻo faia? 🌍",
+"O ai o ai, e fia, o fea o iai i latou—naʻo le tilotilo atu i lea itu? 👀",
+"E faʻapefea ona ou taofimau ia te aʻu lava i le uiga moni? ⚓",
+"📌 Tuʻu le tilotilo i le motu o tagata. O lo latou saoasaoa e le o lou ala.",
+"🔥 Faʻatuatua i lau lava galuega. O le mea e te fausia i le filemu o le mea moni lea.",
+"⚓ Tu mausali. O le amio ma le tumau e sili atu le mamafa nai lo soʻo se numera."
+]
+},
+{
+lang: "🇮🇳 Santhali",
+lines: [
+"Am badai lagit in chet in kamikana... kamiyet ko do okoy? 🔍",
+"Dharti dekhao lagit in chet in kamikana... kamiyet ko do okoy? 🌍",
+"Okoy okoy, tinak, okare menak koa—ekhen onde ge benget akat tahen? 👀",
+"Asol katha re in nij te chet leka in sab dohoena? ⚓",
+"📌 Bhid sed alom bengeta. Unkuak dar do amak hor bang kana.",
+"🔥 Amak kuramutu re patiyau dohoeme. Okoy ho bang ko nel jokhen am chet em benao et kana, ona ge sari kana.",
+"⚓ Ketec te tengo nme. Sahos ar dhiraj do jahan lekha khon marang gea."
+]
+},
+{
+lang: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scottish Gaelic (Gàidhlig)",
+lines: [
+"Gus am bi fios agad dè tha mi a' dèanamh... cò an neach a tha ga dhèanamh? 🔍",
+"Gus sealltainn don t-saoghal dè tha mi a' dèanamh... cò an neach a tha ga dhèanamh? 🌍",
+"Cò cò, cia mheud, càit a bheil iad—dìreach a' coimhead a-null an sin? 👀",
+"Ciamar a chumas mi mi fhìn greamaichte ris an fhìor bhrìgh? ⚓",
+"📌 Sguir a bhith a' coimhead air an t-sluagh. Chan e an astar aca do shlighe-sa.",
+"🔥 Cuir earbsa nad shaothair fhèin. Is e na thogas tu sa chiùineas an fhìrinn.",
+"⚓ Seas gu daingean. Tha caractar agus buanseasmhachd a' cur cuideam nas motha na àireamh sam bith."
+]
+},
+{
+lang: "🇷🇸 Serbian",
+lines: [
+"Da bi ti znao šta radim... ko je taj koji to radi? 🔍",
+"Da bih pokazao svetu šta radim... ko je taj koji to radi? 🌍",
+"Ko ko, koliko, gde su—samo gledati tamo? 👀",
+"Kako da se zadržim na samoj suštini? ⚓",
+"📌 Prestani da gledaš u gomilu. Njihov tempo nije tvoj put.",
+"🔥 Veruj u sopstveni trud. Ono što gradiš u tišini je ono što je stvarno.",
+"⚓ Stoj čvrsto. Karakter i istrajnost teže više od bilo kojih brojki."
+]
+},
+{
+lang: "🇮🇳 Sindhi",
+lines: [
+"Toh khe khabar paway, maan chha tho kayan... karan waro ker aa? 🔍",
+"Duniya khe dekhaaran laaye, maan chha tho kayan... karan waro ker aa? 🌍",
+"Ker ker, ketro, kithe biTho aa—un khe eitro utay disan? 👀",
+"Asal galh te paan khe keean jhalyo rakhaan? ⚓",
+"📌 Bheed khe na dis. Unhan ji raftaar tuhinjo rasto na aahe.",
+"🔥 Panhinji mehnat te bharoso rakh. Andhere mein chha tho thaahin, uho asli aa.",
+"⚓ Mazboot bihan. Himmat ain sabar har hisaab khaan wadhik aa."
+]
+},
+{
+lang: "🇱🇰 Sinhala",
+lines: [
+"Oyata danaganna mama monawada karanne... karanne kawuda? 🔍",
+"Loketa pennanna mama monawada karanne... karanne kawuda? 🌍",
+"Kawuda kawuda, kochcharada, koheda inne—nikamma eheta balan innawada? 👀",
+"Aththa kathawa matha mawa kohomada allagena inne? ⚓",
+"📌 Senaga diha balanna epa. Eyala yana wege oyage para newei.",
+"🔥 Oyage mahansiya wishwasa karanna. Kawuruwath nobalana welawe oya hadana de thamai aththa.",
+"⚓ Shakthimathwa inna. Athma shakthiya saha iwasima onaama ilakkamakata wada lokui."
+]
+},
+{
+lang: "🇸🇰 Slovak",
+lines: [
+"Aby si vedel čo robím... kto je ten kto to robí? 🔍",
+"Aby som ukázal svetu čo robím... kto je ten kto to robí? 🌍",
+"Kto kto, koľko, kde sú—len sa tam stále pozerať? 👀",
+"Ako sa udržať pri samotnej podstate veci? ⚓",
+"📌 Prestaň sa pozerať na dav. Ich tempo nie je tvoja cesta.",
+"🔥 Ver vlastnému úsiliu. To, čo buduješ v tichu, je skutočné.",
+"⚓ Stoj pevne. Charakter a vytrvalosť vážia viac než akékoľvek čísla."
+]
+},
+{
+lang: "🇸🇮 Slovenian",
+lines: [
+"Da bi ti vedel kaj delam... kdo je tisti ki to dela? 🔍",
+"Da bi pokazal svetu kaj delam... kdo je tisti ki to dela? 🌍",
+"Kdo kdo, koliko, kje so—samo gledati tja? 👀",
+"Kako naj se obdržim pri samem bistvu? ⚓",
+"📌 Nehaj gledati v množico. Njihov tempo ni tvoja pot.",
+"🔥 Zaupaj lastnemu trudu. Kar gradiš v tišini, je tisto kar je resnično.",
+"⚓ Stoj trdno. Značaj in vztrajnost tehtata več kot katere koli številke."
+]
+},
+{
+lang: "🇸🇴 Somali",
+lines: [
+"Si aad u ogaato waxa aan samaynayo... waa kuma kan samaynaya? 🔍",
+"Si aan dunida u tuso waxa aan samaynayo... waa kuma kan samaynaya? 🌍",
+"Waa kuma waa kuma, intee, xaggee bay joogaan—in uun halkaas la eego? 👀",
+"Sideen naftayda ugu hayaa nuxurka dhabta ah? ⚓",
+"📌 Jooji eegista dadka badan. Xawaarahoodu maaha waddadaada.",
+"🔥 Ku kalsoonow dadaalkaaga. Waxa aad aamusnaanta ku dhisto ayaa run ah.",
+"⚓ Adkayso. Dabeecadda iyo adkaysiga ayaa ka miisaan culus tiro kasta."
+]
+},
+{
+lang: "🇪🇸 Spanish (Español)",
+lines: [
+"Para que sepas lo que estoy haciendo... ¿quién es el que lo hace? 🔍",
+"Para mostrarle al mundo lo que estoy haciendo... ¿quién es el que lo hace? 🌍",
+"Quién quién, cuánto, dónde están—¿solo quedarse mirando hacia allá? 👀",
+"¿Cómo me mantengo firme en lo que realmente importa? ⚓",
+"📌 Deja de mirar a la multitud. Su ritmo no es tu camino.",
+"🔥 Confía en tu propio esfuerzo. Lo que construyes en silencio es lo que es real.",
+"⚓ Mantente firme. El carácter y la constancia pesan más que cualquier cifra."
+]
+},
+{
+lang: "🇰🇪 Swahili (Kiswahili)",
+lines: [
+"Ili ujue ninachofanya... ni nani anayefanya? 🔍",
+"Ili kuonyesha ulimwengu ninachofanya... ni nani anayefanya? 🌍",
+"Nani nani, kiasi gani, wako wapi—kukaa tu na kutazama huko? 👀",
+"Ninajishikiliaje kwenye kiini halisi cha mambo? ⚓",
+"📌 Acha kutazama umati. Kasi yao si njia yako.",
+"🔥 Amini juhudi zako mwenyewe. Unachojenga kimya kimya ndicho halisi.",
+"⚓ Simama imara. Tabia na uvumilivu vina uzito kuliko nambari zozote."
+]
+},
+{
+lang: "🇸🇪 Swedish",
+lines: [
+"Så att du vet vad jag gör... vem är det som gör det? 🔍",
+"För att visa världen vad jag gör... vem är det som gör det? 🌍",
+"Vem vem, hur mycket, var är de—bara sitta och titta ditåt? 👀",
+"Hur håller jag mig fast vid själva kärnan? ⚓",
+"📌 Sluta titta på mängden. Deras tempo är inte din väg.",
+"🔥 Lita på ditt eget arbete. Det du bygger i tystnad är det som är äkta.",
+"⚓ Stå stadigt. Karaktär och uthållighet väger tyngre än några siffror."
+]
+},
+{
+lang: "🇵🇭 Tagalog",
+lines: [
+"Para malaman mo kung ano ang ginagawa ko... sino ba ang gumagawa? 🔍",
+"Para ipakita sa mundo kung ano ang ginagawa ko... sino ba ang gumagawa? 🌍",
+"Sino-sino, gaano karami, nasaan na sila—nakatingin na lang ba roon? 👀",
+"Paano ko kakapitan ang sarili ko sa totoong mahalaga? ⚓",
+"📌 Tigilan mo nang tingnan ang karamihan. Hindi mo daan ang bilis nila.",
+"🔥 Magtiwala ka sa sarili mong sikap. Ang binubuo mo nang tahimik ang siyang totoo.",
+"⚓ Manatiling matatag. Mas mabigat ang prinsipyo at tiyaga kaysa sa anumang bilang."
+]
+},
+{
+lang: "🇮🇳 Tamil",
+lines: [
+"Unakku theriya naan enna panren... panradhu yaaru? 🔍",
+"Oorukku theriya naan enna panren... panradhu yaaru? 🌍",
+"Yaar yaar evlo enge irukkaanga—adha avlo anga paarkuradha? 👀",
+"Eppadi vishayam mela enna pudikkiradha? ⚓",
+"📌 Kootathai paarkadhe. Avanga vegam un vazhi illa.",
+"🔥 Un uzhaippai nambu. Yaarum paarkadha nerathula nee enna seigirai enbadhu dhaan mukkiyam.",
+"⚓ Urudhiyaai iru. Unmai matrum uzhaippu endha kanakkaiyum vida periyadhu."
+]
+},
+{
+lang: "🇮🇳 Telugu",
+lines: [
+"Neeku teliyali ani nenu em chestunnanu... chesedi evaru? 🔍",
+"Ooriki teliyali ani nenu em chestunnanu... chesedi evaru? 🌍",
+"Evaru evaru, entha, ekkada unnaru—daanne antha akkada choodatama? 👀",
+"Asalu vishayam meeda nannu ela pattukuni unchukovadam? ⚓",
+"📌 Gumpunu choodaku. Vaalla vegam nee daari kaadu.",
+"🔥 Nee kashtanni nammu. Evaru choodanappudu nuvvu em chestunnavo ade nijam.",
+"⚓ Gattiga nilabadu. Nijayithi mariyu pattudala ye lekkala kanna goppavi."
+]
+},
+{
+lang: "🇹🇭 Thai",
+lines: [
+"Phuea hai thoe ru wa chan kamlang tham arai... khrai kan thi pen khon tham? 🔍",
+"Phuea hai lok hen wa chan kamlang tham arai... khrai kan thi pen khon tham? 🌍",
+"Khrai bang, thao rai, yu thi nai—khae mong pai trong nan yu dai? 👀",
+"Ja yuet tua eng wai kap kaen thae dai yang rai? ⚓",
+"📌 Yut mong pai thi fung chon. Khwam reo khong phueak khao mai chai senthang khong thoe.",
+"🔥 Chuea man nai khwam phayayam khong tua eng. Sing thi thoe sang nai khwam ngiap khue khwam jing.",
+"⚓ Yuen hyat hai man khong. Tua ton lae khwam od thon mi nam nak mak kwa tua lek dai dai."
+]
+},
+{
+lang: "🇮🇳 Tulu",
+lines: [
+"Nikku gotthavodundu yaan daane malthondulle... malpunaye yer? 🔍",
+"Oorugu thoopavodundu yaan daane malthondulle... malpunaye yer? 🌍",
+"Yer yer, yeth, olpa uller—ayine aath adeg thoovondu uppunana? 👀",
+"Asali vishayoda mith enan yencha patthudu deevonunu? ⚓",
+"📌 Gumpunu thoovada. Aklena vega ninna saadi athu.",
+"🔥 Ninna bennunu nambu. Yerla thoovande uppunaga ee daane malpuva, avuve sathya.",
+"⚓ Gattida untu. Niyathu bokka parishrama oovve lekkoddu malla."
+]
+},
+{
+lang: "🇹🇷 Turkish",
+lines: [
+"Ne yaptığımı bilmen için... bunu yapan kim? 🔍",
+"Dünyaya ne yaptığımı göstermek için... bunu yapan kim? 🌍",
+"Kim kim, ne kadar, nerede—sadece oraya bakıp durmak mı? 👀",
+"Kendimi işin aslına nasıl sımsıkı bağlarım? ⚓",
+"📌 Kalabalığa bakmayı bırak. Onların hızı senin yolun değil.",
+"🔥 Kendi emeğine güven. Kimse bakmazken inşa ettiğin şey gerçektir.",
+"⚓ Sağlam dur. Karakter ve azim her türlü sayıdan daha büyüktür."
+]
+},
+{
+lang: "🇺🇦 Ukrainian",
+lines: [
+"Shchob ty znav shcho ya roblyu... khto tse robyt? 🔍",
+"Shchob pokazaty svitu shcho ya roblyu... khto tse robyt? 🌍",
+"Khto khto, skilky, de vony—prosto dyvytysya tudy? 👀",
+"Yak utrymatysya za samu sut? ⚓",
+"📌 Perestan dyvytysya na natovp. Yikhniy temp — tse ne tviy shlyakh.",
+"🔥 Vir u svoyu pratsyu. Te, shcho ty buduyesh u tyshi, i ye spravzhnim.",
+"⚓ Stiy tverdo. Kharakter i napolehlyvist vazhlyvishi za bud-yaki tsyfry."
+]
+},
+{
+lang: "🇵🇰 Urdu",
+lines: [
+"Tumhein pata chale main kya kar raha hoon... karne wala kaun hai? 🔍",
+"Duniya ko dikhane ke liye main kya kar raha hoon... karne wala kaun hai? 🌍",
+"Kaun kaun, kitna, kahan pahuncha hai—bas wahi dekhte rehna? 👀",
+"Asal baat par khud ko kaise jama ke rakhoon? ⚓",
+"📌 Bheed ko dekhna chhod de. Unki raftaar tera raasta nahi hai.",
+"🔥 Apni mehnat par yaqeen rakh. Jab koi nahi dekh raha, tab tu kya bana raha hai, wahi sach hai.",
+"⚓ Mazboot khada reh. Himmat aur isteqamat kisi bhi ginti se bade hote hain."
+]
+},
+{
+lang: "🇺🇿 Uzbek",
+lines: [
+"Sen bilishing uchun men nima qilyapman... qilayotgan kim? 🔍",
+"Dunyoga ko'rsatish uchun men nima qilyapman... qilayotgan kim? 🌍",
+"Kim kim, qancha, qayerga yetdi—faqat o'sha tomonga qarab turishmi? 👀",
+"Asl mohiyatga o'zimni qanday mahkam tutib turaman? ⚓",
+"📌 Olomonga qarashni bas qil. Ularning tezligi sening yo'ling emas.",
+"🔥 O'z mehnatingga ishon. Hech kim ko'rmaganda nima qursang, o'sha haqiqatdir.",
+"⚓ Mustahkam tur. Xarakter va matonat har qanday raqamdan ustun turadi."
+]
+},
+{
+lang: "🇻🇳 Vietnamese",
+lines: [
+"Để bạn biết tôi đang làm gì... ai là người đang làm? 🔍",
+"Để cho thế giới thấy tôi đang làm gì... ai là người đang làm? 🌍",
+"Ai ai, bao nhiêu, đang ở đâu—chỉ mãi nhìn về phía đó sao? 👀",
+"Làm sao để giữ chặt mình vào điều cốt lõi thật sự? ⚓",
+"📌 Đừng nhìn vào đám đông nữa. Tốc độ của họ không phải con đường của bạn.",
+"🔥 Hãy tin vào nỗ lực của chính mình. Những gì bạn xây trong thầm lặng mới là thật.",
+"⚓ Đứng vững vàng. Bản lĩnh và sự kiên trì nặng ký hơn mọi con số."
+]
+},
+{
+lang: "🏴󠁧󠁢󠁷󠁬󠁳󠁿 Welsh (Cymraeg)",
+lines: [
+"Fel dy fod ti'n gwybod beth dw i'n ei wneud... pwy yw'r un sy'n ei wneud? 🔍",
+"I ddangos i'r byd beth dw i'n ei wneud... pwy yw'r un sy'n ei wneud? 🌍",
+"Pwy pwy, faint, ble maen nhw—dim ond edrych tua'r fan honno? 👀",
+"Sut ydw i'n cadw fy hun ar yr hanfod go iawn? ⚓",
+"📌 Rho'r gorau i edrych ar y dorf. Nid eu cyflymder nhw yw dy ffordd di.",
+"🔥 Ymddirieda yn dy ymdrech dy hun. Yr hyn rwyt ti'n ei adeiladu mewn distawrwydd yw'r gwir.",
+"⚓ Saf yn gadarn. Mae cymeriad a dyfalbarhad yn pwyso mwy nag unrhyw rifau."
+]
+},
+{
+lang: "🇳🇬 Yoruba",
+lines: [
+"Kí o lè mọ ohun tí mò ń ṣe... ta ni ẹni tí ó ń ṣe é? 🔍",
+"Láti fi hàn ayé ohun tí mò ń ṣe... ta ni ẹni tí ó ń ṣe é? 🌍",
+"Ta ni ta ni, mélòó, ibo ni wọ́n wà—ṣé kí n kàn máa wo ibẹ̀ lásán? 👀",
+"Báwo ni mo ṣe lè di ara mi mú sórí ohun tí ó ṣe pàtàkì gan-an? ⚓",
+"📌 Dẹ́kun wíwo ọ̀pọ̀ ènìyàn. Eré wọn kọ́ ni ọ̀nà rẹ.",
+"🔥 Gbẹ́kẹ̀lé iṣẹ́ rẹ. Ohun tí o bá kọ́ ní ìkọ̀kọ̀ ni òtítọ́.",
+"⚓ Dúró ṣinṣin. Ìwà àti ìfaradà wúwo ju èyíkéyìí nọ́ńbà lọ."
+]
+},
+{
+lang: "🇿🇦 Zulu",
+lines: [
+"Ukuze wazi ukuthi ngenzani... ngubani okwenzayo? 🔍",
+"Ukuze ngibonise umhlaba ukuthi ngenzani... ngubani okwenzayo? 🌍",
+"Ngubani nobani, kangakanani, bakuphi—ukubuka lapho nje kuphela? 👀",
+"Ngizibamba kanjani phezu kwento yangempela? ⚓",
+"📌 Yeka ukubuka isixuku. Ijubane labo akusiyo indlela yakho.",
+"🔥 Themba umsebenzi wakho. Lokho okwakhayo buthule yikho okungokoqobo.",
+"⚓ Yima uqine. Isimilo nokubekezela kunesisindo esikhulu kunanoma yiziphi izinombolo."
+]
+}
+];
+const grid = document.getElementById("cardsGrid");
+const searchInput = document.getElementById("searchInput");
+const countDisplay = document.getElementById("countDisplay");
+const emptyState = document.getElementById("emptyState");
+const azBar = document.getElementById("azBar");
+let activeLetter = "ALL";
+function getCleanInitial(label) {
+const textOnly = label.replace(/^[^\p{L}]+/u, "").trim();
+return textOnly.charAt(0).toUpperCase();
+}
+function buildAZBar() {
+const letters = ["ALL", ...new Set(translations.map(t => getCleanInitial(t.lang)))];
+azBar.innerHTML = "";
+letters.forEach(letter => {
+const btn = document.createElement("button");
+btn.className = "az-btn" + (letter === "ALL" ? " active" : "");
+btn.textContent = letter === "ALL" ? "All" : letter;
+btn.onclick = () => {
+activeLetter = letter;
+searchInput.value = "";
+document.querySelectorAll(".az-btn").forEach(b => b.classList.remove("active"));
+btn.classList.add("active");
+renderCards();
+};
+azBar.appendChild(btn);
+});
+}
+function copyText(text, btn) {
+navigator.clipboard.writeText(text).then(() => {
+const orig = btn.textContent;
+btn.textContent = "Copied!";
+btn.classList.add("copied");
+setTimeout(() => {
+btn.textContent = orig;
+btn.classList.remove("copied");
+}, 1600);
+});
+
+}
+function copyMaster(btn) {
+const master = [
+"So you know what I am doing... who is the one doing it? 🔍",
+"To show the world what I am doing... who is the one doing it? 🌍",
+"Who is who, how much, where are they—just sitting and looking over there? 👀",
+"How do I hold myself to the real core? ⚓",
+"📌 Stop watching the crowd. Their pace is not your path.",
+"🔥 Trust your own work. What you build in silence is what is real.",
+"⚓ Stand firm. Character and persistence weigh more than any numbers.",
+"—staying focused on what truly matters rather than chasing outside metrics.",
+"#InnerGrit #QuietWork #BeyondMetrics #StayGrounded"
+].join("\n");
+copyText(master, btn);
+}
+function renderCards() {
+const query = searchInput.value.trim().toLowerCase();
+const filtered = translations.filter(item => {
+const matchesSearch = item.lang.toLowerCase().includes(query) ||
+item.lines.some(l => l.toLowerCase().includes(query));
+const matchesLetter = activeLetter === "ALL" || getCleanInitial(item.lang) === activeLetter;
+return query ? matchesSearch : matchesLetter;
+});
+grid.innerHTML = "";
+countDisplay.textContent = Showing ${filtered.length} of ${translations.length};
+emptyState.style.display = filtered.length === 0 ? "block" : "none";
+filtered.forEach(item => {
+const card = document.createElement("article");
+card.className = "card";
+const fullCopyPayload = [
+item.lang,
+...item.lines,
+"—English core: staying focused on what truly matters rather than chasing outside metrics.",
+"#InnerGrit #QuietWork #BeyondMetrics #StayGrounded"
+].join("\n");
+card.innerHTML = <div> <div class="card-header"> <span class="lang-title">${item.lang}</span> <button class="copy-btn">Copy</button> </div> <div class="card-body"> ${item.lines.map(line =>${line}).join("")} </div> </div> ;
+const btn = card.querySelector(".copy-btn");
+btn.onclick = () => copyText(fullCopyPayload, btn);
+grid.appendChild(card);
+});
+}
+searchInput.addEventListener("input", () => {
+if (searchInput.value.trim() !== "") {
+activeLetter = "ALL";
+document.querySelectorAll(".az-btn").forEach(b => b.classList.remove("active"));
+azBar.firstChild.classList.add("active");
+
+function renderCards() {
+      const query = searchInput.value.trim().toLowerCase();
+      const filtered = translations.filter(item => {
+        const matchesSearch = item.lang.toLowerCase().includes(query) ||
+          item.lines.some(l => l.toLowerCase().includes(query));
+        const matchesLetter = activeLetter === "ALL" || getCleanInitial(item.lang) === activeLetter;
+        return query ? matchesSearch : matchesLetter;
+      });
+
+      grid.innerHTML = "";
+      countDisplay.textContent = `Showing ${filtered.length} of ${translations.length}`;
+      emptyState.style.display = filtered.length === 0 ? "block" : "none";
+
+      filtered.forEach(item => {
+        const card = document.createElement("article");
+        card.className = "card";
+
+        const fullCopyPayload = [
+          item.lang,
+          ...item.lines,
+          "—English core: staying focused on what truly matters rather than chasing outside metrics.",
+          "#InnerGrit #QuietWork #BeyondMetrics #StayGrounded"
+        ].join("\n");
+
+        card.innerHTML = `
+          <div>
+            <div class="card-header">
+              <span class="lang-title">${item.lang}</span>
+              <button class="copy-btn">Copy</button>
+            </div>
+            <div class="card-body">
+              ${item.lines.map(line => `<p>${line}</p>`).join("")}
+            </div>
+          </div>
+        `;
+
+        const btn = card.querySelector(".copy-btn");
+        btn.onclick = () => copyText(fullCopyPayload, btn);
+        grid.appendChild(card);
+      });
+    }
+
+    searchInput.addEventListener("input", () => {
+      if (searchInput.value.trim() !== "") {
+        activeLetter = "ALL";
+        document.querySelectorAll(".az-btn").forEach(b => b.classList.remove("active"));
+        azBar.firstChild.classList.add("active");
+      }
+      renderCards();
+    });
+
+    buildAZBar();
+    renderCards();
+  </script>
+<style>
+  :root {
+    --bg: #131524 !important;
+    --surface: #1b1e32 !important;
+    --surface-hover: #22263f !important;
+    --border: rgba(245, 201, 107, 0.25) !important;
+    --text: #f4f5f8 !important;
+    --muted: #cfd4e2 !important;
+    --accent: #f2a359 !important;
+    --accent-soft: rgba(242, 163, 89, 0.14) !important;
+    --success: #f5c96b !important;
+  }
+  body {
+    background-color: #131524 !important;
+    background-image: radial-gradient(circle at 85% 20%, rgba(232, 118, 62, 0.12) 0%, transparent 45%),
+                      radial-gradient(circle at 15% 80%, rgba(56, 72, 138, 0.28) 0%, transparent 50%) !important;
+  }
+  .hero { background: linear-gradient(145deg, #1b1e32 0%, #131524 100%) !important; }
+  .controls { background: rgba(19, 21, 36, 0.94) !important; }
+  .hero h1, .lang-title { color: #f5c96b !important; }
+</style>
+<script>
+  var f = document.querySelector('footer');
+  if (f) {
+    f.innerHTML = '<p>Staying focused on what truly matters rather than chasing outside metrics.</p><p style="margin-top:0.45rem">#InnerGrit #QuietWork #BeyondMetrics #StayGrounded</p><p style="margin-top:0.75rem;color:#f5c96b;font-weight:600">&copy; 2026 Lifexcels / Vashi Chandi &bull; &#128220; Verbatim Original Archive by @Lifexcels / Vashi Chandi</p>';
+  }
+</script>
+	
+</body>
+</html>
