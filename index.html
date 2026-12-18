@@ -221,23 +221,43 @@
       letter-spacing: 0.02em;
       text-shadow: var(--gold-glow);
     }
-  
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="hero">
+      <div class="hero-top-bar">
+        <span class="badge">✨ Principal English Anchor</span>
+        <button class="copy-btn" onclick="copyMaster(this)">Copy English</button>
+      </div>
 
-  
+      <div class="title-row">
+        <h1>🌐 101 Languages &amp; Dialects</h1>
+        <span class="gold-remembrance">&bull; In quiet remembrance of my Mother, Kala Ramchand Chandiramani (n&eacute;e Sulachini &bull; سُلڇڻي / सूलछणी)</span>
+      </div>
 
- 
+      <div class="tribute-box">
+        <p class="maa-title">Following in the Footsteps of Maa &bull; ماءُ جي قدمن تي (माउ जे कदमन ते) 🪔 👣 👣</p>
+        <p class="tribute-text">
+          Ahead of her 99th birth anniversary on December 21, a quiet tribute in gratitude for a beloved Mother’s enduring grace—a reflection of the universal spirit of Maa that nurtures, shelters, and illuminates the path. True to her Sindhi maiden name, <em>Sulachini</em> (سُلڇڻي &bull; सूलछणी)—signifying noble virtue (<em>sabhyata</em> &bull; سڀيتا / सभ्यता), auspicious grace (<em>sumangali</em> &bull; سُمنگلي / सुमंगली), and completeness of character (<em>lakshana</em> &bull; لڇڻ / लक्षण)—she stood come what may with unwavering faith (<em>shraddha</em> &bull; شرڌا / श्रद्धा) in MataRani Durga (ماتا راڻي دُرگا / माता राणी दुर्गा), honoring her lineage and ancestors through quiet resilience. 👣 👣 👣
+        </p>
+        <div class="spirit-callout">
+          <p><strong style="color: var(--gold);">✨ The Spirit of This 101-Language Archive:</strong> <em>Honoring one’s own heritage openly invites every reader to cherish, celebrate, and stay deeply anchored to their own cultural roots—a timeless, priceless wealth.</em></p>
+        </div>
+      </div>
 
-<p>🔍 So you know what I am doing... who is the one doing it? 🔍</p>
-<p>🌍 To show the world what I am doing... who is the one doing it? 🌍</p>
-
+      <div class="anchor-lines">
+        <p>🔍 So you know what I am doing... who is the one doing it? 🔍</p>
+        <p>🌍 To show the world what I am doing... who is the one doing it? 🌍</p>
         <p>👀 Who is who, how much, where are they—just sitting and looking over there? 👀</p>
         <p>⚓ How do I hold myself to the real core? ⚓</p>
         <p>📌 Stop watching the crowd. Their pace is not your path.</p>
         <p>🔥 Trust your own work. What you build in silence is what is real.</p>
-        <p style="color: #f5c96b; font-style: italic; font-weight: 600; font-size: 0.94rem; letter-spacing: 0.02em; text-shadow: 0 0 12px rgba(245, 201, 107, 0.3); margin-top: 0.65rem;"> ⚓ Stand firm. Character and persistence weigh more than any numbers.</p>
+        <p class="gold-line">⚓ Stand firm. Character and persistence weigh more than any numbers.</p>
       </div>
-      <p style="color: #f5c96b; font-style: italic; font-weight: 600; font-size: 0.94rem; letter-spacing: 0.02em; text-shadow: 0 0 12px rgba(245, 201, 107, 0.3); margin-top: 0.65rem;"><p class="anchor-core">—staying focused on what truly matters rather than chasing outside metrics.</p>
-      <p style="color: #f5c96b; font-style: italic; font-weight: 600; font-size: 0.94rem; letter-spacing: 0.02em; text-shadow: 0 0 12px rgba(245, 201, 107, 0.3); margin-top: 0.65rem;"> <p class="hashtags">#InnerGrit #QuietWork #BeyondMetrics #StayGrounded</p>
+
+      <p class="anchor-core">—staying focused on what truly matters rather than chasing outside metrics.</p>
+      <p class="hashtags">#InnerGrit #QuietWork #BeyondMetrics #StayGrounded</p>
     </section>
 
     <div class="controls">
@@ -251,12 +271,13 @@
     <main class="grid" id="cardsGrid"></main>
     <div class="empty-state" id="emptyState"></div>
 
-
-
-
+    <footer>
+      Principal English Anchor (Verbatim Original) &bull; &copy; 2026 @Lifexcels / Vashi Chandi. All rights reserved.
+    </footer>
   </div>
 
   <script>
+
     const translations = [];
     function add(lang, lines) { translations.push({ lang, lines }); }
 
