@@ -1,1275 +1,161 @@
-<!DOCTYPE html><html lang="en">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Principal English Message — 101 Languages & Dialects</title>
-<style>
-:root {
---bg: #0f172a;
---surface: #1e293b;
---border: #334155;
---text: #f8fafc;
---muted: #94a3b8;
---accent: #38bdf8;
---accent-soft: rgba(56, 189, 248, 0.12);
---success: #22c55e;
-}
-* { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  background-color: var(--bg);
-  color: var(--text);
-  line-height: 1.65;
-  padding: 2rem 1rem 5rem;
-}
-;
-background-color: var(--bg);
-color: var(--text);
-line-height: 1.65;
-padding: 2rem 1rem 5rem;
-}
-.container { max-width: 1120px; margin: 0 auto; }
-.hero {
-background: linear-gradient(145deg, #1e293b 0%, #0f172a 100%);
-border: 1px solid var(--border);
-border-radius: 16px;
-padding: 2rem;
-margin-bottom: 2rem;
-box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
-}
-.badge {
-display: inline-block;
-background: var(--accent-soft);
-color: var(--accent);
-font-size: 0.8rem;
-font-weight: 700;
-letter-spacing: 0.05em;
-text-transform: uppercase;
-padding: 0.3rem 0.75rem;
-border-radius: 999px;
-}
-.hero h1 { font-size: 1.65rem; margin-bottom: 1.25rem; font-weight: 700; }
-.anchor-lines p { font-size: 1.05rem; margin-bottom: 0.55rem; color: #e2e8f0; }
-.anchor-core {
-margin-top: 1.25rem;
-padding-top: 1rem;
-border-top: 1px solid var(--border);
-color: var(--accent);
-font-weight: 600;
-}
-.hashtags { margin-top: 0.5rem; color: var(--muted); font-size: 0.92rem; }
-.controls {
-position: sticky;
-top: 0;
-z-index: 50;
-background: rgba(15, 23, 42, 0.92);
-backdrop-filter: blur(10px);
-padding: 1rem 0;
-border-bottom: 1px solid var(--border);
-margin-bottom: 1.75rem;
-}
-.search-row { display: flex; gap: 0.75rem; align-items: center; margin-bottom: 0.85rem; flex-wrap: wrap; }
-#searchInput {
-flex: 1;
-min-width: 240px;
-background: var(--surface);
-border: 1px solid var(--border);
-color: var(--text);
-padding: 0.75rem 1rem;
-border-radius: 10px;
-font-size: 1rem;
-outline: none;
-}
-#searchInput:focus { border-color: var(--accent); }
-.count-pill {
-background: var(--surface);
-border: 1px solid var(--border);
-color: var(--muted);
-padding: 0.65rem 1rem;
-border-radius: 10px;
-font-size: 0.9rem;
-font-weight: 600;
-}
-.az-bar { display: flex; flex-wrap: wrap; gap: 0.35rem; }
-.az-btn {
-background: var(--surface);
-border: 1px solid var(--border);
-color: var(--muted);
-font-size: 0.8rem;
-font-weight: 600;
-padding: 0.3rem 0.55rem;
-border-radius: 6px;
-cursor: pointer;
-}
-.az-btn:hover, .az-btn.active { background: var(--accent); color: #0f172a; border-color: var(--accent); }
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 1.25rem; }
-.card {
-background: var(--surface);
-border: 1px solid var(--border);
-border-radius: 14px;
-padding: 1.35rem;
-display: flex;
-flex-direction: column;
-justify-content: space-between;
-}
-.card-header {
-display: flex;
-justify-content: space-between;
-align-items: center;
-margin-bottom: 1rem;
-padding-bottom: 0.75rem;
-border-bottom: 1px solid var(--border);
-gap: 0.5rem;
-}
-.lang-title { font-size: 1.05rem; font-weight: 700; color: var(--text); }
-.copy-btn {
-background: var(--accent-soft);
-color: var(--accent);
-border: 1px solid rgba(56, 189, 248, 0.3);
-padding: 0.35rem 0.75rem;
-border-radius: 8px;
-font-size: 0.8rem;
-font-weight: 600;
-cursor: pointer;
-white-space: nowrap;
-}
-.copy-btn:hover { background: var(--accent); color: #0f172a; }
-.copy-btn.copied { background: var(--success); color: #0f172a; border-color: var(--success); }
-.card-body p { font-size: 0.94rem; color: #cbd5e1; margin-bottom: 0.45rem; }
-.empty-state { text-align: center; padding: 3rem 1rem; color: var(--muted); display: none; }
-footer { text-align: center; margin-top: 3.5rem; color: var(--muted); font-size: 0.9rem; }
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Principal English Message — 101 Languages & Dialects</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.12);
+      --success: #22c55e;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 2rem 1rem 5rem;
+    }
+    .container { max-width: 1120px; margin: 0 auto; }
+    .hero {
+      background: linear-gradient(145deg, #1e293b 0%, #0f172a 100%);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+    }
+    .hero h1 { font-size: 1.65rem; margin-bottom: 1.25rem; font-weight: 700; }
+    .anchor-lines p { font-size: 1.05rem; margin-bottom: 0.55rem; color: #e2e8f0; }
+    .anchor-core {
+      margin-top: 1.25rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .hashtags { margin-top: 0.5rem; color: var(--muted); font-size: 0.92rem; }
+    .controls {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(15, 23, 42, 0.92);
+      backdrop-filter: blur(10px);
+      padding: 1rem 0;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 1.75rem;
+    }
+    .search-row { display: flex; gap: 0.75rem; align-items: center; margin-bottom: 0.85rem; flex-wrap: wrap; }
+    #searchInput {
+      flex: 1;
+      min-width: 240px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 0.75rem 1rem;
+      border-radius: 10px;
+      font-size: 1rem;
+      outline: none;
+    }
+    #searchInput:focus { border-color: var(--accent); }
+    .count-pill {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 0.65rem 1rem;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    .az-bar { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+    .az-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.3rem 0.55rem;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .az-btn:hover, .az-btn.active { background: var(--accent); color: #0f172a; border-color: var(--accent); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 1.25rem; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.35rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid var(--border);
+      gap: 0.5rem;
+    }
+    .lang-title { font-size: 1.05rem; font-weight: 700; color: var(--text); }
+    .copy-btn {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      padding: 0.35rem 0.75rem;
+      border-radius: 8px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .copy-btn:hover { background: var(--accent); color: #0f172a; }
+    .copy-btn.copied { background: var(--success); color: #0f172a; border-color: var(--success); }
+    .card-body p { font-size: 0.94rem; color: #cbd5e1; margin-bottom: 0.45rem; }
+    .empty-state { text-align: center; padding: 3rem 1rem; color: var(--muted); display: none; }
+    footer { text-align: center; margin-top: 3.5rem; color: var(--muted); font-size: 0.9rem; }
+  </style>
 </head>
 <body>
-<div class="container">
-<section class="hero">
-<div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.75rem;">
-<span class="badge"> Principal English Anchor</span>
-<button class="copy-btn" onclick="copyMaster(this)">Copy English</button>
-</div>
-<h1> 101 Languages &amp; Dialects</h1>
-<div style="margin-bottom: 1.5rem; padding-bottom: 1.25rem; border-bottom: 1px solid rgba(245, 201, 107, 0.25);">
-<p style="color: #f5c96b; font-weight: 700; font-size: 1.08rem; margin-bottom: 0.5rem;">Following in the Footsteps of Maa &bull; ماءُ جي قدمن تي (माउ जे कदमन ते)   </p>
-<p style="color: #cfd4e2; font-size: 0.96rem; line-height: 1.65;">Ahead of her 99th birth anniversary on December 21, a quiet tribute in gratitude for a beloved Mother’s enduring grace—a reflection of the universal spirit of Maa that nurtures, shelters, and illuminates the path. True to her Sindhi maiden name, <em>Sulachini</em> (سُلڇڻي &bull; सूलछणी)—signifying noble virtue (<em>sabhyata</em> &bull; سڀيتا / सभ्यता), auspicious grace (<em>sumangali</em> &bull; سُمنگلي / सुमंगली), and completeness of character (<em>lakshana</em> &bull; لڇڻ / लक्षण)—she stood come what may with unwavering faith (<em>shraddha</em> &bull; شرڌا / श्रद्धा) in MataRani Durga (ماتا راڻي دُرگا / माता राणी दुर्गा), honoring her lineage and ancestors through quiet resilience.   </p>
-<div style="margin: 1rem 0 0.75rem; padding: 0.85rem 1.1rem; background: rgba(245, 201, 107, 0.1); border-left: 3px solid #f5c96b; border-radius: 0 10px 10px 0;">
-<p style="color: #f8fafc; font-size: 0.95rem; line-height: 1.55; margin: 0;"><strong style="color: #f5c96b;"> The Spirit of This 101-Language Archive:</strong> <em>Honoring one’s own heritage openly invites every reader to cherish, celebrate, and stay deeply anchored to their own cultural roots—a timeless, priceless wealth.</em></p>
-</div>
-<p style="color: #f5c96b; font-style: italic; font-weight: 600; font-size: 0.94rem; letter-spacing: 0.02em; text-shadow: 0 0 12px rgba(245, 201, 107, 0.3); margin-top: 0.65rem;">In quiet remembrance of my Mother, Kala Ramchand Chandiramani (n&eacute;e Sulachini &bull; سُلڇڻي / सूलछणी)
-</div>
-
-</div>
+  <div class="container">
+   <section class="hero">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.75rem;">
+        <span class="badge">✨ Principal English Anchor</span>
+        <button class="copy-btn" onclick="copyMaster(this)">Copy English</button>
+      </div>
       <h1>🌐 101 Languages &amp; Dialects</h1>
-      <div class="anchor-lines" id="masterText">
-        <p>🔍 So you know what I am doing... who is the one doing it? 🔍</p>
-        <p>🌍 To show the world what I am doing... who is the one doing it? 🌍</p>
-        <p>👀 Who is who, how much, where are they—just sitting and looking over there? 👀</p>
-        <p>⚓ How do I hold myself to the real core? ⚓</p>
-        <p>📌 Stop watching the crowd. Their pace is not your path.</p>
-        <p>🔥 Trust your own work. What you build in silence is what is real.</p>
-        <p>⚓ Stand firm. Character and persistence weigh more than any numbers.</p>
-      </div>
-      <p class="anchor-core">—staying focused on what truly matters rather than chasing outside metrics.</p>
-      <p class=".hashtags { margin-top: 0.5rem; color: var(--accent); font-size: 0.95rem; font-weight: 600; }">#InnerGrit #QuietWork #BeyondMetrics #StayGrounded</p>
-    </section>
-
-    <div class="controls">
-      <div class="search-row">
-        <input type="text" id="searchInput" placeholder="Search by language or dialect..." />
-        <span class="count-pill" id="countDisplay">Showing all languages</span>
-      </div>
-      <div class="az-bar" id="azBar"></div>
-    </div>
-
-    <footer>
-      <p>Staying focused on what truly matters rather than chasing outside metrics.</p>
-      <p style="margin-top:0.35rem;">#InnerGrit #QuietWork #BeyondMetrics #StayGrounded</p>
-      <p style="margin-top:0.85rem; color:#e2e8f0; font-weight:600;">
-        📜 Verbatim Original Archive by @Lifexcels / Vashi Chandi | Preserved across 101 Mother tongues.
-      </p>
-    </footer>
-
+      <div style="margin-bottom: 1.5rem; padding-bottom: 1.25rem; border-bottom: 1px solid rgba(245, 201, 107, 0.25);">
+  <p style="color: #f5c96b; font-weight: 700; font-size: 1.08rem; margin-bottom: 0.5rem;">Following in the Footsteps of Maa &bull; ماءُ جي قدمن تي (माउ जे कदमन ते) 🪔 👣 👣</p>
+  <p style="color: #cfd4e2; font-size: 0.96rem; line-height: 1.65;">Ahead of her 99th birth anniversary on December 21, a quiet tribute in gratitude for a beloved Mother’s enduring grace—a reflection of the universal spirit of Maa that nurtures, shelters, and illuminates the path. True to her Sindhi maiden name, <em>Sulachini</em> (سُلڇڻي &bull; सूलछणी)—signifying noble virtue (<em>sabhyata</em> &bull; سڀيتا / सभ्यता), auspicious grace (<em>sumangali</em> &bull; سُمنگلي / सुमंगली), and completeness of character (<em>lakshana</em> &bull; لڇڻ / लक्षण)—she stood come what may with unwavering faith (<em>shraddha</em> &bull; شرڌا / श्रद्धा) in MataRani Durga (ماتا راڻي دُرگا / माता राणी दुर्गा), honoring her lineage and ancestors through quiet resilience. 👣 👣 👣</p>
+  <div style="margin: 1rem 0 0.75rem; padding: 0.85rem 1.1rem; background: rgba(245, 201, 107, 0.1); border-left: 3px solid #f5c96b; border-radius: 0 10px 10px 0;">
+    <p style="color: #f8fafc; font-size: 0.95rem; line-height: 1.55; margin: 0;"><strong style="color: #f5c96b;">✨ The Spirit of This 101-Language Archive:</strong> <em>Honoring one’s own heritage openly invites every reader to cherish, celebrate, and stay deeply anchored to their own cultural roots—a timeless, priceless wealth.</em></p>
   </div>
+  <p style="color: #f5c96b; font-style: italic; font-weight: 600; font-size: 0.94rem; letter-spacing: 0.02em; text-shadow: 0 0 12px rgba(245, 201, 107, 0.3); margin-top: 0.65rem;">In quiet remembrance of my Mother, Kala Ramchand Chandiramani (n&eacute;e Sulachini &bull; سُلڇڻي / सूलछणी)</p>
+In quiet remembrance of my Mother, Kala Ramchand Chandiramani (n&eacute;e Sulachini &bull; سُلڇڻي / सूलछणी)</p>
+</div>
 
-  <script>
-    const translations = [];
-    function add(lang, lines) { translations.push({ lang, lines }); }
+<p>🔍 So you know what I am doing... who is the one doing it? 🔍</p>
+<p>🌍 To show the world what I am doing... who is the one doing it? 🌍</p>
 
-    add("🇿🇦 Afrikaans", [
-      "Sodat jy weet wat ek doen... wie is dit wat dit doen? 🔍",
-      "Om vir die wêreld te wys wat ek doen... wie is dit wat dit doen? 🌍",
-      "Wie is wie, hoeveel, waar is hulle—net daarheen bly kyk? 👀",
-      "Hoe hou ek myself vas aan die ware kern? ⚓",
-      "📌 Hou op om na die skare te kyk. Hulle pas is nie jou pad nie.",
-      "🔥 Vertrou op jou eie moeite. Wat jy in stilte bou, is wat werklik is.",
-      "⚓ Staan vas. Karakter en volharding weeg swaarder as enige syfers."
-    ]);
-
-    add("🇦🇱 Albanian (Shqip)", [
-      "Që ta dish se çfarë po bëj... kush është ai që po e bën? 🔍",
-      "Për t'i treguar botës se çfarë po bëj... kush është ai që po e bën? 🌍",
-      "Kush është kush, sa, ku janë ata—duke ndenjur e duke parë andej? 👀",
-      "Si ta mbaj veten të lidhur me thelbin e vërtetë? ⚓",
-      "📌 Ndalo së pari turmën. Ritmi i tyre nuk është rruga jote.",
-      "🔥 Besoji punës tënde. Ajo që ndërton në heshtje është e vërteta.",
-      "⚓ Qëndro i palëkundur. Karakteri dhe këmbëngulja peshojnë më shumë se çdo shifër."
-    ]);
-
-    add("🇪🇹 Amharic (አማርኛ)", [
-      "ምን እየሰራሁ እንደሆነ እንድታውቅ... እየሰራ ያለው ማን ነው? 🔍",
-      "ምን እየሰራሁ እንደሆነ ለዓለም ለማሳየት... እየሰራ ያለው ማን ነው? 🌍",
-      "ማን ማን ነው፣ ስንት ነው፣ የት ናቸው—ዝም ብሎ ወደዚያ ማየት? 👀",
-      "ራሴን ከእውነተኛው ማዕከል ጋር እንዴት አስይዛለሁ? ⚓",
-      "📌 ሕዝቡን መመልከት አቁም። የእነሱ ፍጥነት ያንተ መንገድ አይደለም።",
-      "🔥 በራስህ ሥራ እመን። በዝምታ የምትገነባው ነገር እውነተኛ ነው።",
-      "⚓ ጸንተህ ቁም። ባሕርይ እና ጽናት ከማንኛውም ቁጥር በላይ ይመዝናሉ።"
-    ]);
-
-    add("🇸🇦 Arabic (العربية)", [
-      "لكي تعرف ما أفعله... من هو الذي يفعله؟ 🔍",
-      "لأري العالم ما أفعله... من هو الذي يفعله؟ 🌍",
-      "من هو من، وكم، وأين هم—مجرد الجلوس والنظر إلى هناك؟ 👀",
-      "كيف أتمسك بالجوهر الحقيقي؟ ⚓",
-      "📌 توقف عن مراقبة الحشود. وتيرتهم ليست طريقك.",
-      "🔥 ثق بعملك الخاص. ما تبنيه في صمت هو الحقيقي.",
-      "⚓ اثبت مكانك. الشخصية والمثابرة أثقل وزناً من أي أرقام."
-    ]);
-
-    add("🇦🇲 Armenian (Հայերեն)", [
-      "Որպեսզի իմանաս, թե ինչ եմ անում... ո՞վ է այն անողը: 🔍",
-      "Աշխարհին ցույց տալու համար, թե ինչ եմ անում... ո՞վ է այն անողը: 🌍",
-      "Ով ով է, որքան, որտեղ են նրանք—պարզապես նստած այն կողմ նայելո՞վ: 👀",
-      "Ինչպե՞ս կառչեմ իրական միջուկից: ⚓",
-      "📌 Դադարիր հետևել ամբոխին: Նրանց տեմպը քո ճանապարհը չէ:",
-      "🔥 Վստահիր քո սեփական աշխատանքին: Այն, ինչ կառուցում ես լռության մեջ, իրական է:",
-      "⚓ Ամուր կանգնիր: Բնավորությունն ու համառությունը ավելի շատ են կշռում, քան ցանկացած թվեր:"
-    ]);
-
-    // === PASTE MORE add(...) BLOCKS BELOW THIS LINE ===
-add("🇦🇿 Azerbaijani (Azərbaycan)", [
-      "Nə etdiyimi biləsən deyə... bunu edən kimdir? 🔍",
-      "Nə etdiyimi dünyaya göstərmək üçün... bunu edən kimdir? 🌍",
-      "Kim kimdir, nə qədərdir, haradadırlar—sadəcə oturub oraya baxmaq? 👀",
-      "Özümü əsl özəyə necə bağlayım? ⚓",
-      "📌 Kütləni izləməyi dayandır. Onların tempi sənin yolun deyil.",
-      "🔥 Öz zəhmətinə güvən. Səssizlikdə qurduğun şey həqiqidir.",
-      "⚓ Möhkəm dayan. Xarakter və əzmkarlıq istənilən rəqəmdən daha ağır gəlir."
-    ]);
-
-    add("🇪🇸 Basque (Euskara)", [
-      "Zer egiten ari naizen jakin dezazun... nor da egiten ari dena? 🔍",
-      "Zer egiten ari naizen munduari erakusteko... nor da egiten ari dena? 🌍",
-      "Nor den nor, zenbat, non dauden—horra begira eserita egotea besterik ez? 👀",
-      "Nola eutsi neure buruari benetako muinean? ⚓",
-      "📌 Utzi jendetzari begiratzeari. Haien erritmoa ez da zure bidea.",
-      "🔥 Fidatu zure lanaz. Isiltasunean eraikitzen duzuna da benetakoa.",
-      "⚓ Eutsi tinko. Izakerak eta irmotasunak edozein zenbakik baino gehiago pisatzen dute."
-    ]);
-
-    add("🇧🇾 Belarusian (Беларуская)", [
-      "Каб ты ведаў, што я раблю... хто той, хто гэта робіць? 🔍",
-      "Каб паказаць свету, што я раблю... хто той, хто гэта робіць? 🌍",
-      "Хто ёсць хто, колькі, дзе яны—проста сядзець і глядзець туды? 👀",
-      "Як мне трымацца сапраўднай сутнасці? ⚓",
-      "📌 Перастань сачыць за натоўпам. Іх тэмп — не твой шлях.",
-      "🔥 Давярай уласнай працы. Тое, што ты будуеш у цішыні, і ёсць сапраўднае.",
-      "⚓ Стой цвёрда. Характар і настойлівасць важаць больш за любыя лічбы."
-    ]);
-
-    add("🇧🇩 Bengali (বাংলা)", [
-      "আমি কী করছি তা যেন তুমি জানো... কিন্তু কাজটা করছে কে? 🔍",
-      "আমি কী করছি তা বিশ্বকে দেখানোর জন্য... কিন্তু কাজটা করছে কে? 🌍",
-      "কে কী, কতটুকু, তারা কোথায়—শুধু বসে বসে ওদিকে তাকিয়ে থাকা? 👀",
-      "আমি কীভাবে নিজেকে আসল মূলের সাথে ধরে রাখব? ⚓",
-      "📌 ভিড়ের দিকে তাকানো বন্ধ করো। তাদের গতি তোমার পথ নয়।",
-      "🔥 নিজের কাজের ওপর ভরসা রাখো। নীরবে তুমি যা গড়ো, সেটাই আসল।",
-      "⚓ দৃঢ় হয়ে দাঁড়াও। যেকোনো সংখ্যার চেয়ে চরিত্র আর অধ্যবসায়ের ওজন অনেক বেশি।"
-    ]);
-
-    add("🇧🇦 Bosnian (Bosanski)", [
-      "Da bi znao šta radim... ko je taj koji to radi? 🔍",
-      "Da pokažem svijetu šta radim... ko je taj koji to radi? 🌍",
-      "Ko je ko, koliko, gdje su oni—samo sjediti i gledati tamo? 👀",
-      "Kako da se držim prave srži? ⚓",
-      "📌 Prestani gledati gomilu. Njihov tempo nije tvoj put.",
-      "🔥 Vjeruj u vlastiti rad. Ono što gradiš u tišini je ono što je stvarno.",
-      "⚓ Stoj čvrsto. Karakter i upornost teže više od bilo kakvih brojeva."
-    ]);
-
-    add("🇧🇬 Bulgarian (Български)", [
-      "За да знаеш какво правя... кой е този, който го прави? 🔍",
-      "За да покажа на света какво правя... кой е този, който го прави? 🌍",
-      "Кой кой е, колко, къде са те—просто да седиш и да гледаш натам? 👀",
-      "Как да се придържам към истинската същност? ⚓",
-      "📌 Спри да наблюдаваш тълпата. Тяхното темпо не е твоят път.",
-      "🔥 Вярвай в собствения си труд. Това, което градиш в тишина, е истинското.",
-      "⚓ Стой твърдо. Характерът и постоянството тежат повече от всякакви числа."
-    ]);
-
-    add("🇲🇲 Burmese (မြန်မာဘာသာ)", [
-      "ငါဘာလုပ်နေလဲ မင်းသိအောင်လို့... ဒါကို လုပ်နေတဲ့သူက ဘယ်သူလဲ? 🔍",
-      "ငါဘာလုပ်နေလဲ ကမ္ဘာကို ပြသဖို့... ဒါကို လုပ်နေတဲ့သူက ဘယ်သူလဲ? 🌍",
-      "ဘယ်သူက ဘယ်သူလဲ၊ ဘယ်လောက်လဲ၊ သူတို့ ဘယ်မှာလဲ—ဒီအတိုင်းထိုင်ပြီး ဟိုဘက်ကိုပဲ ငေးကြည့်နေတာလား? 👀",
-      "စစ်မှန်တဲ့ အနှစ်သာရကို ငါ့ကိုယ်ငါ ဘယ်လို ဆုပ်ကိုင်ထားမလဲ? ⚓",
-      "📌 လူအုပ်ကြီးကို ကြည့်နေတာ ရပ်လိုက်ပါ။ သူတို့ရဲ့ အရှိန်က မင်းရဲ့ လမ်းကြောင်း မဟုတ်ဘူး။",
-      "🔥 ကိုယ့်အလုပ်ကိုယ် ယုံကြည်ပါ။ တိတ်ဆိတ်စွာ တည်ဆောက်ထားတဲ့အရာကသာ အစစ်အမှန်ပါ။",
-      "⚓ ခိုင်ခိုင်မာမာ ရပ်တည်ပါ။ စိတ်ဓာတ်ကြံ့ခိုင်မှုနဲ့ ဇွဲလုံ့လက ဘယ်ကိန်းဂဏန်းထက်မဆို ပိုအလေးချိန်စီးပါတယ်။"
-    ]);
-
-    add("🇭🇰 Cantonese (廣東話)", [
-      "為咗畀你知道我做緊乜……但係做緊嘢嗰個係邊個？🔍",
-      "為咗畀全世界睇到我做緊乜……但係做緊嘢嗰個係邊個？🌍",
-      "邊個打邊個、有幾多、佢哋喺邊——淨係坐喺度望住嗰邊？👀",
-      "我點樣先可以捉實真正嘅核心？⚓",
-      "📌 唔好再望住班人潮。佢哋嘅步伐唔係你嘅路。",
-      "🔥 信自己落嘅苦功。你喺靜默入面建立嘅嘢先係真。",
-      "⚓ 企穩陣腳。品格同堅持比任何數字都更有份量。"
-    ]);
-
-    add("🇪🇸 Catalan (Català)", [
-      "Perquè sàpigues què estic fent... qui és el que ho està fent? 🔍",
-      "Per mostrar al món què estic fent... qui és el que ho està fent? 🌍",
-      "Qui és qui, quant, on són—només assegut mirant cap allà? 👀",
-      "Com m'aferro al nucli real? ⚓",
-      "📌 Deixa de mirar la multitud. El seu ritme no és el teu camí.",
-      "🔥 Confia en la teva pròpia feina. El que construeixes en silenci és el que és real.",
-      "⚓ Mantén-te ferm. El caràcter i la persistència pesen més que qualsevol xifra."
-    ]);
-
-    add("🇵🇭 Cebuano (Bisaya)", [
-      "Aron mahibalo ka sa akong gibuhat... kinsa man ang nagbuhat niini? 🔍",
-      "Aron ipakita sa kalibutan ang akong gibuhat... kinsa man ang nagbuhat niini? 🌍",
-      "Kinsa si kinsa, pila, asa na sila—naglingkod lang ug nagtan-aw didto? 👀",
-      "Unsaon nako paghawid sa akong kaugalingon ngadto sa tinuod nga kinauyokan? ⚓",
-      "📌 Hunong na sa pagtan-aw sa panon. Ang ilang dagan dili imong dalan.",
-      "🔥 Salig sa imong kaugalingong trabaho. Ang imong gitukod sa kahilom mao ang tinuod.",
-      "⚓ Barog nga malig-on. Ang kinaiya ug paglahutay mas bug-at kay sa bisan unsang numero."
-    ]);
-
-    add("🇨🇳 Chinese Simplified (简体中文)", [
-      "为了让你知道我在做什么……可真正在做事的人是谁？🔍",
-      "为了向世界展示我在做什么……可真正在做事的人是谁？🌍",
-      "谁是谁、有多少、他们在哪——只是坐在那里张望吗？👀",
-      "我该如何让自己坚守在真正的核心之上？⚓",
-      "📌 别再盯着人群看了。他们的节奏不是你的路。",
-      "🔥 相信你自己的耕耘。你在沉默中建立的一切才是真实的。",
-      "⚓ 站稳脚跟。品格与坚持的分量远胜过任何数字。"
-    ]);
-
-    add("🇹🇼 Chinese Traditional (繁體中文)", [
-      "為了讓你知道我在做什麼……可真正在做事的人是誰？🔍",
-      "為了向世界展示我在做什麼……可真正在做事的人是誰？🌍",
-      "誰是誰、有多少、他們在哪——只是坐在那裡張望嗎？👀",
-      "我該如何讓自己堅守在真正的核心之上？⚓",
-      "📌 別再盯著人群看了。他們的節奏不是你的路。",
-      "🔥 相信你自己的耕耘。你在沉默中建立的一切才是真實的。",
-      "⚓ 站穩腳跟。品格與堅持的份量遠勝過任何數字。"
-    ]);
-
-    add("🇭🇷 Croatian (Hrvatski)", [
-      "Da bi znao što radim... tko je taj koji to radi? 🔍",
-      "Da pokažem svijetu što radim... tko je taj koji to radi? 🌍",
-      "Tko je tko, koliko, gdje su oni—samo sjediti i gledati onamo? 👀",
-      "Kako da se držim prave srži? ⚓",
-      "📌 Prestani gledati gomilu. Njihov tempo nije tvoj put.",
-      "🔥 Vjeruj u vlastiti rad. Ono što gradiš u tišini je ono što je stvarno.",
-      "⚓ Stoj čvrsto. Karakter i upornost teže više od bilo kakvih brojki."
-    ]);
-
-    add("🇨🇿 Czech (Čeština)", [
-      "Abys věděl, co dělám... kdo je ten, kdo to dělá? 🔍",
-      "Abych světu ukázal, co dělám... kdo je ten, kdo to dělá? 🌍",
-      "Kdo je kdo, kolik, kde jsou—jen tak sedět a dívat se tam? 👀",
-      "Jak se udržím u skutečného jádra? ⚓",
-      "📌 Přestaň sledovat dav. Jejich tempo není tvoje cesta.",
-      "🔥 Věř své vlastní práci. To, co buduješ v tichu, je skutečné.",
-      "⚓ Stůj pevně. Charakter a vytrvalost váží víc než jakákoli čísla."
-    ]);
-
-    add("🇩🇰 Danish (Dansk)", [
-      "Så du ved, hvad jeg laver... hvem er den, der gør det? 🔍",
-      "For at vise verden, hvad jeg laver... hvem er den, der gør det? 🌍",
-      "Hvem er hvem, hvor meget, hvor er de—bare sidde og kigge derover? 👀",
-      "Hvordan holder jeg mig fast til den ægte kerne? ⚓",
-      "📌 Stop med at holde øje med mængden. Deres tempo er ikke din vej.",
-      "🔥 Stol på dit eget arbejde. Det, du bygger i stilhed, er det, der er ægte.",
-      "⚓ Stå fast. Karakter og vedholdenhed vejer tungere end nogen tal."
-    ]);
-add("🇳🇱 Dutch (Nederlands)", [
-      "Zodat je weet wat ik doe... wie is degene die het doet? 🔍",
-      "Om de wereld te laten zien wat ik doe... wie is degene die het doet? 🌍",
-      "Wie is wie, hoeveel, waar zijn ze—gewoon zitten en daarheen kijken? 👀",
-      "Hoe houd ik mezelf vast aan de echte kern? ⚓",
-      "📌 Stop met kijken naar de menigte. Hun tempo is niet jouw pad.",
-      "🔥 Vertrouw op je eigen werk. Wat je in stilte opbouwt, is wat echt is.",
-      "⚓ Sta stevig. Karakter en doorzettingsvermogen wegen zwaarder dan welke cijfers dan ook."
-    ]);
-
-    add("🇪🇪 Estonian (Eesti)", [
-      "Et sa teaksid, mida ma teen... kes on see, kes seda teeb? 🔍",
-      "Et näidata maailmale, mida ma teen... kes on see, kes seda teeb? 🌍",
-      "Kes on kes, kui palju, kus nad on—lihtsalt istuda ja sinna vaadata? 👀",
-      "Kuidas hoida end kinni tõelisest tuumast? ⚓",
-      "📌 Lõpeta rahvahulga jälgimine. Nende tempo ei ole sinu tee.",
-      "🔥 Usalda omaenda tööd. See, mida ehitad vaikuses, on tõeline.",
-      "⚓ Seisa kindlalt. Iseloom ja visadus kaaluvad rohkem kui mis tahes numbrid."
-    ]);
-
-    add("🇵🇭 Filipino / Tagalog", [
-      "Upang malaman mo kung ano ang ginagawa ko... sino ba ang gumagawa nito? 🔍",
-      "Upang ipakita sa mundo kung ano ang ginagawa ko... sino ba ang gumagawa nito? 🌍",
-      "Sino si sino, magkano, nasaan sila—nakaupo lang at nakatingin doon? 👀",
-      "Paano ko panghahawakan ang aking sarili sa tunay na ubod? ⚓",
-      "📌 Itigil ang panonood sa karamihan. Ang bilis nila ay hindi ang iyong landas.",
-      "🔥 Magtiwala sa sarili mong gawa. Ang binubuo mo sa katahimikan ang siyang totoo.",
-      "⚓ Tumayo nang matatag. Mas mabigat ang pagkatao at pagpupursigi kaysa sa anumang numero."
-    ]);
-
-    add("🇫🇮 Finnish (Suomi)", [
-      "Jotta tietäisit mitä teen... kuka on se, joka sen tekee? 🔍",
-      "Näyttääkseni maailmalle mitä teen... kuka on se, joka sen tekee? 🌍",
-      "Kuka on kuka, kuinka paljon, missä he ovat—vain istua ja katsella sinnepäin? 👀",
-      "Kuinka pidän itseni kiinni todellisessa ytimessä? ⚓",
-      "📌 Lopeta väkijoukon seuraaminen. Heidän tahtinsa ei ole sinun polkusi.",
-      "🔥 Luota omaan työhösi. Se, minkä rakennat hiljaisuudessa, on totta.",
-      "⚓ Seiso lujana. Luonne ja sinnikkyys painavat enemmän kuin mitkään numerot."
-    ]);
-
-    add("🇫🇷 French (Français)", [
-      "Pour que tu saches ce que je fais... qui est celui qui le fait ? 🔍",
-      "Pour montrer au monde ce que je fais... qui est celui qui le fait ? 🌍",
-      "Qui est qui, combien, où sont-ils—juste assis à regarder par là-bas ? 👀",
-      "Comment me maintenir ancré au véritable essentiel ? ⚓",
-      "📌 Arrête de regarder la foule. Leur rythme n'est pas ton chemin.",
-      "🔥 Fais confiance à ton propre travail. Ce que tu bâtis en silence est ce qui est réel.",
-      "⚓ Tiens bon. Le caractère et la persévérance pèsent plus lourd que n'importe quel chiffre."
-    ]);
-
-    add("🇪🇸 Galician (Galego)", [
-      "Para que saibas o que estou facendo... quen é o que o está facendo? 🔍",
-      "Para mostrarlle ao mundo o que estou facendo... quen é o que o está facendo? 🌍",
-      "Quen é quen, canto, onde están—simplemente sentado mirando cara alá? 👀",
-      "Como me manteño aferrado ao núcleo real? ⚓",
-      "📌 Deixa de mirar a multitude. O seu ritmo non é o teu camiño.",
-      "🔥 Confía no teu propio traballo. O que constrúes en silencio é o que é real.",
-      "⚓ Mantente firme. O carácter e a persistencia pesan máis ca calquera cifra."
-    ]);
-
-    add("🇬🇪 Georgian (ქართული)", [
-      "რომ იცოდე რას ვაკეთებ... ვინ არის ის, ვინც ამას აკეთებს? 🔍",
-      "რომ მსოფლიოს ვაჩვენო რას ვაკეთებ... ვინ არის ის, ვინც ამას აკეთებს? 🌍",
-      "ვინ ვინ არის, რამდენი, სად არიან—უბრალოდ ჯდომა და იქით ყურება? 👀",
-      "როგორ ჩავეჭიდო ნამდვილ არსს? ⚓",
-      "📌 შეწყვიტე ბრბოს ყურება. მათი ტემპი შენი გზა არ არის.",
-      "🔥 ენდე საკუთარ შრომას. ის, რასაც სიჩუმეში აშენებ, ნამდვილია.",
-      "⚓ მყარად იდექი. ხასიათი და შეუპოვრობა ნებისმიერ ციფრზე მეტს იწონის."
-    ]);
-
-    add("🇩🇪 German (Deutsch)", [
-      "Damit du weißt, was ich tue... wer ist derjenige, der es tut? 🔍",
-      "Um der Welt zu zeigen, was ich tue... wer ist derjenige, der es tut? 🌍",
-      "Wer ist wer, wie viel, wo sind sie—einfach dasitzen und dorthin schauen? 👀",
-      "Wie halte ich mich am wahren Kern fest? ⚓",
-      "📌 Hör auf, die Menge zu beobachten. Ihr Tempo ist nicht dein Weg.",
-      "🔥 Vertraue deiner eigenen Arbeit. Was du in der Stille aufbaust, ist das, was zählt.",
-      "⚓ Steh fest. Charakter und Ausdauer wiegen mehr als jede Zahl."
-    ]);
-
-    add("🇬🇷 Greek (Ελληνικά)", [
-      "Για να ξέρεις τι κάνω... ποιος είναι αυτός που το κάνει; 🔍",
-      "Για να δείξω στον κόσμο τι κάνω... ποιος είναι αυτός που το κάνει; 🌍",
-      "Ποιος είναι ποιος, πόσο, πού βρίσκονται—απλώς να κάθεσαι και να κοιτάς προς τα εκεί; 👀",
-      "Πώς να κρατηθώ στον πραγματικό πυρήνα; ⚓",
-      "📌 Σταμάτα να κοιτάζεις το πλήθος. Ο ρυθμός τους δεν είναι ο δικός σου δρόμος.",
-      "🔥 Εμπιστεύσου τη δική σου δουλειά. Ό,τι χτίζεις στη σιωπή είναι αυτό που είναι αληθινό.",
-      "⚓ Στάσου σταθερά. Ο χαρακτήρας και η επιμονή βαραίνουν περισσότερο από κάθε αριθμό."
-    ]);
-
-    add("🇮🇳 Gujarati (ગુજરાતી)", [
-      "હું શું કરી રહ્યો છું તે તને ખબર પડે... પણ તે કરનાર કોણ છે? 🔍",
-      "હું શું કરી રહ્યો છું તે દુનિયાને બતાવવા... પણ તે કરનાર કોણ છે? 🌍",
-      "કોણ કોણ છે, કેટલું, તેઓ ક્યાં છે—બસ બેસીને ત્યાં જોયા કરવું? 👀",
-      "હું મારી જાતને સાચા મૂળ સાથે કેવી રીતે પકડી રાખું? ⚓",
-      "📌 ભીડને જોવાનું બંધ કરો. તેમની ગતિ એ તમારો રસ્તો નથી.",
-      "🔥 તમારા પોતાના કામ પર વિશ્વાસ રાખો. મૌનમાં તમે જે બનાવો છો તે જ સાચું છે.",
-      "⚓ મક્કમ ઊભા રહો. કોઈપણ આંકડા કરતાં ચારિત્ર્ય અને ખંતનું વજન વધારે હોય છે."
-    ]);
-
-    add("🇭🇹 Haitian Creole (Kreyòl Ayisyen)", [
-      "Pou ou ka konnen sa m ap fè... kiyès ki moun k ap fè l la? 🔍",
-      "Pou montre lemonn antye sa m ap fè... kiyès ki moun k ap fè l la? 🌍",
-      "Kiyès ki kiyès, konbyen, ki kote yo ye—jis chita ap gade lòtbò a? 👀",
-      "Kijan pou m kenbe tèt mwen nan vrè nwayo a? ⚓",
-      "📌 Sispann gade foul moun yo. Vitès pa yo se pa chemen pa w.",
-      "🔥 Fè pwòp travay ou konfyans. Sa ou bati an silans se li ki reyèl.",
-      "⚓ Kanpe fèm. Karaktè ak pèseverans peze plis pase nenpòt chif."
-    ]);
-
-    add("🇳🇬 Hausa", [
-      "Domin ka san abin da nake yi... waye wanda yake yi? 🔍",
-      "Domin nuna wa duniya abin da nake yi... waye wanda yake yi? 🌍",
-      "Waye waye, nawa, ina suke—kawai a zauna ana kallo can? 👀",
-      "Ta yaya zan riƙe kaina ga ainihin tushe? ⚓",
-      "📌 Daina kallon taron jama'a. Gudunsu ba hanyarka ba ce.",
-      "🔥 Amince da aikinka. Abin da ka gina a cikin shiru shi ne na gaske.",
-      "⚓ Tsaya daram. Ɗabi'a da juriya sun fi kowane adadi nauyi."
-    ]);
-
-    add("🇺🇸 Hawaiian (ʻŌlelo Hawaiʻi)", [
-      "I ʻike ai ʻoe i kaʻu mea e hana nei... ʻo wai ka mea nāna e hana nei? 🔍",
-      "E hōʻike aku i ke ao i kaʻu mea e hana nei... ʻo wai ka mea nāna e hana nei? 🌍",
-      "ʻO wai ʻo wai, ʻehia, aia i hea lākou—e noho wale ana a nānā i laila? 👀",
-      "Pehea wau e paʻa ai iaʻu iho i ke kumu ʻoiaʻiʻo? ⚓",
-      "📌 E hoʻōki i ka nānā ʻana i ka lehulehu. ʻAʻole ko lākou wikiwiki kou ala.",
-      "🔥 E hilinaʻi i kāu hana ponoʻī. ʻO ka mea āu e kūkulu ai i loko o ka hāmau ka mea ʻoiaʻiʻo.",
-      "⚓ E kū paʻa. ʻOi aku ke kaumaha o ke ʻano maikaʻi a me ka hoʻomau ʻana mamua o nā helu a pau."
-    ]);
-
-    add("🇮🇱 Hebrew (עברית)", [
-      "כדי שתדע מה אני עושה... מי הוא זה שעושה את זה? 🔍",
-      "כדי להראות לעולם מה אני עושה... מי הוא זה שעושה את זה? 🌍",
-      "מי זה מי, כמה, איפה הם—פשוט לשבת ולהסתכל לשם? 👀",
-      "איך אני מחזיק את עצמי מחובר לליבה האמיתית? ⚓",
-      "📌 תפסיק להסתכל על ההמון. הקצב שלהם הוא לא הדרך שלך.",
-      "🔥 תאמין בעבודה שלך. מה שאתה בונה בשקט הוא הדבר האמיתי.",
-      "⚓ עמוד איתן. אופי והתמדה שוקלים יותר מכל מספר."
-    ]);
-
-    add("🇮🇳 Hindi (हिन्दी)", [
-      "ताकि तुम्हें पता चले कि मैं क्या कर रहा हूँ... पर इसे करने वाला कौन है? 🔍",
-      "दुनिया को यह दिखाने के लिए कि मैं क्या कर रहा हूँ... पर इसे करने वाला कौन है? 🌍",
-      "कौन क्या है, कितना है, वे कहाँ हैं—बस बैठे-बैठे उधर ही देखते रहना? 👀",
-      "मैं खुद को असली जड़ से कैसे जोड़े रखूँ? ⚓",
-      "📌 भीड़ को देखना बंद करो। उनकी रफ़्तार तुम्हारा रास्ता नहीं है।",
-      "🔥 अपने खुद के काम पर भरोसा रखो। जो तुम खामोशी में बनाते हो, वही असली है।",
-      "⚓ डटकर खड़े रहो। किसी भी आंकड़े से ज़्यादा वज़न चरित्र और लगन का होता है।"
-    ]);
- add("🇭🇺 Hungarian (Magyar)", [
-      "Hogy tudd, mit csinálok... ki az, aki csinálja? 🔍",
-      "Hogy megmutassam a világnak, mit csinálok... ki az, aki csinálja? 🌍",
-      "Ki kicsoda, mennyi, hol vannak—csak ülni és oda nézni? 👀",
-      "Hogyan tartsam magam a valódi lényeghez? ⚓",
-      "📌 Hagyd abba a tömeg figyelését. Az ő tempójuk nem a te utad.",
-      "🔥 Bízz a saját munkádban. Amit csendben építesz, az az igazi.",
-      "⚓ Állj szilárdan. A jellem és a kitartás többet nyom a latban, mint bármilyen szám."
-    ]);
-
-    add("🇮🇸 Icelandic (Íslenska)", [
-      "Svo þú vitir hvað ég er að gera... hver er sá sem gerir það? 🔍",
-      "Til að sýna heiminum hvað ég er að gera... hver er sá sem gerir það? 🌍",
-      "Hver er hver, hversu mikið, hvar eru þau—bara að sitja og horfa þangað? 👀",
-      "Hvernig held ég mér við hinn raunverulega kjarna? ⚓",
-      "📌 Hættu að fylgjast með mannfjöldanum. Þeirra hraði er ekki þín leið.",
-      "🔥 Treystu þínu eigin verki. Það sem þú byggir í þögn er það sem er raunverulegt.",
-      "⚓ Stattu fast. Karakter og þrautseigja vega þyngra en nokkrar tölur."
-    ]);
-
-    add("🇳🇬 Igbo", [
-      "Ka i wee mara ihe m na-eme... onye bụ onye na-eme ya? 🔍",
-      "Iji gosi ụwa ihe m na-eme... onye bụ onye na-eme ya? 🌍",
-      "Onye bụ onye, ole, ebee ka ha nọ—naanị ịnọdụ ala na-ele anya n'ebe ahụ? 👀",
-      "Kedu ka m ga-esi jide onwe m n'ezi isi ihe? ⚓",
-      "📌 Kwụsị ile ìgwè mmadụ anya. Ọsọ ha abụghị ụzọ gị.",
-      "🔥 Tụkwasị ọrụ gị obi. Ihe ị na-ewu na nzuzo bụ eziokwu.",
-      "⚓ Guzosie ike. Àgwà na ntachi obi dị arọ karịa ọnụọgụgụ ọ bụla."
-    ]);
-
-    add("🇮🇩 Indonesian (Bahasa Indonesia)", [
-      "Agar kamu tahu apa yang sedang kulakukan... siapa sebenarnya yang melakukannya? 🔍",
-      "Untuk menunjukkan kepada dunia apa yang kulakukan... siapa sebenarnya yang melakukannya? 🌍",
-      "Siapa yang mana, berapa banyak, di mana mereka—hanya duduk dan menatap ke sana? 👀",
-      "Bagaimana caraku berpegang teguh pada inti yang sebenarnya? ⚓",
-      "📌 Berhentilah mengawasi keramaian. Langkah mereka bukanlah jalanmu.",
-      "🔥 Percayalah pada kerja kerasmu sendiri. Apa yang kamu bangun dalam diam itulah yang nyata.",
-      "⚓ Berdirilah dengan teguh. Karakter dan ketekunan jauh lebih berbobot daripada angka mana pun."
-    ]);
-
-    add("🇮🇪 Irish (Gaeilge)", [
-      "Chun go mbeidh a fhios agat cad atá ar siúl agam... cé hé an té atá á dhéanamh? 🔍",
-      "Chun a thaispeáint don domhan cad atá ar siúl agam... cé hé an té atá á dhéanamh? 🌍",
-      "Cé hé cé, cé mhéad, cá bhfuil siad—ach ina suí agus ag féachaint anonn? 👀",
-      "Conas a choinním mé féin greamaithe den fhíor-chroílár? ⚓",
-      "📌 Stop ag breathnú ar an slua. Ní hé a luas féin do chonairse.",
-      "🔥 Cuir muinín i do chuid oibre féin. Is é an rud a thógann tú sa chiúnas atá fíor.",
-      "⚓ Seas go daingean. Tá níos mó meáchain i gcarachtar agus i mbuanseasmhacht ná in aon uimhreacha."
-    ]);
-
-    add("🇮🇹 Italian (Italiano)", [
-      "Affinché tu sappia cosa sto facendo... chi è colui che lo sta facendo? 🔍",
-      "Per mostrare al mondo cosa sto facendo... chi è colui che lo sta facendo? 🌍",
-      "Chi è chi, quanto, dove sono—semplicemente seduti a guardare da quella parte? 👀",
-      "Come faccio a tenermi saldo al vero nucleo? ⚓",
-      "📌 Smetti di guardare la folla. Il loro passo non è il tuo cammino.",
-      "🔥 Fidati del tuo stesso lavoro. Ciò che costruisci in silenzio è ciò che è reale.",
-      "⚓ Resta saldo. Il carattere e la perseveranza pesano più di qualsiasi numero."
-    ]);
-
-    add("🇯🇵 Japanese (日本語)", [
-      "私が何をしているか知ってもらうために……それを行っているのは誰なのか？🔍",
-      "私が何をしているか世界に示すために……それを行っているのは誰なのか？🌍",
-      "誰が誰で、どれだけいて、どこにいるのか——ただ座ってあちらを見つめているだけなのか？👀",
-      "どうすれば自分を本当の本質につなぎとめておけるのか？⚓",
-      "📌 群衆を見るのはやめよう。彼らのペースはあなたの道ではない。",
-      "🔥 自分自身の努力を信じよう。静寂の中で築き上げたものこそが本物だ。",
-      "⚓ 揺るぎなく立ち続けよう。人格と粘り強さは、どんな数字よりも重みがある。"
-    ]);
-
-    add("🇮🇩 Javanese (Basa Jawa)", [
-      "Supaya kowe ngerti apa sing tak tindakake... sapa sejatine sing nindakake? 🔍",
-      "Kanggo nuduhake marang donya apa sing tak tindakake... sapa sejatine sing nindakake? 🌍",
-      "Sapa sing sapa, pira, ana ing ngendi dheweke—mung lungguh lan nyawang mrana? 👀",
-      "Kepiye caraku nyekeli awakku dhewe marang inti sing sejati? ⚓",
-      "📌 Mandhega nyawang wong akeh. Jangkah lakune dudu dalanmu.",
-      "🔥 Pracayaa marang gaweanmu dhewe. Apa sing mbok bangun ing sepi iku sing nyata.",
-      "⚓ Ngadega sing jejeg. Watak lan ketekunan luwih abot bobote tinimbang angka apa wae."
-    ]);
-
-    add("🇮🇳 Kannada (ಕನ್ನಡ)", [
-      "ನಾನು ಏನು ಮಾಡುತ್ತಿದ್ದೇನೆಂದು ನಿನಗೆ ತಿಳಿಯಲು... ಅದನ್ನು ಮಾಡುತ್ತಿರುವವರು ಯಾರು? 🔍",
-      "ನಾನು ಏನು ಮಾಡುತ್ತಿದ್ದೇನೆಂದು ಜಗತ್ತಿಗೆ ತೋರಿಸಲು... ಅದನ್ನು ಮಾಡುತ್ತಿರುವವರು ಯಾರು? 🌍",
-      "ಯಾರು ಯಾರು, ಎಷ್ಟು, ಅವರು ಎಲ್ಲಿದ್ದಾರೆ—ಸುಮ್ಮನೆ ಕುಳಿತು ಅತ್ತ ನೋಡುತ್ತಿರುವುದಷ್ಟೇನಾ? 👀",
-      "ನನ್ನನ್ನು ನಿಜವಾದ ತಿರುಳಿಗೆ ನಾನು ಹೇಗೆ ಹಿಡಿದಿಟ್ಟುಕೊಳ್ಳಲಿ? ⚓",
-      "📌 ಗುಂಪನ್ನು ನೋಡುವುದನ್ನು ನಿಲ್ಲಿಸಿ. ಅವರ ವೇಗ ನಿಮ್ಮ ದಾರಿಯಲ್ಲ.",
-      "🔥 ನಿಮ್ಮ ಸ್ವಂತ ಕೆಲಸವನ್ನು ನಂಬಿರಿ. ಮೌನದಲ್ಲಿ ನೀವು ಕಟ್ಟುವುದೇ ನಿಜವಾದದ್ದು.",
-      "⚓ ದೃಢವಾಗಿ ನಿಲ್ಲಿರಿ. ಯಾವುದೇ ಸಂಖ್ಯೆಗಳಿಗಿಂತ ವ್ಯಕ್ತಿತ್ವ ಮತ್ತು ಛಲಕ್ಕೆ ಹೆಚ್ಚು ತೂಕವಿದೆ."
-    ]);
-
-    add("🇰🇿 Kazakh (Қазақ тілі)", [
-      "Менің не істеп жатқанымды білуің үшін... оны істеп жатқан кім? 🔍",
-      "Менің не істеп жатқанымды әлемге көрсету үшін... оны істеп жатқан кім? 🌍",
-      "Кімнің кім екені, қанша екені, қайда екені—жай ғана отырып, сол жаққа қарау ма? 👀",
-      "Өзімді шынайы өзекке қалай байлап ұстаймын? ⚓",
-      "📌 Топырға қарауды тоқтат. Олардың қарқыны — сенің жолың емес.",
-      "🔥 Өз еңбегіңе сен. Үнсіздікте тұрғызған нәрсең ғана шынайы.",
-      "⚓ Нық тұр. Мінез бен табандылық кез келген саннан ауыр тартады."
-    ]);
-
-    add("🇰🇭 Khmer (ភាសាខ្មែរ)", [
-      "ដើម្បីឱ្យអ្នកដឹងថាខ្ញុំកំពុងធ្វើអ្វី... តើអ្នកណាជាអ្នកធ្វើវា? 🔍",
-      "ដើម្បីបង្ហាញពិភពលោកនូវអ្វីដែលខ្ញុំកំពុងធ្វើ... តើអ្នកណាជាអ្នកធ្វើវា? 🌍",
-      "អ្នកណាជាអ្នកណា ប៉ុន្មាន ពួកគេនៅឯណា—គ្រាន់តែអង្គុយហើយសម្លឹងទៅទីនោះឬ? 👀",
-      "តើខ្ញុំត្រូវតោងខ្លួនឯងទៅនឹងស្នូលពិតប្រាកដដោយរបៀបណា? ⚓",
-      "📌 ឈប់សម្លឹងមើលហ្វូងមនុស្សទៀតទៅ។ ល្បឿនរបស់ពួកគេមិនមែនជាផ្លូវរបស់អ្នកទេ។",
-      "🔥 ជឿជាក់លើការងាររបស់ខ្លួនឯង។ អ្វីដែលអ្នកសាងសង់ក្នុងភាពស្ងៀមស្ងាត់ទើបជារឿងពិត។",
-      "⚓ ឈរឱ្យរឹងមាំ។ ចរិតលក្ខណៈ និងការតស៊ូព្យាយាមមានទម្ងន់ធ្ងន់ជាងតួលេខណាៗទាំងអស់។"
-    ]);
-
-    add("🇷🇼 Kinyarwanda", [
-      "Kugira ngo umenye ibyo nkora... ni nde ubikora? 🔍",
-      "Kugira ngo nereke isi ibyo nkora... ni nde ubikora? 🌍",
-      "Ni nde ni nde, bingahe, bari hehe—kwicara gusa ureba hariya? 👀",
-      "Nakwifata nte ku muzi w'ukuri? ⚓",
-      "📌 Hagarika kureba imbaga. Umuvuduko wabo si yo nzira yawe.",
-      "🔥 Izere umurimo wawe bwite. Ibyo wubaka mu ituze ni byo by'ukuri.",
-      "⚓ Hagarara ushikamye. Imico myiza n'umuhate biraremereye kurusha imibare iyo ari yo yose."
-    ]);
-
-    add("🇰🇷 Korean (한국어)", [
-      "내가 무엇을 하고 있는지 당신이 알도록... 그것을 하고 있는 사람은 누구인가? 🔍",
-      "내가 무엇을 하고 있는지 세상에 보여주기 위해... 그것을 하고 있는 사람은 누구인가? 🌍",
-      "누가 누구인지, 얼마나 되는지, 어디에 있는지—그저 앉아서 저쪽만 바라보고 있는가? 👀",
-      "어떻게 해야 나 자신을 진정한 본질에 붙들어 둘 수 있을까? ⚓",
-      "📌 군중을 바라보는 것을 멈춰라. 그들의 속도는 당신의 길이 아니다.",
-      "🔥 자신의 노력을 믿어라. 침묵 속에서 쌓아 올린 것이 진짜다.",
-      "⚓ 굳건히 서라. 인격과 끈기는 그 어떤 숫자보다 더 무거운 가치를 지닌다."
-    ]);
-
-    add("🇮🇶 Kurdish Kurmanji (Kurdî)", [
-      "Da ku tu bizanî ez çi dikim... kî ye ew kesê ku dike? 🔍",
-      "Ji bo ku ez nîşanî cîhanê bidim ez çi dikim... kî ye ew kesê ku dike? 🌍",
-      "Kî kî ye, çiqas e, ew li ku ne—tenê rûniştin û li wê derê nihêrîn? 👀",
-      "Ez çawa xwe bi kakilê rastîn ve girê bidim? ⚓",
-      "📌 Dev ji temaşekirina elaletê berde. Leza wan ne riya te ye.",
-      "🔥 Baweriya xwe bi keda xwe bîne. Tiştê ku tu di bêdengiyê de ava dikî rast e.",
-      "⚓ Qewî bisekine. Karakter û berxwedan ji hemû hejmaran girantir in."
-    ]);
-
-    add("🇰🇬 Kyrgyz (Кыргызча)", [
-      "Менин эмне кылып жатканымды билишиң үчүн... аны кылып жаткан ким? 🔍",
-      "Менин эмне кылып жатканымды дүйнөгө көрсөтүү үчүн... аны кылып жаткан ким? 🌍",
-      "Ким ким, канча, алар кайда—жөн гана отуруп алып ошол жакты карообу? 👀",
-      "Өзүмдү чыныгы өзөккө кантип байлап кармайм? ⚓",
-      "📌 Элдин сүрмө тобун кароону токтот. Алардын ыргагы сенин жолуң эмес.",
-      "🔥 Өз эмгегиңе ишен. Жымжырттыкта курган нерсең гана чыныгы.",
-      "⚓ Бекем тур. Мүнөз жана туруктуулук кандай гана сандардан болбосун оордук кылат."
-    ]);
-
-add("🇱🇦 Lao (ລາວ)", [
-      "ເພື່ອໃຫ້ເຈົ້າຮູ້ວ່າຂ້ອຍກຳລັງເຮັດຫຍັງ... ແມ່ນໃຜທີ່ເປັນຄົນເຮັດມັນ? 🔍",
-      "ເພື່ອສະແດງໃຫ້ໂລກຮູ້ວ່າຂ້ອຍກຳລັງເຮັດຫຍັງ... ແມ່ນໃຜທີ່ເປັນຄົນເຮັດມັນ? 🌍",
-      "ໃຜເປັນໃຜ, ເທົ່າໃດ, ພວກເຂົາຢູ່ໃສ—ພຽງແຕ່ນັ່ງແລ້ວຫຼຽວເບິ່ງໄປທາງນັ້ນບໍ? 👀",
-      "ຂ້ອຍຈະຍຶດໝັ້ນຕົນເອງໄວ້ກັບແກ່ນແທ້ໄດ້ແນວໃດ? ⚓",
-      "📌 ເຊົາເບິ່ງຝູງຊົນໄດ້ແລ້ວ. ຈັງຫວະຂອງພວກເຂົາບໍ່ແມ່ນເສັ້ນທາງຂອງເຈົ້າ.",
-      "🔥 ເຊື່ອໝັ້ນໃນຜົນງານຂອງຕົນເອງ. ສິ່ງທີ່ເຈົ້າສ້າງຂຶ້ນໃນຄວາມງຽບສະຫງົບຄືສິ່ງທີ່ແທ້ຈິງ.",
-      "⚓ ຢືນຢັດໃຫ້ໝັ້ນຄົງ. ນິໄສໃຈຄໍ ແລະ ຄວາມພາກພຽນມີນ້ຳໜັກຫຼາຍກວ່າຕົວເລກໃດໆ."
-    ]);
-
-    add("🇱🇻 Latvian (Latviešu)", [
-      "Lai tu zinātu, ko es daru... kurš ir tas, kurš to dara? 🔍",
-      "Lai parādītu pasaulei, ko es daru... kurš ir tas, kurš to dara? 🌍",
-      "Kurš ir kurš, cik daudz, kur viņi ir—tikai sēdēt un skatīties uz turieni? 👀",
-      "Kā lai es pieturos pie patiesā kodola? ⚓",
-      "📌 Beidz vērot pūli. Viņu temps nav tavs ceļš.",
-      "🔥 Uzticies savam darbam. Tas, ko tu uzbūvē klusumā, ir īsts.",
-      "⚓ Stāvi nelokāmi. Raksturs un neatlaidība sver vairāk par jebkuriem skaitļiem."
-    ]);
-
-    add("🇱🇹 Lithuanian (Lietuvių)", [
-      "Kad žinotum, ką aš darau... kas yra tas, kuris tai daro? 🔍",
-      "Kad parodyčiau pasauliui, ką aš darau... kas yra tas, kuris tai daro? 🌍",
-      "Kas yra kas, kiek, kur jie yra—tiesiog sėdėti ir žiūrėti tenai? 👀",
-      "Kaip man išlaikyti save prie tikrosios šerdies? ⚓",
-      "📌 Nustok stebėti minią. Jų tempas nėra tavo kelias.",
-      "🔥 Pasitikėk savo paties darbu. Tai, ką sukuri tyloje, yra tikra.",
-      "⚓ Stovėk tvirtai. Charakteris ir atkaklumas sveria daugiau nei bet kokie skaičiai."
-    ]);
-
-    add("🇱🇺 Luxembourgish (Lëtzebuergesch)", [
-      "Fir datt s du weess, wat ech maachen... wien ass deen, deen et mécht? 🔍",
-      "Fir der Welt ze weisen, wat ech maachen... wien ass deen, deen et mécht? 🌍",
-      "Wien ass wien, wéi vill, wou si se—einfach do sëtzen an dohinner kucken? 👀",
-      "Wéi halen ech mech um richtege Kär fest? ⚓",
-      "📌 Hal op, d'Mass ze beobachten. Hiren Tempo ass net däi Wee.",
-      "🔥 Vertrau op deng eegen Aarbecht. Wat s du an der Rou opbaus, ass dat, wat zielt.",
-      "⚓ Stei fest. Charakter an Ausdauer weie méi wéi all Zuelen."
-    ]);
-
-    add("🇲🇰 Macedonian (Македонски)", [
-      "За да знаеш што правам... кој е тој што го прави тоа? 🔍",
-      "За да му покажам на светот што правам... кој е тој што го прави тоа? 🌍",
-      "Кој е кој, колку, каде се тие—само да седиш и да гледаш натаму? 👀",
-      "Како да се држам до вистинската срж? ⚓",
-      "📌 Престани да ја набљудуваш толпата. Нивното темпо не е твојот пат.",
-      "🔥 Верувај во сопствениот труд. Она што го градиш во тишина е вистинското.",
-      "⚓ Стој цврсто. Карактерот и упорноста тежат повеќе од какви било бројки."
-    ]);
-
-    add("🇲🇬 Malagasy", [
-      "Mba hahafantaranao izay ataoko... iza moa no manao izany? 🔍",
-      "Mba hanehoana amin'izao tontolo izao izay ataoko... iza moa no manao izany? 🌍",
-      "Iza no iza, ohatrinona, aiza izy ireo—mipetraka fotsiny sy mijery any? 👀",
-      "Ahoana no hihazonako ny tenako amin'ny tena fotony? ⚓",
-      "📌 Atsaharo ny fijerena ny vahoaka. Tsy lalanao ny hafainganam-pandehany.",
-      "🔥 Matokia ny asanao manokana. Izay aorinao ao anatin'ny fahanginana no tena izy.",
-      "⚓ Mijoroa mafy. Ny toetra sy ny fikirizana dia mavesatra kokoa noho ny isa rehetra."
-    ]);
-
-    add("🇲🇾 Malay (Bahasa Melayu)", [
-      "Supaya kamu tahu apa yang sedang aku lakukan... siapa sebenarnya yang melakukannya? 🔍",
-      "Untuk menunjukkan kepada dunia apa yang sedang aku lakukan... siapa sebenarnya yang melakukannya? 🌍",
-      "Siapa yang mana, berapa banyak, di mana mereka—sekadar duduk dan memandang ke sana? 👀",
-      "Bagaimana untuk aku berpaut teguh pada teras yang sebenar? ⚓",
-      "📌 Berhenti memerhatikan orang ramai. Rentak mereka bukan jalanmu.",
-      "🔥 Percaya pada hasil kerjamu sendiri. Apa yang kamu bina dalam diam itulah yang nyata.",
-      "⚓ Berdiri teguh. Keperibadian dan ketekunan lebih berat nilainya daripada sebarang angka."
-    ]);
-
-    add("🇮🇳 Malayalam (മലയാളം)", [
-      "ഞാൻ എന്താണ് ചെയ്യുന്നതെന്ന് നീ അറിയാൻ... അത് ചെയ്യുന്നത് ആരാണ്? 🔍",
-      "ഞാൻ എന്താണ് ചെയ്യുന്നതെന്ന് ലോകത്തെ കാണിക്കാൻ... അത് ചെയ്യുന്നത് ആരാണ്? 🌍",
-      "ആരാണ് ആര്, എത്രയുണ്ട്, അവർ എവിടെയാണ്—വെറുതെ ഇരുന്ന് അങ്ങോട്ട് നോക്കിയിരിക്കുകയാണോ? 👀",
-      "എനിക്ക് എന്നെത്തന്നെ യഥാർത്ഥ കാമ്പിൽ എങ്ങനെ പിടിച്ചുനിർത്താനാകും? ⚓",
-      "📌 ആൾക്കൂട്ടത്തെ നോക്കുന്നത് നിർത്തുക. അവരുടെ വേഗത നിന്റെ പാതയല്ല.",
-      "🔥 നിന്റെ സ്വന്തം പ്രയത്നത്തിൽ വിശ്വസിക്കുക. നിശബ്ദതയിൽ നീ പടുത്തുയർത്തുന്നതാണ് യാഥാർത്ഥ്യം.",
-      "⚓ ഉറച്ചുനിൽക്കുക. ഏതൊരു അക്കങ്ങളേക്കാളും ഭാരം സ്വഭാവഗുണത്തിനും സ്ഥിരോത്സാഹത്തിനുമാണ്."
-    ]);
-
-    add("🇲🇹 Maltese (Malti)", [
-      "Biex tkun taf x'qed nagħmel... min hu dak li qed jagħmlu? 🔍",
-      "Biex nuri lid-dinja x'qed nagħmel... min hu dak li qed jagħmlu? 🌍",
-      "Min hu min, kemm, fejn huma—sempliċement bilqiegħda tħares lejn hemm? 👀",
-      "Kif inżomm lili nnifsi mal-qalba vera? ⚓",
-      "📌 Ieqaf ħares lejn il-folla. Il-pass tagħhom mhuwiex triqtek.",
-      "🔥 Afda f'xogħlok stess. Dak li tibni fis-skiet huwa dak li hu reali.",
-      "⚓ Żomm sod. Il-karattru u l-perseveranza jiżnu aktar minn kwalunkwe numru."
-    ]);
-
-    add("🇳🇿 Māori (Te Reo Māori)", [
-      "Kia mōhio ai koe ki tāku e mahi nei... ko wai te tangata e mahi ana? 🔍",
-      "Hei whakaatu ki te ao i tāku e mahi nei... ko wai te tangata e mahi ana? 🌍",
-      "Ko wai ko wai, e hia, kei hea rātou—e noho noa ana me te titiro atu ki reira? 👀",
-      "Me pēhea ahau e pupuri ai i a au anō ki te pūtake tūturu? ⚓",
-      "📌 Kāti te mātakitaki i te mano. Ehara tō rātou tere i tō ara.",
-      "🔥 Whakawhirinaki ki tāu ake mahi. Ko tāu e hanga ai i roto i te marino te mea tūturu.",
-      "⚓ Tū pakari. He taumaha ake te ngākau pono me te manawanui i ngā tau katoa."
-    ]);
-
-    add("🇮🇳 Marathi (मराठी)", [
-      "मी काय करत आहे हे तुला समजावे म्हणून... पण ते करणारा कोण आहे? 🔍",
-      "मी काय करत आहे हे जगाला दाखवण्यासाठी... पण ते करणारा कोण आहे? 🌍",
-      "कोण कोण आहे, किती आहे, ते कुठे आहेत—फक्त बसून तिकडे पाहत राहणे? 👀",
-      "मी स्वतःला खऱ्या गाभ्याशी कसे जोडून ठेवू? ⚓",
-      "📌 गर्दीकडे पाहणे थांबवा. त्यांचा वेग हा तुमचा मार्ग नाही.",
-      "🔥 तुमच्या स्वतःच्या कामावर विश्वास ठेवा. शांततेत तुम्ही जे घडवता तेच खरे आहे.",
-      "⚓ ठामपणे उभे राहा. कोणत्याही आकड्यांपेक्षा चारित्र्य आणि चिकाटीचे वजन जास्त असते."
-    ]);
-
-    add("🇲🇳 Mongolian (Монгол)", [
-      "Миний юу хийж байгааг чи мэдэхийн тулд... үүнийг хийж байгаа хүн нь хэн бэ? 🔍",
-      "Миний юу хийж байгааг дэлхийд харуулахын тулд... үүнийг хийж байгаа хүн нь хэн бэ? 🌍",
-      "Хэн нь хэн бэ, хэр их вэ, тэд хаана байна—зүгээр л суугаад тийшээ хараад байх уу? 👀",
-      "Би өөрийгөө жинхэнэ мөн чанарт хэрхэн барьж тогтоох вэ? ⚓",
-      "📌 Олон түмнийг ажиглахаа боль. Тэдний хурд бол чиний зам биш.",
-      "🔥 Өөрийнхөө хөдөлмөрт итгэ. Чимээгүйхэн босгосон зүйл чинь л бодит.",
-      "⚓ Бат зогс. Зан чанар, тууштай байдал ямар ч тооноос илүү жинтэй."
-    ]);
-
-    add("🇳🇵 Nepali (नेपाली)", [
-      "मैले के गरिरहेको छु तिमीले थाहा पाओस् भनेर... तर यो गर्ने को हो? 🔍",
-      "मैले के गरिरहेको छु संसारलाई देखाउनको लागि... तर यो गर्ने को हो? 🌍",
-      "को को हो, कति छ, तिनीहरू कहाँ छन्—त्यसै बसेर उतैतिर हेरिरहने? 👀",
-      "म आफूलाई वास्तविक मूल तत्त्वमा कसरी अड्याएर राखूँ? ⚓",
-      "📌 भीडलाई हेर्न बन्द गर। तिनीहरूको गति तिम्रो बाटो होइन।",
-      "🔥 आफ्नै काममा विश्वास गर। मौनतामा तिमीले जे निर्माण गर्छौ, त्यही वास्तविक हो।",
-      "⚓ दृढ भएर उभिऊ। कुनै पनि संख्याभन्दा चरित्र र निरन्तरताको तौल भारी हुन्छ।"
-    ]);
-
-    add("🇳🇴 Norwegian (Norsk)", [
-      "Så du vet hva jeg gjør... hvem er den som gjør det? 🔍",
-      "For å vise verden hva jeg gjør... hvem er den som gjør det? 🌍",
-      "Hvem er hvem, hvor mye, hvor er de—bare sitte og se dit bort? 👀",
-      "Hvordan holder jeg meg fast til den ekte kjernen? ⚓",
-      "📌 Slutt å se på mengden. Deres tempo er ikke din vei.",
-      "🔥 Stol på ditt eget arbeid. Det du bygger i stillhet, er det som er ekte.",
-      "⚓ Stå støtt. Karakter og utholdenhet veier tyngre enn noen tall."
-    ]);
-
-    add("🇮🇳 Odia (ଓଡ଼ିଆ)", [
-      "ମୁଁ କ’ଣ କରୁଛି ତାହା ତୁମେ ଜାଣିବା ପାଇଁ... କିନ୍ତୁ ଏହାକୁ କରୁଥିବା ବ୍ୟକ୍ତି କିଏ? 🔍",
-      "ମୁଁ କ’ଣ କରୁଛି ତାହା ଦୁନିଆକୁ ଦେଖାଇବା ପାଇଁ... କିନ୍ତୁ ଏହାକୁ କରୁଥିବା ବ୍ୟକ୍ତି କିଏ? 🌍",
-      "କିଏ କିଏ, କେତେ, ସେମାନେ କେଉଁଠି ଅଛନ୍ତି—କେବଳ ବସି ସେଆଡ଼େ ଚାହିଁ ରହିବା? 👀",
-      "ମୁଁ ନିଜକୁ ପ୍ରକୃତ ମୂଳତତ୍ତ୍ୱ ସହ କିପରି ବାନ୍ଧି ରଖିବି? ⚓",
-      "📌 ଭିଡ଼କୁ ଦେଖିବା ବନ୍ଦ କର। ସେମାନଙ୍କ ଗତି ତୁମର ପଥ ନୁହେଁ।",
-      "🔥 ନିଜ କାମ ଉପରେ ଭରସା ରଖ। ନୀରବତାରେ ତୁମେ ଯାହା ଗଢ଼, ତାହା ହିଁ ସତ୍ୟ।",
-      "⚓ ଦୃଢ଼ ହୋଇ ଠିଆ ହୁଅ। ଯେକୌଣସି ସଂଖ୍ୟା ଅପେକ୍ଷା ଚରିତ୍ର ଓ ନିଷ୍ଠାର ଓଜନ ଅଧିକ।"
-    ]);
-
-add("🇦🇫 Pashto (پښتو)", [
-      "د دې لپاره چې ته پوه شې زه څه کوم... هغه څوک دی چې دا کار کوي؟ 🔍",
-      "د دې لپاره چې نړۍ ته وښیم زه څه کوم... هغه څوک دی چې دا کار کوي؟ 🌍",
-      "څوک څوک دی، څومره دی، دوی چیرته دي—یوازې ناست او هلته کتل؟ 👀",
-      "زه څنګه ځان له اصلي هستې سره کلک وساتم؟ ⚓",
-      "📌 د ګڼې ګوڼې لیدل بند کړئ. د دوی چټکتیا ستاسو لاره نه ده.",
-      "🔥 پر خپل کار باور وکړئ. هغه څه چې تاسو یې په چوپتیا کې جوړوئ، هماغه ریښتیا دي.",
-      "⚓ کلک ودریږئ. شخصیت او استقامت تر هر ډول شمېرو ډېر وزن لري."
-    ]);
-
-    add("🇮🇷 Persian / Farsi (فارسی)", [
-      "تا بدانی چه می‌کنم... آن که این کار را می‌کند کیست؟ 🔍",
-      "تا به دنیا نشان دهم چه می‌کنم... آن که این کار را می‌کند کیست؟ 🌍",
-      "کی کیست، چقدر، کجا هستند—فقط نشستن و به آن سو نگاه کردن؟ 👀",
-      "چگونه خودم را به هسته واقعی پیوند دهم؟ ⚓",
-      "📌 تماشای جمعیت را متوقف کن. سرعت آن‌ها مسیر تو نیست.",
-      "🔥 به کار خودت اعتماد کن. آنچه در سکوت می‌سازی، واقعی است.",
-      "⚓ استوار بایست. شخصیت و پشتکار از هر عددی سنگین‌تر است."
-    ]);
-
-    add("🇵🇱 Polish (Polski)", [
-      "Żebyś wiedział, co robię... kim jest ten, kto to robi? 🔍",
-      "Żeby pokazać światu, co robię... kim jest ten, kto to robi? 🌍",
-      "Kto jest kim, ile, gdzie oni są—tylko siedzieć i patrzeć w tamtą stronę? 👀",
-      "Jak mam utrzymać siebie przy prawdziwym sednie? ⚓",
-      "📌 Przestań obserwować tłum. Ich tempo to nie twoja droga.",
-      "🔥 Zaufaj własnej pracy. To, co budujesz w ciszy, jest prawdziwe.",
-      "⚓ Stój twardo. Charakter i wytrwałość ważą więcej niż jakiekolwiek liczby."
-    ]);
-
-    add("🇵🇹 Portuguese (Português)", [
-      "Para que saibas o que estou fazendo... quem é aquele que está fazendo? 🔍",
-      "Para mostrar ao mundo o que estou fazendo... quem é aquele que está fazendo? 🌍",
-      "Quem é quem, quanto, onde estão—apenas sentados olhando para lá? 👀",
-      "Como me mantenho firme no verdadeiro núcleo? ⚓",
-      "📌 Pare de observar a multidão. O ritmo deles não é o seu caminho.",
-      "🔥 Confie no seu próprio trabalho. O que você constrói em silêncio é o que é real.",
-      "⚓ Mantenha-se firme. Caráter e persistência pesam mais do que qualquer número."
-    ]);
-
-    add("🇮🇳 Punjabi (ਪੰਜਾਬੀ)", [
-      "ਤਾਂ ਜੋ ਤੈਨੂੰ ਪਤਾ ਲੱਗੇ ਕਿ ਮੈਂ ਕੀ ਕਰ ਰਿਹਾ ਹਾਂ... ਪਰ ਇਹ ਕਰਨ ਵਾਲਾ ਕੌਣ ਹੈ? 🔍",
-      "ਦੁਨੀਆ ਨੂੰ ਇਹ ਦਿਖਾਉਣ ਲਈ ਕਿ ਮੈਂ ਕੀ ਕਰ ਰਿਹਾ ਹਾਂ... ਪਰ ਇਹ ਕਰਨ ਵਾਲਾ ਕੌਣ ਹੈ? 🌍",
-      "ਕੌਣ ਕੌਣ ਹੈ, ਕਿੰਨਾ ਹੈ, ਉਹ ਕਿੱਥੇ ਹਨ—ਬੱਸ ਬੈਠ ਕੇ ਉੱਧਰ ਹੀ ਦੇਖਦੇ ਰਹਿਣਾ? 👀",
-      "ਮੈਂ ਆਪਣੇ ਆਪ ਨੂੰ ਅਸਲ ਜੜ੍ਹ ਨਾਲ ਕਿਵੇਂ ਜੋੜੀ ਰੱਖਾਂ? ⚓",
-      "📌 ਭੀੜ ਵੱਲ ਦੇਖਣਾ ਬੰਦ ਕਰੋ। ਉਨ੍ਹਾਂ ਦੀ ਰਫ਼ਤਾਰ ਤੁਹਾਡਾ ਰਾਹ ਨਹੀਂ ਹੈ।",
-      "🔥 ਆਪਣੇ ਖੁਦ ਦੇ ਕੰਮ 'ਤੇ ਭਰੋਸਾ ਰੱਖੋ। ਜੋ ਤੁਸੀਂ ਖ਼ਾਮੋਸ਼ੀ ਵਿੱਚ ਬਣਾਉਂਦੇ ਹੋ, ਉਹੀ ਅਸਲੀ ਹੈ।",
-      "⚓ ਡਟ ਕੇ ਖੜ੍ਹੇ ਰਹੋ। ਕਿਸੇ ਵੀ ਅੰਕੜੇ ਨਾਲੋਂ ਕਿਰਦਾਰ ਅਤੇ ਲਗਨ ਦਾ ਵਜ਼ਨ ਜ਼ਿਆਦਾ ਹੁੰਦਾ ਹੈ।"
-    ]);
-
-    add("🇵🇪 Quechua (Runasimi)", [
-      "Imachus ruwasqayta yachanaykipaq... pitaq chay ruwaqri? 🔍",
-      "Tiksimuyuman imachus ruwasqayta rikuchinaypaq... pitaq chay ruwaqri? 🌍",
-      "Pitaq pi, hayk'a, maypitaq kachkanku—tiyaykuspalla chayman qhawachkaychu? 👀",
-      "Imaynatataq chiqaq sunquman hap'ipakuyman? ⚓",
-      "📌 Amaña runa qututa qhawaychu. Paykunap puriyninqa manam ñanniykichu.",
-      "🔥 Kikillaykip llamk'ayniykipi iñiy. Ch'inllapi hatarichisqaykim chiqaqqa.",
-      "⚓ Qaqata sayay. Allin kaywan qaqata sayayqa ima yupaymantapas aswan llasam."
-    ]);
-
-    add("🇷🇴 Romanian (Română)", [
-      "Ca să știi ce fac... cine este cel care o face? 🔍",
-      "Ca să arăt lumii ce fac... cine este cel care o face? 🌍",
-      "Cine este cine, cât, unde sunt ei—doar stând și privind într-acolo? 👀",
-      "Cum să mă țin ancorat de adevăratul miez? ⚓",
-      "📌 Nu mai privi mulțimea. Ritmul lor nu este drumul tău.",
-      "🔥 Ai încredere în propria muncă. Ceea ce construiești în tăcere este real.",
-      "⚓ Rămâi neclintit. Caracterul și perseverența cântăresc mai mult decât orice cifre."
-    ]);
-
-    add("🇷🇺 Russian (Русский)", [
-      "Чтобы ты знал, что я делаю... кто тот, кто это делает? 🔍",
-      "Чтобы показать миру, что я делаю... кто тот, кто это делает? 🌍",
-      "Кто есть кто, сколько, где они—просто сидеть и смотреть в ту сторону? 👀",
-      "Как мне удержать себя у самой сути? ⚓",
-      "📌 Перестань следить за толпой. Их темп — не твой путь.",
-      "🔥 Доверяй собственному труду. То, что ты строишь в тишине, и есть настоящее.",
-      "⚓ Стой твёрдо. Характер и упорство весят больше любых цифр."
-    ]);
-
-    add("🇼🇸 Samoan (Gagana Sāmoa)", [
-      "Ina ia e iloa le mea o loʻo ou faia... o ai le tagata o loʻo faia? 🔍",
-      "Ina ia faʻaali atu i le lalolagi le mea o loʻo ou faia... o ai le tagata o loʻo faia? 🌍",
-      "O ai o ai, e fia, o fea o iai i latou—na o le nofo ma vaʻai atu i lea itu? 👀",
-      "E faʻapefea ona ou taofi mau ia te aʻu lava i le aano moni? ⚓",
-      "📌 Taofi le matamata i le motu o tagata. O lo latou saoasaoa e lē o lou ala lea.",
-      "🔥 Faʻatuatua i lau lava galuega. O mea e te fausia i le filemu o le mea moni lea.",
-      "⚓ Tu mausali. E sili atu le mamafa o le amio ma le finafinau nai lo soʻo se numera."
-    ]);
-
-    add("🇮🇳 Sanskrit (संस्कृतम्)", [
-      "अहं किं करोमि इति त्वं जानीयाः... परन्तु तत् कर्ता कः? 🔍",
-      "अहं किं करोमि इति लोकं दर्शयितुम्... परन्तु तत् कर्ता कः? 🌍",
-      "कः कः, कियत्, ते कुत्र सन्ति—केवलम् उपविश्य तत्र पश्यन्तः किम्? 👀",
-      "अहं स्वयम् आत्मानं सत्यसारे कथं धारयेयम्? ⚓",
-      "📌 जनसमूहस्य निरीक्षणं विरम। तेषां गतिः तव पन्थाः न।",
-      "🔥 स्वकर्मणि विश्वसिहि। यत् त्वं मौनेन निर्मासि तत् एव सत्यम्।",
-      "⚓ दृढं तिष्ठ। चरित्रं धैर्यं च सर्वसंख्याभ्यः गुरुतरं भवति।"
-    ]);
-
-    add("🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scottish Gaelic (Gàidhlig)", [
-      "Airson gum bi fios agad dè tha mi a' dèanamh... cò am fear a tha ga dhèanamh? 🔍",
-      "Airson sealltainn don t-saoghal dè tha mi a' dèanamh... cò am fear a tha ga dhèanamh? 🌍",
-      "Cò a th' ann an cò, cia mheud, càit a bheil iad—dìreach nad shuidhe a' coimhead a-null an sin? 👀",
-      "Ciamar a chumas mi mi fhìn ris an fhìor chridhe? ⚓",
-      "📌 Sguir a bhith a' coimhead air an t-sluagh. Chan e an astar aca do shlighe-sa.",
-      "🔥 Cuir earbsa nad obair fhèin. Is e na thogas tu ann an sàmhchair a tha fìor.",
-      "⚓ Seas gu daingeann. Tha barrachd cuideam ann an caractar agus buanseasmhachd na ann an àireamh sam bith."
-    ]);
-
-    add("🇷🇸 Serbian (Српски)", [
-      "Да би знао шта радим... ко је тај који то ради? 🔍",
-      "Да покажем свету шта радим... ко је тај који то ради? 🌍",
-      "Ко је ко, колико, где су они—само седети и гледати онамо? 👀",
-      "Како да се држим праве сржи? ⚓",
-      "📌 Престани да гледаш гомилу. Њихов темпо није твој пут.",
-      "🔥 Веруј у сопствени рад. Оно што градиш у тишини је оно што је стварно.",
-      "⚓ Стој чврсто. Карактер и упорност теже више од било каквих бројева."
-    ]);
-
-    add("🇿🇼 Shona (ChiShona)", [
-      "Kuti uzive zvandiri kuita... ndiani ari kuzviita? 🔍",
-      "Kuratidza nyika zvandiri kuita... ndiani ari kuzviita? 🌍",
-      "Ndiani ndiani, zvingani, vari kupi—kungogara nekutarisa ikoko? 👀",
-      "Ndinozvibata sei pamwoyo wechokwadi? ⚓",
-      "📌 Rega kutarisa mhomho yevanhu. Kufamba kwavo haisi nzira yako.",
-      "🔥 Vimba nebasa rako pachako. Zvaunovaka murunyararo ndizvo zvechokwadi.",
-      "⚓ Mira wakasimba. Hunhu nekutsungirira zvinorema kupfuura chero nhamba dzipi zvadzo."
-    ]);
-
-    add("🇵🇰 Sindhi (سنڌي)", [
-      "ته جيئن توکي خبر پوي ته مان ڇا ڪري رهيو آهيان... پر اهو ڪندڙ ڪير آهي؟ 🔍",
-      "دنيا کي ڏيکارڻ لاءِ ته مان ڇا ڪري رهيو آهيان... پر اهو ڪندڙ ڪير آهي؟ 🌍",
-      "ڪير ڪير آهي، ڪيترو آهي، اهي ڪٿي آهن—بس ويهي اوڏانهن ڏسندا رهڻ؟ 👀",
-      "مان پاڻ کي حقيقي بنياد سان ڪيئن ڳنڍي رکان؟ ⚓",
-      "📌 ميڙ ڏانهن ڏسڻ بند ڪر. انهن جي رفتار تنهنجو رستو ناهي.",
-      "🔥 پنهنجي محنت تي ڀروسو رک. جيڪو تون خاموشيءَ ۾ ٺاهين ٿو، اهو ئي سچ آهي.",
-      "⚓ مضبوطيءَ سان بيٺو رهه. ڪردار ۽ استقامت ڪنهن به انگ اکر کان وڌيڪ وزن رکن ٿا."
-    ]);
-
-    add("🇱🇰 Sinhala (සිංහල)", [
-      "මම මොනවද කරන්නේ කියලා ඔයා දැනගන්න... ඒත් ඒක කරන්නේ කවුද? 🔍",
-      "මම මොනවද කරන්නේ කියලා ලෝකෙට පෙන්නන්න... ඒත් ඒක කරන්නේ කවුද? 🌍",
-      "කවුද කවුද, කොච්චරද, එයාලා කොහෙද ඉන්නේ—නිකන් වාඩිවෙලා ඒ දිහා බලාගෙන ඉන්නවද? 👀",
-      "මම මාව සැබෑ හරයට බැඳලා තියාගන්නේ කොහොමද? ⚓",
-      "📌 සෙනඟ දිහා බලන එක නවත්තන්න. එයාලගේ වේගය ඔයාගේ ගමන් මග නෙවෙයි.",
-      "🔥 ඔයාගේම වැඩ ගැන විශ්වාස කරන්න. නිහඬව ඔයා ගොඩනගන දේ තමයි ඇත්ත.",
-      "⚓ ස්ථිරව නැගී සිටින්න. ඕනෑම ඉලක්කමකට වඩා චරිතය සහ නොපසුබට උත්සාහය බරින් වැඩියි."
-    ]);
-
-    add("🇸🇰 Slovak (Slovenčina)", [
-      "Aby si vedel, čo robím... kto je ten, kto to robí? 🔍",
-      "Aby som svetu ukázal, čo robím... kto je ten, kto to robí? 🌍",
-      "Kto je kto, koľko, kde sú—len tak sedieť a pozerať sa tam? 👀",
-      "Ako sa udržím pri skutočnom jadre? ⚓",
-      "📌 Prestaň sledovať dav. Ich tempo nie je tvoja cesta.",
-      "🔥 Ver svojej vlastnej práci. To, čo buduješ v tichu, je skutočné.",
-      "⚓ Stoj pevne. Charakter a vytrvalosť vážia viac než akékoľvek čísla."
-    ]);
-
-    add("🇸🇮 Slovenian (Slovenščina)", [
-      "Da bi vedel, kaj počnem... kdo je tisti, ki to počne? 🔍",
-      "Da bi svetu pokazal, kaj počnem... kdo je tisti, ki to počne? 🌍",
-      "Kdo je kdo, koliko, kje so—samo sedeti in gledati tja? 👀",
-      "Kako naj se držim pravega jedra? ⚓",
-      "📌 Nehaj opazovati množico. Njihov tempo ni tvoja pot.",
-      "🔥 Zaupaj lastnemu delu. Kar gradiš v tišini, je resnično.",
-      "⚓ Stoj trdno. Značaj in vztrajnost tehtata več kot kakršne koli številke."
-    ]);
-
-    add("🇸🇴 Somali (Soomaali)", [
-      "Si aad u ogaato waxa aan samaynayo... waa kuma kan samaynaya? 🔍",
-      "Si aan adduunka u tuso waxa aan samaynayo... waa kuma kan samaynaya? 🌍",
-      "Waa kuma kuma, intee, xaggee joogaan—kaliya fadhiga iyo eegista halkaas? 👀",
-      "Sideen naftayda ugu hayaa xuddunta dhabta ah? ⚓",
-      "📌 Jooji daawashada dadka badan. Xawaarahoodu maaha jidkaaga.",
-      "🔥 Aamin shaqadaada gaarka ah. Waxa aad ku dhisto aamusnaanta ayaa dhab ah.",
-      "⚓ Si adag u istaag. Dabeecadda iyo adkaysiga ayaa ka miisaan culus tiro kasta."
-    ]);
-
-    add("🇪🇸 Spanish (Español)", [
-      "Para que sepas lo que estoy haciendo... ¿quién es el que lo está haciendo? 🔍",
-      "Para mostrarle al mundo lo que estoy haciendo... ¿quién es el que lo está haciendo? 🌍",
-      "Quién es quién, cuánto, dónde están—¿solo sentados mirando hacia allá? 👀",
-      "¿Cómo me mantengo aferrado al verdadero núcleo? ⚓",
-      "📌 Deja de mirar a la multitud. Su ritmo no es tu camino.",
-      "🔥 Confía en tu propio trabajo. Lo que construyes en silencio es lo que es real.",
-      "⚓ Mantente firme. El carácter y la persistencia pesan más que cualquier número."
-    ]);
-
-    add("🇮🇩 Sundanese (Basa Sunda)", [
-      "Sangkan anjeun nyaho naon anu keur dipigawé ku kuring... saha sabenerna anu migawéna? 🔍",
-      "Pikeun némbongkeun ka dunya naon anu keur dipigawé ku kuring... saha sabenerna anu migawéna? 🌍",
-      "Saha anu saha, sabaraha, di mana maranéhna—ngan saukur diuk bari neuteup ka ditu? 👀",
-      "Kumaha carana kuring nyekel pageuh diri sorangan kana inti anu sabenerna? ⚓",
-      "📌 Eureunan ningalian jalma réa. Léngkah maranéhna lain jalan anjeun.",
-      "🔥 Percaya kana pagawéan anjeun sorangan. Naon anu diwangun dina jempling éta anu nyata.",
-      "⚓ Nangtung kalawan ajeg. Watek jeung katekunan leuwih beurat batan angka naon waé."
-    ]);
-
-    add("🇰🇪 Swahili (Kiswahili)", [
-      "Ili ujue ninachofanya... ni nani anayekifanya? 🔍",
-      "Ili kuuonyesha ulimwengu ninachofanya... ni nani anayekifanya? 🌍",
-      "Nani ni nani, kiasi gani, wako wapi—kukaa tu na kutazama kule? 👀",
-      "Ninajishikiliaje kwenye kiini cha kweli? ⚓",
-      "📌 Acha kutazama umati. Mwendo wao si njia yako.",
-      "🔥 Amini kazi yako mwenyewe. Unachokijenga kwa ukimya ndicho cha kweli.",
-      "⚓ Simama imara. Tabia na uvumilivu vina uzito kuliko namba zozote."
-    ]);
-
-    add("🇸🇪 Swedish (Svenska)", [
-      "Så att du vet vad jag gör... vem är den som gör det? 🔍",
-      "För att visa världen vad jag gör... vem är den som gör det? 🌍",
-      "Vem är vem, hur mycket, var är de—bara sitta och titta ditåt? 👀",
-      "Hur håller jag mig fast vid den verkliga kärnan? ⚓",
-      "📌 Sluta titta på folkmassan. Deras takt är inte din väg.",
-      "🔥 Lita på ditt eget arbete. Det du bygger i tystnad är det som är verkligt.",
-      "⚓ Stå stadigt. Karaktär och uthållighet väger tyngre än några siffror."
-    ]);
-
-    add("🇹🇯 Tajik (Тоҷикӣ)", [
-      "То бидонӣ, ки ман чӣ кор мекунам... он касе, ки ин корро мекунад, кист? 🔍",
-      "То ба ҷаҳон нишон диҳам, ки чӣ кор мекунам... он касе, ки ин корро мекунад, кист? 🌍",
-      "Кӣ кист, чӣ қадар, онҳо дар куҷоянд—фақат нишаста ба он сӯ нигоҳ кардан? 👀",
-      "Чӣ гуна худро ба мағзи аслӣ пайваст нигоҳ дорам? ⚓",
-      "📌 Тамошои издиҳомро бас кун. Суръати онҳо роҳи ту нест.",
-      "🔥 Ба меҳнати худат бовар кун. Он чизе ки дар хомӯшӣ месозӣ, ҳақиқӣ аст.",
-      "⚓ Устувор ист. Хислат ва истодагарӣ аз ҳар гуна рақамҳо вазнинтаранд."
-    ]);
-
-    add("🇮🇳 Tamil (தமிழ்)", [
-      "நான் என்ன செய்கிறேன் என்பதை நீ அறிந்துகொள்ள... அதைச் செய்பவர் யார்? 🔍",
-      "நான் என்ன செய்கிறேன் என்பதை உலகிற்குக் காட்ட... அதைச் செய்பவர் யார்? 🌍",
-      "யார் யார், எவ்வளவு, அவர்கள் எங்கே இருக்கிறார்கள்—சும்மா உட்கார்ந்து அங்கே பார்த்துக்கொண்டிருப்பதா? 👀",
-      "உண்மையான மையக்கருவில் என்னை நான் எவ்வாறு நிலைநிறுத்திக்கொள்வது? ⚓",
-      "📌 கூட்டத்தைப் பார்ப்பதை நிறுத்து. அவர்களின் வேகம் உன் பாதை அல்ல.",
-      "🔥 உன் சொந்த உழைப்பை நம்பு. அமைதியில் நீ உருவாக்குவதே உண்மையானது.",
-      "⚓ உறுதியாக நில். எந்த எண்ணிக்கையையும் விட குணமும் விடாமுயற்சியும் அதிக எடை கொண்டவை."
-    ]);
-
-    add("🇷🇺 Tatar (Татарча)", [
-      "Минем нәрсә эшләгәнемне белсен өчен... моны эшләүче кеше кем? 🔍",
-      "Дөньяга нәрсә эшләгәнемне күрсәтү өчен... моны эшләүче кеше кем? 🌍",
-      "Кем кем, күпме, алар кайда—бары тик утырып шул якка карап торумы? 👀",
-      "Үземне чын асылга ничек бәйләп тотыйм? ⚓",
-      "📌 Халык төркемен күзәтүне туктат. Аларның тизлеге синең юлың түгел.",
-      "🔥 Үз хезмәтеңә ышан. Тынлыкта төзегән нәрсәң генә чын.",
-      "⚓ Нык тор. Холык һәм үҗәтлек теләсә нинди саннардан авыррак."
-    ]);
-
-    add("🇮🇳 Telugu (తెలుగు)", [
-      "నేను ఏమి చేస్తున్నానో నీకు తెలియడానికి... అసలు అది చేస్తున్నది ఎవరు? 🔍",
-      "నేను ఏమి చేస్తున్నానో ప్రపంచానికి చూపించడానికి... అసలు అది చేస్తున్నది ఎవరు? 🌍",
-      "ఎవరు ఎవరు, ఎంత, వారు ఎక్కడ ఉన్నారు—ఊరికే కూర్చుని అటువైపు చూస్తూ ఉండటమేనా? 👀",
-      "నన్ను నేను అసలైన మూలానికి ఎలా కట్టుబడి ఉంచుకోవాలి? ⚓",
-      "📌 గుంపును చూడటం ఆపండి. వారి వేగం మీ దారి కాదు.",
-      "🔥 మీ స్వంత పనిని నమ్మండి. నిశ్శబ్దంలో మీరు నిర్మించేదే నిజమైనది.",
-      "⚓ స్థిరంగా నిలబడండి. ఏ అంకెల కంటేనైనా వ్యక్తిత్వం, పట్టుదల ఎక్కువ బరువు కలిగి ఉంటాయి."
-    ]);
-
-    add("🇹🇭 Thai (ไทย)", [
-      "เพื่อให้คุณรู้ว่าฉันกำลังทำอะไร... แล้วใครกันที่เป็นคนทำ? 🔍",
-      "เพื่อแสดงให้โลกเห็นว่าฉันกำลังทำอะไร... แล้วใครกันที่เป็นคนทำ? 🌍",
-      "ใครเป็นใคร เท่าไหร่ พวกเขาอยู่ที่ไหน—แค่นั่งมองไปทางนั้นอย่างเดียวหรือ? 👀",
-      "ฉันจะยึดตัวเองไว้กับแก่นแท้ที่แท้จริงได้อย่างไร? ⚓",
-      "📌 หยุดเฝ้ามองฝูงชน จังหวะของพวกเขาไม่ใช่เส้นทางของคุณ",
-      "🔥 เชื่อมั่นในงานของคุณเอง สิ่งที่คุณสร้างขึ้นในความเงียบคือของจริง",
-      "⚓ ยืนหยัดให้มั่นคง อุปนิสัยและความเพียรพยายามมีน้ำหนักมากกว่าตัวเลขใดๆ"
-    ]);
-
-    add("🇹🇷 Turkish (Türkçe)", [
-      "Ne yaptığımı bilmen için... bunu yapan kim? 🔍",
-      "Ne yaptığımı dünyaya göstermek için... bunu yapan kim? 🌍",
-      "Kim kimdir, ne kadardır, neredeler—sadece oturup oraya bakmak mı? 👀",
-      "Kendimi gerçek öze nasıl bağlı tutarım? ⚓",
-      "📌 Kalabalığı izlemeyi bırak. Onların hızı senin yolun değil.",
-      "🔥 Kendi emeğine güven. Sessizlikte inşa ettiğin şey gerçektir.",
-      "⚓ Sağlam dur. Karakter ve azim her türlü rakamdan daha ağır basar."
-    ]);
-
-    add("🇹🇲 Turkmen (Türkmençe)", [
-      "Näme edýändigimi bilmegiň üçin... muny edýän kim? 🔍",
-      "Näme edýändigimi dünýä görkezmek üçin... muny edýän kim? 🌍",
-      "Kim kim, näçe, olar nirede—diňe oturyp şol tarapa seretmekmi? 👀",
-      "Özümi hakyky özeniň daşynda nädip saklamaly? ⚓",
-      "📌 Mähelläni synlamagy bes et. Olaryň depgini seniň ýoluň däl.",
-      "🔥 Öz zähmetiňe ynan. Ümsümlikde guran zadyň hakykydyr.",
-      "⚓ Berk dur. Häsiýet we tutanýerlilik islendik sanlardan has agyr gelýär."
-    ]);
-
-    add("🇺🇦 Ukrainian (Українська)", [
-      "Щоб ти знав, що я роблю... хто той, хто це робить? 🔍",
-      "Щоб показати світу, що я роблю... хто той, хто це робить? 🌍",
-      "Хто є хто, скільки, де вони—просто сидіти й дивитися в той бік? 👀",
-      "Як мені втримати себе біля справжньої суті? ⚓",
-      "📌 Перестань стежити за натовпом. Їхній темп — не твій шлях.",
-      "🔥 Довіряй власній праці. Те, що ти будуєш у тиші, і є справжнім.",
-      "⚓ Стій твердо. Характер і наполегливість важать більше за будь-які цифри."
-    ]);
-
-    add("🇵🇰 Urdu (اردو)", [
-      "تاکہ تم جان سکو کہ میں کیا کر رہا ہوں... پر یہ کرنے والا کون ہے؟ 🔍",
-      "دنیا کو یہ دکھانے کے لیے کہ میں کیا کر رہا ہوں... پر یہ کرنے والا کون ہے؟ 🌍",
-      "کون کون ہے، کتنا ہے، وہ کہاں ہیں—بس بیٹھے ادھر ہی دیکھتے رہنا؟ 👀",
-      "میں خود کو اصل بنیاد سے کیسے جوڑے رکھوں؟ ⚓",
-      "📌 بھیڑ کو دیکھنا بند کرو۔ ان کی رفتار تمہارا راستہ نہیں ہے۔",
-      "🔥 اپنے کام پر بھروسہ رکھو۔ جو تم خاموشی میں بناتے ہو، وہی حقیقی ہے۔",
-      "⚓ مضبوطی سے کھڑے رہو۔ کسی بھی اعداد و شمار سے زیادہ وزن کردار اور استقامت کا ہوتا ہے۔"
-    ]);
-
-    add("🇺🇿 Uzbek (Oʻzbekcha)", [
-      "Nima qilayotganimni bilishing uchun... buni qilayotgan kim? 🔍",
-      "Nima qilayotganimni dunyoga koʻrsatish uchun... buni qilayotgan kim? 🌍",
-      "Kim kim, qancha, ular qayerda—shunchaki oʻtirib u yoqqa qarashmi? 👀",
-      "Oʻzimni haqiqiy oʻzakka qanday bogʻlab turaman? ⚓",
-      "📌 Olomonni kuzatishni toʻxtat. Ularning surʼati sening yoʻling emas.",
-      "🔥 Oʻz mehnatingga ishon. Sukunatda qurgan narsang haqiqiydir.",
-      "⚓ Mustahkam tur. Xarakter va matonat har qanday raqamlardan ogʻirroq tosh bosadi."
-    ]);
-
-    add("🇻🇳 Vietnamese (Tiếng Việt)", [
-      "Để bạn biết tôi đang làm gì... nhưng ai mới là người đang làm điều đó? 🔍",
-      "Để cho cả thế giới thấy tôi đang làm gì... nhưng ai mới là người đang làm điều đó? 🌍",
-      "Ai là ai, bao nhiêu, họ đang ở đâu—chỉ ngồi đó và ngó sang bên kia sao? 👀",
-      "Làm sao để tôi giữ vững chính mình nơi cốt lõi chân thật? ⚓",
-      "📌 Hãy ngừng dõi theo đám đông. Nhịp độ của họ không phải con đường của bạn.",
-      "🔥 Hãy tin vào công sức của chính mình. Những gì bạn dựng xây trong thầm lặng mới là thật.",
-      "⚓ Hãy đứng vững. Nhân cách và sự kiên trì nặng ký hơn bất kỳ con số nào."
-    ]);
-
-    add("🏴󠁧󠁢󠁷󠁬󠁳󠁿 Welsh (Cymraeg)", [
-      "Er mwyn i ti wybod beth rydw i'n ei wneud... pwy yw'r un sy'n ei wneud? 🔍",
-      "Er mwyn dangos i'r byd beth rydw i'n ei wneud... pwy yw'r un sy'n ei wneud? 🌍",
-      "Pwy yw pwy, faint, ble maen nhw—dim ond eistedd ac edrych draw fan yna? 👀",
-      "Sut ydw i'n dal fy hun at y gwir graidd? ⚓",
-      "📌 Rho'r gorau i wylio'r dorf. Nid eu cyflymder nhw yw dy lwybr di.",
-      "🔥 Ymddirieda yn dy waith dy hun. Yr hyn rwyt ti'n ei adeiladu mewn tawelwch yw'r hyn sy'n wir.",
-      "⚓ Saf yn gadarn. Mae cymeriad a dyfalbarhad yn pwyso mwy nag unrhyw rifau."
-    ]);
-
-    add("🇿🇦 Xhosa (isiXhosa)", [
-      "Ukuze wazi into endiyenzayo... ngubani oyenzayo? 🔍",
-      "Ukubonisa ihlabathi into endiyenzayo... ngubani oyenzayo? 🌍",
-      "Ngubani ngubani, kangakanani, baphi—ukuhlala nje ujonge phaya? 👀",
-      "Ndizibamba njani kumbindi wokwenene? ⚓",
-      "📌 Yeka ukujonga isihlwele. Isantya sabo asiyondlela yakho.",
-      "🔥 Themba umsebenzi wakho. Oko ukwakha ekuzoleni yinto yokwenene.",
-      "⚓ Yima uqine. Isimilo nokunyamezela kunzima ngaphezu kwawo nawaphi na amanani."
-    ]);
-
-    add("🇿🇦 Zulu (isiZulu)", [
-      "Ukuze wazi engikwenzayo... ngubani okwenzayo? 🔍",
-      "Ukukhombisa umhlaba engikwenzayo... ngubani okwenzayo? 🌍",
-      "Ngubani ngubani, kangakanani, bakuphi—ukuhlala nje ubheke laphaya? 👀",
-      "Ngizibamba kanjani emnyombweni wangempela? ⚓",
-      "📌 Yeka ukubuka isixuku. Ijubane labo akuyona indlela yakho.",
-      "🔥 Themba umsebenzi wakho. Lokho okwakha ekuthuleni yikona okungokoqobo.",
-      "⚓ Yima uqine. Ubuntu nokuphikelela kunesisindo esikhulu kunanoma yiziphi izinombolo."
-    ]);
-
-    const grid = document.getElementById("cardsGrid");
-    const searchInput = document.getElementById("searchInput");
-    const countDisplay = document.getElementById("countDisplay");
-    const emptyState = document.getElementById("emptyState");
-    const azBar = document.getElementById("azBar");
-    let activeLetter = "ALL";
-
-    function cleanName(s) { return s.replace(/^[^\w\s]+\s*/, "").trim(); }
-
-    function buildAZ() {
-      ["ALL", ..."ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("")].forEach(letter => {
-        const btn = document.createElement("button");
-        btn.className = "az-btn" + (letter === "ALL" ? " active" : "");
-        btn.textContent = letter === "ALL" ? "All" : letter;
-        btn.onclick = () => {
-          activeLetter = letter;
-          document.querySelectorAll(".az-btn").forEach(b => b.classList.remove("active"));
-          btn.classList.add("active");
-          render();
-        };
-        azBar.appendChild(btn);
-      });
-    }
-
-    function copyText(text, btn) {
-      navigator.clipboard.writeText(text).then(() => {
-        const orig = btn.textContent;
-        btn.textContent = "Copied!";
-        btn.classList.add("copied");
-        setTimeout(() => { btn.textContent = orig; btn.classList.remove("copied"); }, 1600);
-      });
-    }
-
-    function copyMaster(btn) {
-      const lines = Array.from(document.querySelectorAll("#masterText p")).map(p => p.textContent);
-      copyText(lines.join("\n"), btn);
-    }
-
-    function render() {
-      const q = searchInput.value.toLowerCase().trim();
-      grid.innerHTML = "";
-      const filtered = translations.filter(item => {
-        const matchQ = item.lang.toLowerCase().includes(q) || item.lines.some(l => l.toLowerCase().includes(q));
-        const matchL = activeLetter === "ALL" || cleanName(item.lang).toUpperCase().startsWith(activeLetter);
-        return matchQ && matchL;
-      });
-      countDisplay.textContent = `Showing ${filtered.length} of ${translations.length} languages`;
-      emptyState.style.display = filtered.length === 0 ? "block" : "none";
-      filtered.forEach(item => {
-        const card = document.createElement("article");
-        card.className = "card";
-        card.innerHTML = `<div class="card-header"><h2 class="lang-title">${item.lang}</h2><button class="copy-btn">Copy</button></div><div class="card-body">${item.lines.map(l => `<p>${l}</p>`).join("")}</div>`;
-        card.querySelector(".copy-btn").onclick = function() { copyText(item.lines.join("\n"), this); };
-        grid.appendChild(card);
-      });
-    }
-
-    searchInput.addEventListener("input", render);
-    buildAZ();
-    render();
-  </script>
-</body>
-</html> </div>
-      <h1>🌐 101 Languages &amp; Dialects</h1>
-      <div class="anchor-lines" id="masterText">
-        <p>🔍 So you know what I am doing... who is the one doing it? 🔍</p>
-        <p>🌍 To show the world what I am doing... who is the one doing it? 🌍</p>
         <p>👀 Who is who, how much, where are they—just sitting and looking over there? 👀</p>
         <p>⚓ How do I hold myself to the real core? ⚓</p>
         <p>📌 Stop watching the crowd. Their pace is not your path.</p>
@@ -1289,15 +175,24 @@ add("🇦🇫 Pashto (پښتو)", [
     </div>
 
     <main class="grid" id="cardsGrid"></main>
-    <div class="empty-state" id="emptyState">No matching language found.</div>
+    <div class="empty-state" id="emptyState"></div>
+:```css
+.hashtags, [class*="tag"] {
+color: #f5c96b !important;
+font-weight: 700 !important;
+letter-spacing: 0.03em;
+text-shadow: 0 0 14px rgba(245, 201, 107, 0.35);
+}#BeyondMetrics #StayGrounded</p>
+      
+        <footer>
+  <p>Staying focused on what truly matters rather than chasing outside metrics.</p>
+  <p style="color: #f5c96b; font-style: italic; font-weight: 600; font-size: 0.94rem; letter-spacing: 0.02em; text-shadow: 0 0 12px rgba(245, 201, 107, 0.3); margin-top: 0.65rem;">In quiet remembrance of my Mother, Kala Ramchand Chandiramani (n&eacute;e Sulachini &bull; سُلڇڻي / सूलछणी)</p>
 
-    <footer>
-      <p>Staying focused on what truly matters rather than chasing outside metrics.</p>
-      <p style="margin-top:0.35rem;">#InnerGrit #QuietWork #BeyondMetrics #StayGrounded</p>
-      <p style="margin-top:0.85rem; color:#e2e8f0; font-weight:600;">
-        📜 Verbatim Original Archive by @Lifexcels / Vashi Chandi | Preserved across 101 Mother tongues.
-      </p>
-    </footer>
+<p style="color: #f5c96b !important; font-style: italic; font-weight: 600; font-size: 0.96rem; letter-spacing: 0.02em; text-shadow: 0 0 12px rgba(245, 201, 107, 0.35); margin-top: 0.65rem;">In quiet remembrance of my Mother, Kala Ramchand Chandiramani (n&eacute;e Sulachini &bull; سُلڇڻي / सूलछणी)</p>
+#InnerGrit #QuietWork #BeyondMetrics #StayGrounded</p>
+  <p style="margin-top:0.85rem; color:#e2e8f0; font-size:0.88rem;">📜 Verbatim Original Archive by @Lifexcels / Vashi Chandi | Preserved across 101 Mother tongues.</p>
+</footer>
+
 
   </div>
 
@@ -2084,7 +979,7 @@ add("🇦🇫 Pashto (پښتو)", [
       "⚓ Mira wakasimba. Hunhu nekutsungirira zvinorema kupfuura chero nhamba dzipi zvadzo."
     ]);
 
-    add("🇵🇰 Sindhi (سنڌي)", [
+    add("🇮🇳 Sindhi (سنڌي)", [
       "ته جيئن توکي خبر پوي ته مان ڇا ڪري رهيو آهيان... پر اهو ڪندڙ ڪير آهي؟ 🔍",
       "دنيا کي ڏيکارڻ لاءِ ته مان ڇا ڪري رهيو آهيان... پر اهو ڪندڙ ڪير آهي؟ 🌍",
       "ڪير ڪير آهي، ڪيترو آهي، اهي ڪٿي آهن—بس ويهي اوڏانهن ڏسندا رهڻ؟ 👀",
