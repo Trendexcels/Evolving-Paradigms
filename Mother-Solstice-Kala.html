@@ -3,64 +3,63 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Constancy of Divine Aesthetics (Kala) | @Lifexcels</title>
+<title>The Constancy of Divine Aesthetics (Kalā) | @Lifexcels</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
-    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
     background: linear-gradient(180deg, #040918 0%, #0a1838 45%, #122b5c 80%, #1d4487 100%);
     color: #f0f6ff;
     min-height: 100vh;
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 24px 16px;
+    padding: 20px 14px;
     line-height: 1.65;
   }
   .sanctuary {
-    max-width: 780px;
+    max-width: 720px;
     width: 100%;
-    background: rgba(7, 15, 34, 0.88);
-    backdrop-filter: blur(14px);
+    background: rgba(7, 15, 34, 0.9);
     border: 1px solid rgba(110, 185, 255, 0.42);
-    border-radius: 24px;
-    padding: 36px 26px;
-    box-shadow: 0 25px 65px rgba(2, 6, 18, 0.85);
+    border-radius: 22px;
+    padding: 28px 22px;
+    box-shadow: 0 20px 55px rgba(2, 6, 18, 0.85);
     text-align: center;
   }
   .invocation {
     display: inline-block;
-    font-size: 0.85rem;
-    letter-spacing: 2px;
+    font-size: 0.8rem;
+    letter-spacing: 1.5px;
     text-transform: uppercase;
     color: #7cc4ff;
     border: 1px solid rgba(124, 196, 255, 0.5);
-    padding: 5px 16px;
+    padding: 6px 14px;
     border-radius: 99px;
-    margin-bottom: 22px;
+    margin-bottom: 20px;
     background: rgba(29, 68, 135, 0.25);
   }
   .shrine-row {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 24px;
+    gap: 20px;
     margin-bottom: 18px;
     flex-wrap: wrap;
-  }.
-      .orb-col {
+  }
+  .orb-col {
     display: flex;
     flex-direction: column;
     align-items: center;
   }
   .halo-orb {
-    width: 165px;
-    height: 165px;
+    width: 155px;
+    height: 155px;
     border-radius: 50%;
-    padding: 5px;
+    padding: 4px;
     background: radial-gradient(circle, rgba(124, 196, 255, 0.5) 0%, rgba(18, 43, 92, 0.35) 70%, transparent 100%);
     border: 2px solid rgba(124, 196, 255, 0.7);
-    box-shadow: 0 0 32px rgba(72, 160, 255, 0.35);
+    box-shadow: 0 0 28px rgba(72, 160, 255, 0.35);
     overflow: hidden;
   }
   .halo-orb img, .halo-orb video {
@@ -70,65 +69,95 @@
     border-radius: 50%;
     display: block;
   }
-
-  }
   .sound-btn {
     margin-top: 8px;
     background: rgba(29, 68, 135, 0.45);
     border: 1px solid rgba(124, 196, 255, 0.45);
     color: #9ed4ff;
-    font-size: 0.72rem;
-    padding: 3px 10px;
+    font-size: 0.75rem;
+    padding: 4px 12px;
     border-radius: 99px;
     cursor: pointer;
   }
-  .sound-btn:hover { background: rgba(56, 152, 255, 0.35); color: #fff; }
+  .deepa-center {
+    width: 76px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .flame {
+    width: 20px;
+    height: 38px;
+    background: radial-gradient(ellipse at bottom, #ffffff 18%, #a6dcff 55%, #3898ff 95%);
+    border-radius: 50% 50% 35% 35% / 65% 65% 35% 35%;
+    box-shadow: 0 0 22px #7cc4ff, 0 0 44px rgba(56, 152, 255, 0.8);
+    animation: flicker 2.4s ease-in-out infinite alternate;
+    transform-origin: bottom center;
+  }
+  @keyframes flicker {
+    0% { transform: scale(1) rotate(-1.5deg); opacity: 0.94; }
+    50% { transform: scale(1.07, 1.12) rotate(1.5deg); opacity: 1; }
+    100% { transform: scale(0.98, 1.04) rotate(-1deg); opacity: 0.96; }
+  }
+  .bowl {
+    width: 62px;
+    height: 22px;
+    background: linear-gradient(135deg, #1d4487, #0a1838);
+    border: 1px solid #7cc4ff;
+    border-radius: 5px 5px 28px 28px;
+    margin-top: -4px;
+  }
+  .shloka {
+    font-size: 0.95rem;
+    color: #9ed4ff;
+    margin-bottom: 14px;
+  }
+  h1 {
+    font-size: 1.65rem;
+    color: #ffffff;
+    margin-bottom: 14px;
+    line-height: 1.3;
+  }
   .gold-note {
     font-family: Georgia, serif;
     font-style: italic;
-    font-size: 1.1rem;
+    font-size: 1.04rem;
     color: #f7d97e;
-    text-shadow: 0 0 16px rgba(247, 217, 126, 0.45);
+    text-shadow: 0 0 14px rgba(247, 217, 126, 0.45);
     background: rgba(212, 175, 55, 0.16);
     border: 1px solid rgba(247, 217, 126, 0.5);
-    border-radius: 99px;
-    padding: 6px 20px;
-    margin: 0 auto 16px;
+    border-radius: 14px;
+    padding: 8px 16px;
+    margin: 0 auto 18px;
     display: inline-block;
   }
-
-</style>
-</head><body>
-<div class="sanctuary">
-  <div class="invocation">🪔 Matri Devo Bhava • Jai Shiva Shakti Parivar 🪔</div>
-  <div class="shrine-row">
-    <div class="orb-col">
-      <div class="halo-orb">
-         <img src="IMG_0061.jpeg" alt="Maa Durga" onerror="if(this.src.endsWith('.jpeg')){this.src='IMG_0061.jpg';}">
-      </div>
-    </div>
-
-    <div class="deepa-center">
-      <div class="flame"></div>
-      <div class="bowl"></div>
-    </div>
-
-    <div class="orb-col">
-      <div class="halo-orb">
-        <video id="ganeshaVid" src="ganesha.MP4" autoplay loop muted playsinline></video>
-
-      </div>
-      <button class="sound-btn" id="sndBtn" onclick="toggleAudio()">🔇 Tap for Chant</button>
-    </div>
-  </div>
-
-  <div class="shloka">या देवी सर्वभूतेषु मातृरूपेण संस्थिता । नमस्तस्यै नमस्तस्यै नमस्तस्यै नमो नमः ॥</div>
-  <h1>The Constancy of Divine Aesthetics (Kalā): A Solstice Tribute</h1>  </p>class="gold-note">🪔 Softness keeps the gathering pleasant; grounded truth lights the path. 🪔</p>
-
-  <p class="verse">At the Winter Solstice, when the quietest night yields to the returning sun, we honor the sacred artistry of living—the priceless <em>Kalā</em> (divine aesthetics) that transforms every ordinary breath into an offering of grace.</p>
-  <p class="gratitude">Though seasons turn and horizons renew, the foundational ethos instilled by maternal love remains <strong>ever-constant in its purpose</strong>—anchoring harmony, beauty, and selfless service as the core pillars of every step forward.</p>
-    .mirror span {
-    font-size: 0.84rem;
+  .verse, .gratitude {
+    font-size: 0.98rem;
+    color: #e6f1ff;
+    max-width: 580px;
+    margin: 0 auto 14px;
+    text-align: left;
+  }
+  .gratitude {
+    color: #b8d4f5;
+    margin-bottom: 20px;
+  }
+  .mirror {
+    background: linear-gradient(135deg, rgba(29, 68, 135, 0.35), rgba(10, 24, 56, 0.55));
+    border: 1px solid rgba(124, 196, 255, 0.45);
+    border-radius: 14px;
+    padding: 16px 18px;
+    text-align: left;
+  }
+  .mirror p {
+    font-style: italic;
+    font-size: 1rem;
+    color: #ffffff;
+    margin-bottom: 10px;
+  }
+  .mirror span {
+    font-size: 0.82rem;
     color: #7cc4ff;
     font-weight: 600;
     display: block;
@@ -137,14 +166,35 @@
 </style>
 </head>
 <body>
-
+<div class="sanctuary">
+  <div class="invocation">🪔 Matri Devo Bhava • Jai Shiva Shakti Parivar 🪔</div>
+  <div class="shrine-row">
+    <div class="orb-col">
+      <div class="halo-orb">
+        <img src="IMG_0061.jpeg" alt="Maa Durga">
+      </div>
+    </div>
+    <div class="deepa-center">
+      <div class="flame"></div>
+      <div class="bowl"></div>
+    </div>
+    <div class="orb-col">
+      <div class="halo-orb">
+        <video id="ganeshaVid" src="ganesha.MP4" autoplay loop muted playsinline></video>
+      </div>
+      <button class="sound-btn" id="sndBtn" onclick="toggleAudio()">🔇 Tap for Chant</button>
+    </div>
+  </div>
+  <p class="shloka">या देवी सर्वभूतेषु मातृरूपेण संस्थिता । नमस्तस्यै नमस्तस्यै नमस्तस्यै नमो नमः ॥</p>
+  <h1>The Constancy of Divine Aesthetics (Kalā): A Solstice Tribute</h1>
+  <p class="gold-note">🪔 Softness keeps the gathering pleasant; grounded truth lights the path. 🪔</p>
+  <p class="verse">At the Winter Solstice, when the quietest night yields to the returning sun, we honor the sacred artistry of living—the priceless <em>Kalā</em> (divine aesthetics) that transforms every ordinary breath into an offering of grace.</p>
+  <p class="gratitude">Though seasons turn and horizons renew, the foundational ethos instilled by maternal love remains <strong>ever-constant in its purpose</strong>—anchoring harmony, beauty, and selfless service as the core pillars of every step forward.</p>
+  <div class="mirror">
     <p>“Real devotion is not found in grand gestures, but in how we treat the person in front of us, the patience we keep when tested, and the quiet dignity we bring to ordinary days.”</p>
     <span>✨ In eternal gratitude to the Mother Divine • @Lifexcels / Vashi Chandi</span>
   </div>
-
-  </div>
 </div>
-
 <script>
   function toggleAudio() {
     const v = document.getElementById("ganeshaVid");
@@ -161,9 +211,5 @@
     }
   }
 </script>
-
-  }<p>“Real devotion is not found in grand gestures, but in how we treat the person in front of us, the patience we keep when tested, and the quiet dignity we bring to ordinary days.”</p>
-</script>
 </body>
 </html>
-
