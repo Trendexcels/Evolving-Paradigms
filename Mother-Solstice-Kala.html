@@ -116,6 +116,7 @@
     <div class="orb-col">
       <div class="halo-orb">
         <video id="ganeshaVid" src="ganesha.MP4" autoplay loop muted playsinline></video>
+
       </div>
       <button class="sound-btn" id="sndBtn" onclick="toggleAudio()">🔇 Tap for Chant</button>
     </div>
@@ -136,8 +137,19 @@
   function toggleAudio() {
     const v = document.getElementById("ganeshaVid");
     const b = document.getElementById("sndBtn");
-    v.muted = !v.muted;
-    b.textContent = v.muted ? "🔇 Tap for Chant" : "🔊 Chant Playing";
+    if (v.muted) {
+      v.removeAttribute("muted");
+      v.muted = false;
+      v.volume = 1.0;
+      v.play();
+      b.textContent = "🔊 Chant Playing";
+    } else {
+      v.muted = true;
+      b.textContent = "🔇 Tap for Chant";
+    }
+  }
+</script>
+
   }<p>“Real devotion is not found in grand gestures, but in how we treat the person in front of us, the patience we keep when tested, and the quiet dignity we bring to ordinary days.”</p>
 </script>
 </body>
