@@ -1,1 +1,258 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Star of Bethlehem — Grace in Daily Practice · #Christmas</title>
+  <style>
+    :root {
+      --bg-deep: #040814;
+      --bg-card: rgba(12, 22, 46, 0.76);
+      --gold-primary: #f5d27a;
+      --gold-soft: #e6be6a;
+      --star-blue: #8ab4f8;
+      --text-main: #f3f5fa;
+      --text-muted: #b7c2d9;
+      --border-glow: rgba(245, 210, 122, 0.25);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: radial-gradient(circle at 50% 15%, #0e1d42 0%, #060c1f 55%, var(--bg-deep) 100%);
+      color: var(--text-main);
+      font-family: "Georgia", "Times New Roman", serif;
+      line-height: 1.78;
+      min-height: 100vh;
+      padding: 2.5rem 1.25rem 4rem;
+      display: flex;
+      justify-content: center;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 720px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-glow);
+      border-radius: 18px;
+      padding: 2.75rem 2.25rem;
+      box-shadow:
+        0 24px 60px rgba(0, 0, 0, 0.65),
+        inset 0 0 40px rgba(245, 210, 122, 0.05);
+      backdrop-filter: blur(10px);
+    }
+
+    .eyebrow {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.75rem;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--star-blue);
+      text-align: center;
+      margin-bottom: 0.75rem;
+    }
+
+    h1 {
+      font-size: clamp(1.85rem, 4vw, 2.45rem);
+      font-weight: 400;
+      text-align: center;
+      color: var(--gold-primary);
+      letter-spacing: 0.02em;
+      line-height: 1.25;
+      margin-bottom: 0.65rem;
+      text-shadow: 0 0 24px rgba(245, 210, 122, 0.28);
+    }
+
+    .subtitle {
+      text-align: center;
+      font-style: italic;
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      max-width: 560px;
+      margin: 0 auto 2rem;
+    }
+
+    .anchor-frame {
+      position: relative;
+      width: 100%;
+      max-width: 340px;
+      margin: 0 auto 2.25rem;
+      padding: 10px;
+      border-radius: 14px;
+      background: linear-gradient(145deg, rgba(245, 210, 122, 0.38), rgba(138, 180, 248, 0.16));
+      box-shadow:
+        0 0 38px rgba(245, 210, 122, 0.18),
+        0 14px 32px rgba(0, 0, 0, 0.55);
+    }
+
+    .anchor-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 9px;
+    }
+
+    .caption {
+      text-align: center;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-top: 0.75rem;
+      letter-spacing: 0.05em;
+    }
+
+    .featured-scripture {
+      text-align: center;
+      padding: 1.65rem 1.4rem;
+      margin: 0 auto 2.35rem;
+      background: rgba(6, 13, 31, 0.72);
+      border-top: 1px solid var(--border-glow);
+      border-bottom: 1px solid var(--border-glow);
+      border-radius: 10px;
+    }
+
+    .featured-scripture blockquote {
+      font-style: italic;
+      font-size: 1.15rem;
+      line-height: 1.65;
+      color: var(--gold-primary);
+      margin-bottom: 0.65rem;
+    }
+
+    .featured-scripture cite {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-style: normal;
+      font-size: 0.8rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--star-blue);
+    }
+
+    .meditation {
+      margin-bottom: 2.1rem;
+    }
+
+    .meditation h2 {
+      font-size: 1.2rem;
+      font-weight: 400;
+      color: var(--gold-primary);
+      margin-bottom: 0.55rem;
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    .meditation p {
+      color: var(--text-main);
+      font-size: 1.03rem;
+      opacity: 0.95;
+    }
+
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      gap: 1rem;
+      margin: 2.25rem 0 0.5rem;
+    }
+
+    .pillar {
+      background: rgba(6, 13, 31, 0.68);
+      border: 1px solid rgba(138, 180, 248, 0.18);
+      border-radius: 12px;
+      padding: 1.25rem 1.15rem;
+    }
+
+    .pillar-title {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--gold-primary);
+      margin-bottom: 0.45rem;
+    }
+
+    .pillar p {
+      font-size: 0.94rem;
+      color: var(--text-muted);
+      line-height: 1.62;
+    }
+
+    .footer-tag {
+      text-align: center;
+      margin-top: 2.15rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.78rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--star-blue);
+      opacity: 0.88;
+    }
+
+    @media (max-width: 520px) {
+      .container {
+        padding: 2rem 1.35rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="eyebrow">✦ Star of Bethlehem · #Christmas ✦</div>
+    <h1>Stepping Into the Pace of Grace</h1>
+    <p class="subtitle">
+      Beyond seasonal sentiment: anchoring our priorities in truth so creation’s coherence is lived, not merely admired.
+    </p>
+
+    <figure class="anchor-frame">
+      <img
+        src="kar6109motioncopy.gif"
+        alt="Animated Nativity scene under a starry night sky with the Star of Bethlehem shining above the manger"
+      />
+      <figcaption class="caption">✦ Star of Bethlehem · Orientation &amp; Living Practice ✦</figcaption>
+    </figure>
+
+    <div class="featured-scripture">
+      <blockquote>
+        “But seek ye first the kingdom of God, and his righteousness; and all these things shall be added unto you.”
+      </blockquote>
+      <cite>Matthew 6:33 (KJV)</cite>
+    </div>
+
+    <section class="meditation">
+      <h2>🧭 Orderly Priorities, Not Ready-Made Passivity</h2>
+      <p>
+        The birth of the Lord was never meant to be observed merely as a sentimental memory repeated across centuries. Grace invites us to step deliberately into stride with an awake, ardent gaze—recognizing that human priorities do not arrange themselves ready-made. True devotion demands spiritual grit: setting our inner house in order first so that every action aligns with what is highest.
+      </p>
+    </section>
+
+    <section class="meditation">
+      <h2>⚙️ Reconciliation Lived in Realistic Coherence</h2>
+      <p>
+        Humankind has heard countless odes to peace, yet peace becomes real only when it moves out of abstraction and into daily practice. Bridging the distance between the human and the Divine requires neither applause nor ornate metaphors—only the quiet resolve to channel every ounce of our energy into grounded integrity, mutual reconciliation, and purposeful implementation right where we stand.
+      </p>
+    </section>
+
+    <div class="pillars">
+      <div class="pillar">
+        <div class="pillar-title">✦ Ardent Gaze</div>
+        <p>Keep your compass fixed on eternal truth first, refusing to drift into passive routine.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-title">🪨 Grounded Grit</div>
+        <p>Translate reverence into disciplined daily stewardship rather than waiting for effortless ease.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-title">🌅 Daily Awakening</div>
+        <p>Rise each morning into a clearer, more coherent way of being that makes peace tangible.</p>
+      </div>
+    </div>
+
+    <div class="footer-tag">✦ Star of Bethlehem · #Christmas ✦</div>
+  </main>
+</body>
+</html>
