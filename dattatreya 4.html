@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guru Dattatreya | Time Teaches, So/Sow Its True Aims Enriches</title>
+  <style>
+    :root {
+      --bg-primary: #0d1216;
+      --bg-surface: #151d24;
+      --bg-elevated: #1c2731;
+      --text-primary: #f3f5f7;
+      --text-secondary: #cdd5dc;
+      --text-muted: #98a6b3;
+      --accent-saffron: #f28b30;
+      --accent-gold: #e5b84b;
+      --accent-teal: #4fd1c5;
+      --border-light: #2a3744;
+      --shadow-soft: 0 12px 32px rgba(0, 0, 0, 0.45);
+      --radius: 12px;
+      --font-serif: "Georgia", "Times New Roman", serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(13, 18, 22, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .nav-container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0.9rem 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.85rem;
+    }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      flex-wrap: wrap;
+    }
+
+    .home-site-link {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      text-decoration: none;
+      background: var(--bg-elevated);
+      padding: 0.38rem 0.8rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-light);
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .home-site-link:hover {
+      background: #24323f;
+      border-color: var(--accent-teal);
+    }
+
+    .brand {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--accent-gold);
+      text-decoration: none;
+      letter-spacing: 0.02em;
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+    }
+
+    .nav-btn {
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--text-secondary);
+      font-size: 0.88rem;
+      font-weight: 500;
+      padding: 0.45rem 0.85rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      text-decoration: none;
+    }
+
+    .nav-btn:hover {
+      background: var(--bg-elevated);
+      color: var(--text-primary);
+    }
+
+    .nav-btn.active {
+      background: var(--accent-saffron);
+      color: #0d1216;
+      font-weight: 700;
+    }
+
+    main {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 2.25rem 1.5rem 4.5rem;
+    }
+
+    .page-view {
+      display: none;
+      animation: fadeIn 0.3s ease;
+    }
+
+    .page-view.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius);
+      padding: 2.5rem 2.25rem;
+      box-shadow: var(--shadow-soft);
+      margin-bottom: 2.25rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 6px;
+      height: 100%;
+      background: linear-gradient(180deg, var(--accent-saffron), var(--accent-teal));
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--accent-saffron);
+      margin-bottom: 0.65rem;
+      display: block;
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.8rem, 3.6vw, 2.55rem);
+      line-height: 1.25;
+      color: var(--text-primary);
+      margin-bottom: 1rem;
+    }
+
+    .motto {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.18rem;
+      color: var(--accent-gold);
+      margin-bottom: 1.35rem;
+      padding-left: 1rem;
+      border-left: 3px solid var(--accent-saffron);
+    }
+
+    .lead-text {
+      font-size: 1.05rem;
+      color: var(--text-secondary);
+      max-width: 78ch;
+      margin-bottom: 1.15rem;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      margin-bottom: 0.45rem;
+      color: var(--text-primary);
+    }
+
+    .section-subtitle {
+      color: var(--text-muted);
+      margin-bottom: 1.6rem;
+      font-size: 0.98rem;
+    }
+
+    .grid-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1.4rem;
+      margin-bottom: 2.25rem;
+    }
+
+    .card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius);
+      padding: 1.7rem;
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent-gold);
+    }
+
+    .card-icon {
+      font-size: 1.6rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.22rem;
+      margin-bottom: 0.55rem;
+      color: var(--text-primary);
+    }
+
+    .card p {
+      font-size: 0.96rem;
+      color: var(--text-secondary);
+      margin-bottom: 1.25rem;
+    }
+
+    .tag-modern {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 600;
+      background: var(--bg-elevated);
+      color: var(--accent-teal);
+      border: 1px solid #2b444c;
+      padding: 0.25rem 0.65rem;
+      border-radius: 6px;
+      margin-bottom: 0.8rem;
+    }
+
+    .btn-link {
+      align-self: flex-start;
+      background: none;
+      border: none;
+      color: var(--accent-saffron);
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0;
+    }
+
+    .btn-link:hover {
+      color: var(--accent-gold);
+      text-decoration: underline;
+    }
+
+    .breadcrumb {
+      margin-bottom: 1.2rem;
+    }
+
+    .breadcrumb button {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-light);
+      padding: 0.45rem 0.95rem;
+      border-radius: 6px;
+      font-size: 0.88rem;
+      color: var(--text-primary);
+      cursor: pointer;
+    }
+
+    .breadcrumb button:hover {
+      border-color: var(--accent-teal);
+    }
+
+    .dual-framework {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.4rem;
+      margin: 1.85rem 0;
+    }
+
+    .pillar-box {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius);
+      padding: 1.7rem;
+    }
+
+    .pillar-box.traditional {
+      border-top: 4px solid var(--accent-saffron);
+    }
+
+    .pillar-box.modern {
+      border-top: 4px solid var(--accent-teal);
+    }
+
+    .pillar-box h3 {
+      font-family: var(--font-serif);
+      margin-bottom: 0.75rem;
+      font-size: 1.15rem;
+      color: var(--text-primary);
+    }
+
+    .pillar-box p {
+      color: var(--text-secondary);
+      font-size: 0.98rem;
+    }
+
+    .protocol-list {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius);
+      padding: 1.7rem;
+      margin-top: 1.4rem;
+    }
+
+    .protocol-list h3 {
+      font-family: var(--font-serif);
+      margin-bottom: 0.95rem;
+      color: var(--accent-teal);
+      font-size: 1.18rem;
+    }
+
+    .protocol-list ul {
+      list-style: none;
+      display: grid;
+      gap: 0.9rem;
+    }
+
+    .protocol-list li {
+      padding-left: 1.5rem;
+      position: relative;
+      color: var(--text-secondary);
+      font-size: 0.98rem;
+    }
+
+    .protocol-list li strong {
+      color: var(--text-primary);
+    }
+
+    .protocol-list li::before {
+      content: "✦";
+      position: absolute;
+      left: 0;
+      color: var(--accent-saffron);
+    }
+
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .filter-chip {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      padding: 0.45rem 0.95rem;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      cursor: pointer;
+      color: var(--text-secondary);
+      transition: all 0.2s ease;
+    }
+
+    .filter-chip:hover {
+      border-color: var(--accent-gold);
+      color: var(--text-primary);
+    }
+
+    .filter-chip.active {
+      background: var(--accent-saffron);
+      color: #0d1216;
+      font-weight: 700;
+      border-color: var(--accent-saffron);
+    }
+
+    .guru-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+      gap: 1.15rem;
+    }
+
+    .guru-item {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: 10px;
+      padding: 1.3rem;
+    }
+
+    .guru-num {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--accent-saffron);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .guru-name {
+      font-family: var(--font-serif);
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin: 0.25rem 0 0.55rem;
+      color: var(--text-primary);
+    }
+
+    .guru-lesson {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      margin-bottom: 0.7rem;
+    }
+
+    .guru-modern {
+      font-size: 0.85rem;
+      background: var(--bg-elevated);
+      border: 1px solid #2b444c;
+      padding: 0.5rem 0.7rem;
+      border-radius: 6px;
+      color: var(--accent-teal);
+      font-weight: 500;
+    }
+
+    .sub-footer {
+      margin-top: 2.25rem;
+      padding-top: 1.4rem;
+      border-top: 1px solid var(--border-light);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    /* Bottom Panel — Lifexcels Signature Footer */
+    footer.lifexcels-panel {
+      background: #080b0e;
+      border-top: 2px solid var(--accent-gold);
+      padding: 2.5rem 1.5rem;
+      text-align: center;
+      color: var(--text-secondary);
+    }
+
+    .lifexcels-inner {
+      max-width: 900px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .lifexcels-brand {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-gold);
+    }
+
+    .lifexcels-tagline {
+      font-size: 0.96rem;
+      color: var(--text-primary);
+      font-weight: 500;
+    }
+
+    .lifexcels-sub {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    .lifexcels-links {
+      margin-top: 0.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+      font-size: 0.84rem;
+    }
+
+    .lifexcels-links a {
+      color: var(--accent-teal);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .lifexcels-links a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <div class="brand-group">
+        <a href="index.html" class="home-site-link">← Main Site</a>
+        <a href="#home" class="brand" onclick="navigateTo('home'); return false;">
+          <span>🪔</span> Guru Dattatreya Synthesis
+        </a>
+      </div>
+      <nav aria-label="Primary Divisions">
+        <a href="#home" class="nav-btn active" data-target="home" onclick="navigateTo('home'); return false;">Anchor Hub</a>
+        <a href="#subtle-insight" class="nav-btn" data-target="subtle-insight" onclick="navigateTo('subtle-insight'); return false;">I. Subtle Insight</a>
+        <a href="#self-reconciliation" class="nav-btn" data-target="self-reconciliation" onclick="navigateTo('self-reconciliation'); return false;">II. Self-Reconciliation</a>
+        <a href="#prescience" class="nav-btn" data-target="prescience" onclick="navigateTo('prescience'); return false;">III. Prescience</a>
+        <a href="#disciplined-etiquette" class="nav-btn" data-target="disciplined-etiquette" onclick="navigateTo('disciplined-etiquette'); return false;">IV. Disciplined Etiquette</a>
+        <a href="#twenty-four-gurus" class="nav-btn" data-target="twenty-four-gurus" onclick="navigateTo('twenty-four-gurus'); return false;">V. The 24 Gurus</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= ANCHOR HUB ================= -->
+    <section id="home" class="page-view active">
+      <div class="hero">
+        <span class="eyebrow">Guru Dattatreya Jayanti • Timeless Wisdom &amp; Modern Calibration</span>
+        <h1>Time Teaches, So/Sow Its True Aims Enriches</h1>
+        <p class="motto">
+          “The narratives that weave through the fabric of our lives often carry subtle insights that unveil a profound understanding of our essence.”
+        </p>
+        <p class="lead-text">
+          His Supreme Eminence <strong>Guru Dattatreya</strong> embodies the principle of the universal learner—one who extracts clarity not from dogma, but from direct observation of nature, disciplined self-inquiry, and unshakable inner equilibrium.
+        </p>
+        <p class="lead-text">
+          In an era defined by rapid technological acceleration, cognitive noise, and constant disruption, integrating Dattatreya’s philosophy is not an exercise in nostalgia—it is a pragmatic operating system for discernment, resilience, and purposeful action.
+        </p>
+      </div>
+
+      <h2 class="section-title">Architectural Divisions of the Teaching</h2>
+      <p class="section-subtitle">Select any sub-division below to explore its philosophical root alongside its modern, forward-thinking application.</p>
+
+      <div class="grid-cards">
+        <article class="card">
+          <div>
+            <div class="card-icon">🕯️</div>
+            <span class="tag-modern">Signal vs. Noise • Deep Work</span>
+            <h3>I. Subtle Insight (Sūkṣma Dṛṣṭi)</h3>
+            <p>
+              Insight is rarely loud or glaring; like a gentle shaft of light, it illuminates the corridors of our inner worlds when we cultivate quiet attentiveness.
+            </p>
+          </div>
+          <button class="btn-link" onclick="navigateTo('subtle-insight')">Explore Sub-Division →</button>
+        </article>
+
+        <article class="card">
+          <div>
+            <div class="card-icon">🧭</div>
+            <span class="tag-modern">Psychological Integration • Authenticity</span>
+            <h3>II. Self-Reconciliation (Ātma-Samādhāna)</h3>
+            <p>
+              Reconciling with our core essence—acknowledging strengths, vulnerabilities, dreams, and fears—creates the internal coherence required to lead and live without fragmentation.
+            </p>
+          </div>
+          <button class="btn-link" onclick="navigateTo('self-reconciliation')">Explore Sub-Division →</button>
+        </article>
+
+        <article class="card">
+          <div>
+            <div class="card-icon">🔭</div>
+            <span class="tag-modern">Strategic Foresight • Systems Sensing</span>
+            <h3>III. Prescience (Pūrva-Jñāna)</h3>
+            <p>
+              Attuning to subtle shifts within ourselves and our environment enables proactive, composed responses to emerging challenges before they become crises.
+            </p>
+          </div>
+          <button class="btn-link" onclick="navigateTo('prescience')">Explore Sub-Division →</button>
+        </article>
+
+        <article class="card">
+          <div>
+            <div class="card-icon">⚖️</div>
+            <span class="tag-modern">Daily Calibration • Cognitive Poise</span>
+            <h3>IV. Disciplined Etiquette (Ācāra &amp; Viveka)</h3>
+            <p>
+              The disciplined etiquette of life aligns inner poise with external conduct, ensuring that innovative tools and fast-paced change remain anchored in human wisdom.
+            </p>
+          </div>
+          <button class="btn-link" onclick="navigateTo('disciplined-etiquette')">Explore Sub-Division →</button>
+        </article>
+
+        <article class="card">
+          <div>
+            <div class="card-icon">🌐</div>
+            <span class="tag-modern">First-Principles Learning • Empirical Mastery</span>
+            <h3>V. The 24 Gurus (Avadhūta Empirical Matrix)</h3>
+            <p>
+              An interactive synthesis of all 24 natural teachers from the Śrīmad Bhāgavatam translated into modern mental models for adaptability, detachment, and execution.
+            </p>
+          </div>
+          <button class="btn-link" onclick="navigateTo('twenty-four-gurus')">Explore Sub-Division →</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= SUB-DIVISION I: SUBTLE INSIGHT ================= -->
+    <section id="subtle-insight" class="page-view">
+      <div class="breadcrumb">
+        <button onclick="navigateTo('home')">← Return to Main Anchor Hub</button>
+      </div>
+
+      <div class="hero">
+        <span class="eyebrow">Sub-Division I • Cognitive Clarity</span>
+        <h1>Subtle Insight: Discerning Signal Amidst Noise</h1>
+        <p class="motto">
+          “Insight is akin to a subtle light that guides us through the corridors of our inner worlds; it is not always loud or glaring but often quiet and gentle.”
+        </p>
+        <p class="lead-text">
+          Modern environments reward speed, volume, and immediate reaction. Guru Dattatreya’s teaching reverses this conditioning: profound breakthroughs emerge from quiet, sustained observation rather than frantic mental consumption.
+        </p>
+      </div>
+
+      <div class="dual-framework">
+        <div class="pillar-box traditional">
+          <h3>🪔 Dattatreya’s Philosophical Root</h3>
+          <p>
+            In the <em>Avadhūta Gītā</em> and <em>Tripurā Rahasya</em>, Dattatreya emphasizes that truth is self-luminous yet obscured by restless mental agitation (<em>chitta-vritti</em>). Only when the mind becomes still like an untroubled lake can subtle reality be perceived accurately.
+          </p>
+        </div>
+        <div class="pillar-box modern">
+          <h3>⚡ Modern Forward-Thinking Integration</h3>
+          <p>
+            In an era of algorithmic distraction and synthetic information abundance, personal and strategic advantage belongs to those who protect deep focus, practice second-order thinking, and separate weak-signal truth from high-volume noise.
+          </p>
+        </div>
+      </div>
+
+      <div class="protocol-list">
+        <h3>Pragmatic Daily Calibration</h3>
+        <ul>
+          <li><strong>Unmediated Observation Windows:</strong> Dedicate 20 minutes daily without screens or inputs to audit recurring patterns in your work and decisions.</li>
+          <li><strong>Low-Latency Reflection:</strong> Before reacting to urgent messages or shifts, pause to ask: <em>“What is the underlying structural cause, not just the surface symptom?”</em></li>
+          <li><strong>Journal of Quiet Realizations:</strong> Record subtle intuitions alongside outcomes over 90 days to calibrate trust in your own pattern recognition.</li>
+        </ul>
+      </div>
+
+      <div class="sub-footer">
+        <button class="btn-link" onclick="navigateTo('home')">← Anchor Hub</button>
+        <button class="btn-link" onclick="navigateTo('self-reconciliation')">Next: II. Self-Reconciliation →</button>
+      </div>
+    </section>
+
+    <!-- ================= SUB-DIVISION II: SELF-RECONCILIATION ================= -->
+    <section id="self-reconciliation" class="page-view">
+      <div class="breadcrumb">
+        <button onclick="navigateTo('home')">← Return to Main Anchor Hub</button>
+      </div>
+
+      <div class="hero">
+        <span class="eyebrow">Sub-Division II • Inner Coherence</span>
+        <h1>Self-Reconciliation: Integrating Core Essence</h1>
+        <p class="motto">
+          “To reconcile with our essence means to embrace who we are at our core—acknowledging our strengths, weaknesses, dreams, and fears.”
+        </p>
+        <p class="lead-text">
+          Fragmentation between one’s public persona and inner truth drains cognitive energy. Self-reconciliation is the disciplined practice of radical self-honesty paired with non-judgmental acceptance.
+        </p>
+      </div>
+
+      <div class="dual-framework">
+        <div class="pillar-box traditional">
+          <h3>🪔 Dattatreya’s Philosophical Root</h3>
+          <p>
+            Dattatreya teaches that the Self (<em>Ātman</em>) is whole and unfragmented. Suffering arises when we identify exclusively with partial roles, external validation, or repressed fears rather than anchoring in our undivided witness consciousness.
+          </p>
+        </div>
+        <div class="pillar-box modern">
+          <h3>⚡ Modern Forward-Thinking Integration</h3>
+          <p>
+            Modern leadership and behavioral science confirm that psychological coherence reduces burnout and decision fatigue. When individuals integrate their blind spots with their core strengths, they operate with authentic authority rather than defensive ego.
+          </p>
+        </div>
+      </div>
+
+      <div class="protocol-list">
+        <h3>Pragmatic Daily Calibration</h3>
+        <ul>
+          <li><strong>Dual-Ledger Self-Audit:</strong> Periodically list both your leverageable strengths and your recurring avoidance patterns without self-condemnation.</li>
+          <li><strong>Value-Action Alignment Check:</strong> Evaluate weekly commitments against your non-negotiable principles; prune obligations driven solely by external optics.</li>
+          <li><strong>Compassionate Course-Correction:</strong> Treat missteps as empirical feedback rather than identity verdicts—adjusting trajectory swiftly and cleanly.</li>
+        </ul>
+      </div>
+
+      <div class="sub-footer">
+        <button class="btn-link" onclick="navigateTo('subtle-insight')">← Previous: I. Subtle Insight</button>
+        <button class="btn-link" onclick="navigateTo('prescience')">Next: III. Prescience →</button>
+      </div>
+    </section>
+
+    <!-- ================= SUB-DIVISION III: PRESCIENCE ================= -->
+    <section id="prescience" class="page-view">
+      <div class="breadcrumb">
+        <button onclick="navigateTo('home')">← Return to Main Anchor Hub</button>
+      </div>
+
+      <div class="hero">
+        <span class="eyebrow">Sub-Division III • Anticipatory Wisdom</span>
+        <h1>Prescience: Attuning to Subtle Shifts</h1>
+        <p class="motto">
+          “Prescience is the foresight that guides our decisions and actions, helping us prepare for what lies ahead with wisdom and resilience.”
+        </p>
+        <p class="lead-text">
+          Prescience is neither mysticism nor anxious over-planning; it is heightened situational awareness developed by studying how small causes compound over time.
+        </p>
+      </div>
+
+      <div class="dual-framework">
+        <div class="pillar-box traditional">
+          <h3>🪔 Dattatreya’s Philosophical Root</h3>
+          <p>
+            By observing the cycles of nature—the waxing and waning of the moon, the seasonal transitions of earth, and the impermanence of material forms—Dattatreya demonstrated that the wise anticipate change as an inherent law of existence rather than an unwelcome shock.
+          </p>
+        </div>
+        <div class="pillar-box modern">
+          <h3>⚡ Modern Forward-Thinking Integration</h3>
+          <p>
+            In complex adaptive systems, organizations, and careers, resilience depends on early-warning sensing and optionality. Cultivating prescience means building buffers, updating skills ahead of obsolescence, and carefully reckoning with new technologies before adopting them uncritically.
+          </p>
+        </div>
+      </div>
+
+      <div class="protocol-list">
+        <h3>Pragmatic Daily Calibration</h3>
+        <ul>
+          <li><strong>Pre-Mortem Scenario Mapping:</strong> Before launching a major initiative, ask: <em>“If this fails twelve months from now, what subtle warning signs did we overlook today?”</em></li>
+          <li><strong>Asymmetric Preparation:</strong> Invest consistently in foundational capabilities (clear writing, ethical judgment, emotional regulation) that appreciate regardless of technological shifts.</li>
+          <li><strong>Somatic &amp; Environmental Check-In:</strong> Notice early signs of cognitive overload or relational friction while small adjustments can still resolve them.</li>
+        </ul>
+      </div>
+
+      <div class="sub-footer">
+        <button class="btn-link" onclick="navigateTo('self-reconciliation')">← Previous: II. Self-Reconciliation</button>
+        <button class="btn-link" onclick="navigateTo('disciplined-etiquette')">Next: IV. Disciplined Etiquette →</button>
+      </div>
+    </section>
+
+    <!-- ================= SUB-DIVISION IV: DISCIPLINED ETIQUETTE ================= -->
+    <section id="disciplined-etiquette" class="page-view">
+      <div class="breadcrumb">
+        <button onclick="navigateTo('home')">← Return to Main Anchor Hub</button>
+      </div>
+
+      <div class="hero">
+        <span class="eyebrow">Sub-Division IV • Harmonious Execution</span>
+        <h1>Disciplined Etiquette: Inner Poise Meets Outer Action</h1>
+        <p class="motto">
+          “The disciplined etiquette of life consistently inspires us to seek harmony between our inner selves and the world around us.”
+        </p>
+        <p class="lead-text">
+          True freedom in Dattatreya’s lineage is never careless; it is expressed through refined conduct, steady rhythm, and respect for the interconnectedness of all life.
+        </p>
+      </div>
+
+      <div class="dual-framework">
+        <div class="pillar-box traditional">
+          <h3>🪔 Dattatreya’s Philosophical Root</h3>
+          <p>
+            Though transcending rigid social conventions, the Avadhūta moves through the world with natural grace, non-harm (<em>ahiṁsā</em>), and equanimity—neither clinging to praise nor recoiling from criticism.
+          </p>
+        </div>
+        <div class="pillar-box modern">
+          <h3>⚡ Modern Forward-Thinking Integration</h3>
+          <p>
+            High-trust collaboration in modern teams and communities relies on reliable micro-habits: attentive listening, clear boundaries, thoughtful stewardship of AI and digital tools, and consistent daily renewal rituals that prevent emotional volatility.
+          </p>
+        </div>
+      </div>
+
+      <div class="protocol-list">
+        <h3>Pragmatic Daily Calibration</h3>
+        <ul>
+          <li><strong>Mandatory Consistent Renewal:</strong> Anchor your morning and evening with non-negotiable stillness so external urgency never dictates your internal baseline.</li>
+          <li><strong>Intentional Tool Reckoning:</strong> Adopt modern innovations purposefully—asking whether a tool deepens human discernment or merely accelerates distraction.</li>
+          <li><strong>Grace Under Friction:</strong> Practice responding to disagreement with curiosity and measured speech, preserving dignity on both sides.</li>
+        </ul>
+      </div>
+
+      <div class="sub-footer">
+        <button class="btn-link" onclick="navigateTo('prescience')">← Previous: III. Prescience</button>
+        <button class="btn-link" onclick="navigateTo('twenty-four-gurus')">Next: V. The 24 Gurus →</button>
+      </div>
+    </section>
+
+    <!-- ================= SUB-DIVISION V: THE 24 GURUS ================= -->
+    <section id="twenty-four-gurus" class="page-view">
+      <div class="breadcrumb">
+        <button onclick="navigateTo('home')">← Return to Main Anchor Hub</button>
+      </div>
+
+      <div class="hero">
+        <span class="eyebrow">Sub-Division V • Empirical Synthesis</span>
+        <h1>The 24 Gurus: Nature’s Blueprint for Modern Mastery</h1>
+        <p class="motto">
+          “Every element and creature in existence is a teacher to the mind that observes without prejudice.”
+        </p>
+        <p class="lead-text">
+          As recounted in the <em>Śrīmad Bhāgavatam</em> (Book 11), Guru Dattatreya distilled 24 enduring lessons from the natural world. Filter below by modern competency pillar to explore each principle.
+        </p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="Filter 24 Gurus by Modern Competency">
+        <button class="filter-chip active" onclick="filterGurus('all', this)">All 24 Gurus</button>
+        <button class="filter-chip" onclick="filterGurus('resilience', this)">Resilience &amp; Poise</button>
+        <button class="filter-chip" onclick="filterGurus('discernment', this)">Discernment &amp; Focus</button>
+        <button class="filter-chip" onclick="filterGurus('adaptability', this)">Adaptability &amp; Flow</button>
+        <button class="filter-chip" onclick="filterGurus('detachment', this)">Non-Attachment &amp; Autonomy</button>
+      </div>
+
+      <div id="guru-container" class="guru-grid"></div>
+
+      <div class="sub-footer">
+        <button class="btn-link" onclick="navigateTo('disciplined-etiquette')">← Previous: IV. Disciplined Etiquette</button>
+        <button class="btn-link" onclick="navigateTo('home')">Return to Main Anchor Hub ↑</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="lifexcels-panel">
+    <div class="lifexcels-inner">
+      <div class="lifexcels-brand">✦ LIFEXCELS ✦</div>
+      <div class="lifexcels-tagline">Guru Dattatreya Jayanti • Time Teaches, So/Sow Its True Aims Enriches</div>
+      <div class="lifexcels-sub">Synthesizing perennial self-awareness with forward-thinking pragmatic clarity • Evolving Paradigms</div>
+      <div class="lifexcels-links">
+        <a href="index.html">Main Anchor Portal</a>
+        <span>•</span>
+        <a href="#home" onclick="navigateTo('home'); return false;">Top of Page</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const gurusData = [
+      { num: 1, name: "The Earth (Pṛthvī)", category: "resilience", lesson: "Steadfastness and forbearance even when trodden upon; serving all beings without resentment.", modern: "Foundational Grit: Remain grounded and constructive amid external turbulence." },
+      { num: 2, name: "The Wind (Vāyu)", category: "detachment", lesson: "Moves through all environments and scents without being stained or trapped by any.", modern: "Contextual Agility: Engage diverse ideas and roles without losing core identity." },
+      { num: 3, name: "The Sky / Ether (Ākāśa)", category: "resilience", lesson: "All-pervading and untouched by passing clouds, storms, or smoke.", modern: "Cognitive Spaciousness: Maintain inner calm regardless of temporary emotional weather." },
+      { num: 4, name: "Water (Āpas)", category: "adaptability", lesson: "Naturally pure, life-giving, and effortlessly conforms to the shape of any vessel.", modern: "Adaptive Fluidity: Flow around obstacles while purifying every environment you enter." },
+      { num: 5, name: "Fire (Agni)", category: "discernment", lesson: "Consumes impurities without being defiled and illuminates everything around it.", modern: "Transformative Rigor: Refine raw experience into clarity without absorbing negativity." },
+      { num: 6, name: "The Moon (Candra)", category: "resilience", lesson: "Phases of waxing and waning belong only to appearance; the orb itself remains whole.", modern: "Equanimity Across Cycles: Separate fluctuating metrics from your intrinsic worth." },
+      { num: 7, name: "The Sun (Sūrya)", category: "detachment", lesson: "Draws up water and returns it as nourishing rain; reflects in many vessels yet remains one.", modern: "Systems Stewardship: Reinvest resources wisely while staying unified across responsibilities." },
+      { num: 8, name: "The Pigeon (Kapota)", category: "detachment", lesson: "Excessive attachment to possessions and family led to ruin in the hunter’s net.", modern: "Healthy Boundaries: Avoid over-identifying with fragile external attachments." },
+      { num: 9, name: "The Python (Ajagara)", category: "resilience", lesson: "Accepts whatever sustenance arrives naturally without anxious striving or complaint.", modern: "Anti-Fragile Patience: Conserve energy for high-leverage moments instead of frantic chasing." },
+      { num: 10, name: "The Ocean (Samudra)", category: "resilience", lesson: "Neither overflows when rivers pour in nor dries up when they recede.", modern: "Emotional Regulation: Stay balanced through both windfalls and scarcity." },
+      { num: 11, name: "The Moth (Pataṅga)", category: "discernment", lesson: "Drawn blindly to the flame’s sensory allure, resulting in self-destruction.", modern: "Attention Sovereignty: Guard against seductive digital and sensory distractions." },
+      { num: 12, name: "The Honeybee (Madhukara)", category: "discernment", lesson: "Gathers tiny drops of nectar from many flowers without harming them, distilling pure essence.", modern: "Curated Synthesis: Extract high-value insights from diverse sources cleanly and ethically." },
+      { num: 13, name: "The Elephant (Gaja)", category: "discernment", lesson: "Captured because of vulnerability to sensory touch.", modern: "Impulse Governance: Recognize and fortify against predictable behavioral blind spots." },
+      { num: 14, name: "The Honey Gatherer (Madhuhā)", category: "detachment", lesson: "Hoarded wealth is inevitably claimed by others when left unshared.", modern: "Purposeful Flow: Value circulation and impact over sterile accumulation." },
+      { num: 15, name: "The Deer (Hariṇa)", category: "discernment", lesson: "Lured into danger by enchanting music.", modern: "Critical Discernment: Look past persuasive rhetoric to verify underlying reality." },
+      { num: 16, name: "The Fish (Mīna)", category: "discernment", lesson: "Hooked by craving for bait.", modern: "Delayed Gratification: Evaluate hidden costs behind short-term incentives." },
+      { num: 17, name: "Pingalā (The Courtesan)", category: "detachment", lesson: "Found immediate peace the moment she released restless expectation.", modern: "Radical Letting Go: Peace begins when external validation ceases to be a demand." },
+      { num: 18, name: "The Osprey (Kurara)", category: "detachment", lesson: "Harassed while clutching a piece of meat; gained instant relief upon dropping it.", modern: "Strategic Pruning: Relinquish burdensome commitments to regain freedom." },
+      { num: 19, name: "The Child (Bālaka)", category: "resilience", lesson: "Free from lingering resentment, status anxiety, and artificial pretense.", modern: "Beginner’s Mind: Approach each day with fresh curiosity and zero ego baggage." },
+      { num: 20, name: "The Young Maiden (Kumārī)", category: "discernment", lesson: "Removed clinking bangles until one remained, creating silence to focus on her work.", modern: "Deep Work Architecture: Eliminate competing noise to achieve seamless execution." },
+      { num: 21, name: "The Arrow-Maker (Śarakṛt)", category: "discernment", lesson: "So absorbed in crafting a straight shaft that a royal procession passed unnoticed.", modern: "Single-Pointed Flow: Mastery requires undivided immersion in the task at hand." },
+      { num: 22, name: "The Serpent (Sarpa)", category: "adaptability", lesson: "Travels lightly and inhabits existing shelters without building rigid monuments.", modern: "Lean Operations: Stay nimble and unencumbered by unnecessary structural overhead." },
+      { num: 23, name: "The Spider (Ūrṇanābhi)", category: "adaptability", lesson: "Spins its web from within itself and reabsorbs it effortlessly.", modern: "Generative Autonomy: Build systems from inner clarity and retain agency to iterate." },
+      { num: 24, name: "The Wasp / Caterpillar (Peśaskṛt)", category: "adaptability", lesson: "Through intense, continuous contemplation, the larva transforms into the wasp.", modern: "Neuroplastic Focus: What you consistently contemplate shapes who you become." }
+    ];
+
+    function renderGurus(filter = "all") {
+      const container = document.getElementById("guru-container");
+      const filtered = filter === "all" ? gurusData : gurusData.filter(g => g.category === filter);
+      container.innerHTML = filtered.map(g => `
+        <div class="guru-item">
+          <div class="guru-num">Guru #${g.num}</div>
+          <div class="guru-name">${g.name}</div>
+          <p class="guru-lesson">${g.lesson}</p>
+          <div class="guru-modern">${g.modern}</div>
+        </div>
+      `).join("");
+    }
+
+    function filterGurus(category, btn) {
+      document.querySelectorAll(".filter-chip").forEach(chip => chip.classList.remove("active"));
+      btn.classList.add("active");
+      renderGurus(category);
+    }
+
+    function navigateTo(viewId) {
+      document.querySelectorAll(".page-view").forEach(section => {
+        section.classList.remove("active");
+      });
+      const targetSection = document.getElementById(viewId);
+      if (targetSection) {
+        targetSection.classList.add("active");
+      }
+
+      document.querySelectorAll(".nav-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.getAttribute("data-target") === viewId);
+      });
+
+      window.history.replaceState(null, "", "#" + viewId);
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    window.addEventListener("DOMContentLoaded", () => {
+      renderGurus("all");
+      const initialHash = window.location.hash.replace("#", "");
+      if (initialHash && document.getElementById(initialHash)) {
+        navigateTo(initialHash);
+      }
+    });
+  </script>
+</body>
+</html>
