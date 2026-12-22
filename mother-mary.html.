@@ -1,1 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mother Mary | Grace, Stillness &amp; Quiet Strength</title>
+<style>
+:root {
+  --bg-deep: #0b1526;
+  --bg-surface: #13223b;
+  --bg-elevated: #1b3052;
+  --accent-gold: #e2b857;
+  --text-primary: #f4f7fb;
+  --text-secondary: #c5d1e3;
+  --border-light: rgba(226, 184, 87, 0.28);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: var(--bg-deep);
+  color: var(--text-primary);
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.65;
+}
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(11, 21, 38, 0.96);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border-light);
+  padding: 0.75rem 1.25rem;
+}
+.header-inner {
+  max-width: 1040px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+.back-link { color: var(--accent-gold); text-decoration: none; font-weight: 600; font-size: 0.9rem; }
+.brand-title { font-weight: 700; color: var(--accent-gold); font-size: 0.95rem; }
+.font-controls { display: inline-flex; gap: 0.4rem; }
+.font-btn {
+  background: var(--bg-elevated);
+  color: var(--accent-gold);
+  border: 1px solid var(--border-light);
+  border-radius: 6px;
+  padding: 0.25rem 0.6rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.nav-tabs {
+  max-width: 1040px;
+  margin: 0.65rem auto 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+.tab-btn {
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-light);
+  border-radius: 999px;
+  padding: 0.35rem 0.85rem;
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+.tab-btn.active, .tab-btn:hover {
+  background: var(--accent-gold);
+  color: #0b1526;
+  font-weight: 700;
+}
+main { max-width: 1040px; margin: 0 auto; padding: 2rem 1.25rem 3.5rem; }
+.view { display: none; }
+.view.active { display: block; }
+.hero {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: 16px;
+  padding: 2rem;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+.hero img {
+  width: 100%;
+  max-width: 320px;
+  border-radius: 12px;
+  border: 2px solid var(--accent-gold);
+  margin-bottom: 1.25rem;
+}
+.invocation { color: var(--accent-gold); font-size: 1.05rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.45rem; }
+h1 { font-family: Georgia, serif; color: var(--accent-gold); font-size: 1.85rem; margin-bottom: 0.75rem; }
+h2 { font-family: Georgia, serif; color: var(--accent-gold); font-size: 1.45rem; margin: 1.5rem 0 0.75rem; }
+h3 { color: var(--accent-gold); font-size: 1.12rem; margin-bottom: 0.45rem; }
+.epigraph { font-family: Georgia, serif; font-style: italic; color: var(--text-secondary); max-width: 720px; margin: 0 auto 1rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.1rem; margin-top: 1.25rem; }
+.card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: 14px;
+  padding: 1.35rem;
+  cursor: pointer;
+  transition: border-color 0.2s, transform 0.2s;
+}
+.card:hover { border-color: var(--accent-gold); transform: translateY(-2px); }
+.pill { display: inline-block; font-size: 0.75rem; color: var(--accent-gold); margin-bottom: 0.4rem; }
+.panel { background: var(--bg-surface); border: 1px solid var(--border-light); border-radius: 14px; padding: 1.65rem; margin-top: 1rem; }
+.panel ul { padding-left: 1.2rem; margin-top: 0.65rem; }
+.panel li { margin-bottom: 0.55rem; color: var(--text-secondary); }
+.nav-row { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem; }
+.nav-pill {
+  background: var(--bg-elevated);
+  color: var(--accent-gold);
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  padding: 0.5rem 0.95rem;
+  font-size: 0.88rem;
+  cursor: pointer;
+}
+.virtue-card { background: var(--bg-elevated); border: 1px solid var(--border-light); border-radius: 10px; padding: 1rem; }
+footer.lifexcels-panel {
+  background: #070e1a;
+  border-top: 2px solid var(--accent-gold);
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+}
+.lifexcels-inner { max-width: 860px; margin: 0 auto; }
+.lifexcels-links a { color: var(--accent-gold); text-decoration: none; margin: 0 0.5rem; }
+</style>
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <a href="./" class="back-link">← Main Site</a>
+    <div class="font-controls">
+      <button class="font-btn" onclick="adjustFont(-1)">A-</button>
+      <button class="font-btn" onclick="adjustFont(1)">A+</button>
+    </div>
+    <div class="brand-title">✨ Mother Mary Sanctuary</div>
+  </div>
+  <nav class="nav-tabs">
+    <button class="tab-btn active" data-target="home" onclick="showView('home')">Anchor Hub</button>
+    <button class="tab-btn" data-target="div1" onclick="showView('div1')">I. Quiet Pondering</button>
+    <button class="tab-btn" data-target="div2" onclick="showView('div2')">II. Courageous Fiat</button>
+    <button class="tab-btn" data-target="div3" onclick="showView('div3')">III. Steadfast Grace</button>
+    <button class="tab-btn" data-target="div4" onclick="showView('div4')">IV. Compassionate Vigilance</button>
+    <button class="tab-btn" data-target="div5" onclick="showView('div5')">V. Ten Marian Virtues</button>
+  </nav>
+</header>
+<main>
+<section id="home" class="view active">
+  <div class="hero">
+    <img src="mother-mary.jpg" alt="Mother Mary — Our Lady of Grace">
+    <div class="invocation">✦ Ave Maria • Full of Grace ✦</div>
+    <h1>Quiet Stillness, Unwavering Poise &amp; Radiant Grace</h1>
+    <p class="epigraph">“True strength rarely announces itself with clamor; it listens deeply, ponders with clarity, and stands steadfast when storms gather.”</p>
+    <p>Mother Mary embodies contemplative depth in the midst of life’s sharpest turns—demonstrating how interior stillness, humble discernment, and unshakable compassion anchor clarity in a turbulent world.</p>
+  </div>
+  <h2>Architectural Pillars of Marian Wisdom</h2>
+  <div class="grid">
+    <div class="card" onclick="showView('div1')">
+      <span class="pill">🕊 Contemplative Depth</span>
+      <h3>I. Quiet Pondering (Interior Stillness)</h3>
+      <p>Holding complexity in the heart without reactive haste reveals deeper coherence.</p>
+    </div>
+    <div class="card" onclick="showView('div2')">
+      <span class="pill">🌟 Intentional Alignment</span>
+      <h3>II. Courageous Fiat (Considered Consent)</h3>
+      <p>Saying yes to higher purpose with clear eyes, humility, and inner sovereignty.</p>
+    </div>
+    <div class="card" onclick="showView('div3')">
+      <span class="pill">🛡️ Unyielding Composure</span>
+      <h3>III. Steadfast Grace (Stabat Mater)</h3>
+      <p>Remaining present and dignified when circumstances test every resolve.</p>
+    </div>
+    <div class="card" onclick="showView('div4')">
+      <span class="pill">💧 Attentive Stewardship</span>
+      <h3>IV. Compassionate Vigilance</h3>
+      <p>Noticing unspoken needs early and acting with quiet, practical grace.</p>
+    </div>
+    <div class="card" onclick="showView('div5')">
+      <span class="pill">✨ Practical Synthesis</span>
+      <h3>V. Ten Marian Virtues Matrix</h3>
+      <p>Ten classical virtues translated into modern habits of resilience and poise.</p>
+    </div>
+  </div>
+</section>
+
+<section id="div1" class="view">
+  <button class="nav-pill" onclick="showView('home')">← Anchor Hub</button>
+  <div class="panel">
+    <span class="pill">Pillar I • Contemplative Depth</span>
+    <h1>Quiet Pondering: Clarity Beneath the Surface</h1>
+    <p>In a culture conditioned to react instantaneously, pondering with stillness separates enduring truth from fleeting noise.</p>
+    <ul>
+      <li><strong>Classical Root:</strong> Treasuring profound events and pondering them quietly within the heart rather than rushing to judgment.</li>
+      <li><strong>Modern Integration:</strong> Practicing reflective pause before high-stakes decisions allows patterns and consequences to surface clearly.</li>
+      <li><strong>Daily Calibration:</strong> Set aside ten unhurried minutes each evening to review the day's turns without distraction.</li>
+    </ul>
+    <div class="nav-row">
+      <button class="nav-pill" onclick="showView('home')">← Hub</button>
+      <button class="nav-pill" onclick="showView('div2')">Next: II. Courageous Fiat →</button>
+    </div>
+  </div>
+</section>
+
+<section id="div2" class="view">
+  <button class="nav-pill" onclick="showView('home')">← Anchor Hub</button>
+  <div class="panel">
+    <span class="pill">Pillar II • Intentional Alignment</span>
+    <h1>Courageous Fiat: Purposeful Consent</h1>
+    <p>Authentic commitment is neither passive resignation nor impulsive bravado—it is a lucid, grounded alignment of will and principle.</p>
+    <ul>
+      <li><strong>Classical Root:</strong> Asking thoughtful questions first, then offering an unreserved, courageous “let it be done.”</li>
+      <li><strong>Modern Integration:</strong> True agency comes from scrutinizing responsibilities carefully and committing wholly once aligned.</li>
+      <li><strong>Daily Calibration:</strong> Replace scattered half-commitments with fewer, deeply intentional priorities.</li>
+    </ul>
+    <div class="nav-row">
+      <button class="nav-pill" onclick="showView('div1')">← I. Quiet Pondering</button>
+      <button class="nav-pill" onclick="showView('div3')">Next: III. Steadfast Grace →</button>
+    </div>
+  </div>
+</section>
+<section id="div3" class="view">
+  <button class="nav-pill" onclick="showView('home')">← Anchor Hub</button>
+  <div class="panel">
+    <span class="pill">Pillar III • Unyielding Composure</span>
+    <h1>Steadfast Grace: Standing Firm in the Storm</h1>
+    <p>True resilience is measured not by the absence of sorrow or disruption, but by remaining upright and compassionate when tested.</p>
+    <ul>
+      <li><strong>Classical Root:</strong> Standing quietly at the foot of the cross—present, dignified, and unbroken when others scatter.</li>
+      <li><strong>Modern Integration:</strong> Emotional steadiness under pressure anchors teams, families, and personal clarity during crisis.</li>
+      <li><strong>Daily Calibration:</strong> Cultivate breath-anchored stillness so external turbulence does not dictate internal reactions.</li>
+    </ul>
+    <div class="nav-row">
+      <button class="nav-pill" onclick="showView('div2')">← II. Courageous Fiat</button>
+      <button class="nav-pill" onclick="showView('div4')">Next: IV. Compassionate Vigilance →</button>
+    </div>
+  </div>
+</section>
+
+<section id="div4" class="view">
+  <button class="nav-pill" onclick="showView('home')">← Anchor Hub</button>
+  <div class="panel">
+    <span class="pill">Pillar IV • Attentive Stewardship</span>
+    <h1>Compassionate Vigilance: Noticing Early</h1>
+    <p>Wisdom is attentive to subtle details—intervening gently before small shortages turn into public embarrassment or strain.</p>
+    <ul>
+      <li><strong>Classical Root:</strong> Noticing quietly at Cana that the wine had run low and setting practical renewal in motion without fanfare.</li>
+      <li><strong>Modern Integration:</strong> Proactive care—observing quiet fatigue, unspoken friction, or emerging gaps early—prevents systemic failure.</li>
+      <li><strong>Daily Calibration:</strong> Practice attentive listening in daily conversations, noticing what is left unsaid.</li>
+    </ul>
+    <div class="nav-row">
+      <button class="nav-pill" onclick="showView('div3')">← III. Steadfast Grace</button>
+      <button class="nav-pill" onclick="showView('div5')">Next: V. Ten Marian Virtues →</button>
+    </div>
+  </div>
+</section>
+
+<section id="div5" class="view">
+  <button class="nav-pill" onclick="showView('home')">← Anchor Hub</button>
+  <div class="panel">
+    <span class="pill">Pillar V • Practical Synthesis</span>
+    <h1>Ten Marian Virtues: Blueprint for Modern Poise</h1>
+    <p>Classical virtues distilled into clear, everyday disciplines of focus, humility, and fortitude.</p>
+    <div class="nav-tabs" style="margin: 1rem 0;">
+      <button class="tab-btn active" onclick="filterVirtues('all', this)">All 10</button>
+      <button class="tab-btn" onclick="filterVirtues('stillness', this)">Stillness &amp; Clarity</button>
+      <button class="tab-btn" onclick="filterVirtues('strength', this)">Courage &amp; Fortitude</button>
+      <button class="tab-btn" onclick="filterVirtues('grace', this)">Grace &amp; Stewardship</button>
+    </div>
+    <div id="virtueGrid" class="grid"></div>
+    <div class="nav-row">
+      <button class="nav-pill" onclick="showView('div4')">← IV. Compassionate Vigilance</button>
+      <button class="nav-pill" onclick="showView('home')">Return to Anchor Hub ↑</button>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="lifexcels-panel">
+  <div class="lifexcels-inner">
+    <div class="invocation">✦ Ave Maria • Full of Grace ✦</div>
+    <blockquote class="epigraph" style="color: #f4f7fb; font-size: 1.1rem;">“In stillness the heart discerns; in humility it endures; in grace it illuminates the path ahead.”</blockquote>
+    <div style="color: var(--accent-gold); font-size: 0.85rem; margin-bottom: 0.9rem;">Mother Mary Sanctuary • Grace, Stillness &amp; Quiet Strength</div>
+    <div class="lifexcels-links" style="margin-bottom: 1rem;">
+      <a href="./">Main Anchor Portal</a>
+      <span>•</span>
+      <a href="#home" onclick="showView('home'); return false;">Top of Page ↑</a>
+    </div>
+    <div style="color: #f4f7fb; font-size: 0.88rem;">© 2026 @Lifexcels / Vashi Chandi. All rights reserved.</div>
+  </div>
+</footer>
+
+<script>
+const virtues = [
+  ["1. Deep Humility", "stillness", "Grounded self-knowledge free from vanity or defensive pride."],
+  ["2. Lively Faith", "strength", "Trusting deeper purpose even when the full horizon is veiled."],
+  ["3. Blind Obedience to Truth", "strength", "Aligning conscience with enduring principle over fleeting impulse."],
+  ["4. Continual Prayer & Reflection", "stillness", "Maintaining an unbroken inner sanctuary amid daily activity."],
+  ["5. Universal Purity of Intent", "stillness", "Keeping motives transparent, undivided, and uncorrupted."],
+  ["6. Ardent Charity", "grace", "Extending practical kindness without expecting recognition."],
+  ["7. Heroic Patience", "strength", "Bearing delays and misunderstandings with serene endurance."],
+  ["8. Angelic Sweetness", "grace", "Responding to harshness with measured, disarming gentleness."],
+  ["9. Divine Wisdom", "stillness", "Pondering events deeply to discern their lasting meaning."],
+  ["10. Mortification of Ego", "grace", "Releasing restless self-centeredness to serve the greater good."]
+];
+let scale = 100;
+function adjustFont(d) {
+  scale = Math.min(130, Math.max(85, scale + d * 10));
+  document.documentElement.style.fontSize = scale + "%";
+}
+function showView(id) {
+  document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
+  document.querySelectorAll(".tab-btn").forEach(b => b.classList.toggle("active", b.dataset.target === id));
+  const el = document.getElementById(id);
+  if (el) el.classList.add("active");
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+function renderVirtues(cat) {
+  const box = document.getElementById("virtueGrid");
+  box.innerHTML = virtues.filter(v => cat === "all" || v[1] === cat)
+    .map(v => `<div class="virtue-card"><h3>${v[0]}</h3><p style="color:var(--text-secondary);font-size:0.92rem;">${v[2]}</p></div>`).join("");
+}
+function filterVirtues(cat, btn) {
+  document.querySelectorAll("#div5 .tab-btn").forEach(b => b.classList.remove("active"));
+  btn.classList.add("active");
+  renderVirtues(cat);
+}
+renderVirtues("all");
+</script>
+</body>
+</html>
 
