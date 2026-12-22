@@ -36,18 +36,14 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    header <div class="font-controls" aria-label="Text size controls">
-  <button class="font-btn" onclick="adjustFontSize(-1)" title="Decrease text size">A-</button>
-  <button class="font-btn" onclick="adjustFontSize(1)" title="Increase text size">A+</button>
-</div>
-{
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(13, 18, 22, 0.96);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--border-light);
-    }
+    header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(26, 12, 14, 0.96);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border-light);
+}
 
     .nav-container {
       max-width: 1120px;
@@ -563,11 +559,21 @@
 <body>
 
   <header>
-    <div class="nav-container">
-      <div class="brand-group">
-        <a href="index.html" class="home-site-link">← Main Site</a>
-        <a href="#home" class="brand" onclick="navigateTo('home'); return false;">
-          <span>🪔</span> Guru Dattatreya Synthesis
+  <div class="header-inner">
+    <a href="./" class="back-link">← Main Site</a><header>
+  <div class="header-inner">
+    <a href="./" class="back-link">← Main Site</a>
+    <div class="font-controls" aria-label="Text size controls">
+      <button class="font-btn" onclick="adjustFontSize(-1)" title="Decrease text size">A-</button>
+      <button class="font-btn" onclick="adjustFontSize(1)" title="Increase text size">A+</button>
+    </div>
+    <div class="brand-title">🪔 Guru Dattatreya Synthesis</div>
+  </div>
+</header>
+    <div class="brand-title">🪔 Guru Dattatreya Synthesis</div>
+  </div>
+</header>
+
         </a>
       </div>
       <nav aria-label="Primary Divisions">
@@ -896,16 +902,22 @@
 
   <footer class="lifexcels-panel">
   <div class="lifexcels-inner">
-    <div class="lifexcels-badge">✦ LIFEXCELS ✦</div>
-    <div class="lifexcels-title">Guru Dattatreya Jayanti • Time Teaches, So/Sow Its True Aims Enriches</div>
-    <div class="lifexcels-sub">© 2026 @Lifexcels / Vashi Chandi. All rights reserved.</div>
-    <div class="lifexcels-links">
+    <div class="lifexcels-badge">॥ श्री गुरुदेव दत्त ॥</div>
+    <blockquote style="font-family: Georgia, serif; font-size: 1.15rem; font-style: italic; color: var(--text-primary); margin: 0.75rem auto 0.5rem; max-width: 680px; line-height: 1.6;">
+      “Observe without prejudice, act without entanglement, and remain unshaken as time reveals its own truth.”
+    </blockquote>
+    <div class="lifexcels-title" style="font-size: 0.85rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent-gold); margin-bottom: 1rem;">
+      Guru Dattatreya Jayanti • Time Teaches, So/Sow Its True Aims Enriches
+    </div>
+    <div class="lifexcels-links" style="margin-bottom: 1.1rem;">
       <a href="./">Main Anchor Portal</a>
       <span>•</span>
       <a href="#home" onclick="navigateTo('home'); return false;">Top of Page ↑</a>
     </div>
+    <div class="lifexcels-sub" style="font-size: 0.78rem; opacity: 0.75;">© 2026 @Lifexcels / Vashi Chandi. All rights reserved.</div>
   </div>
 </footer>
+
 
 <style>
   .font-controls {
@@ -1006,6 +1018,6 @@
         navigateTo(initialHash);
       }
     });
-  </script>
+    </style>  </script>
 </body>
 </html>
