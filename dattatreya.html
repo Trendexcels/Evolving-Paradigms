@@ -36,7 +36,11 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    header {
+    header <div class="font-controls" aria-label="Text size controls">
+  <button class="font-btn" onclick="adjustFontSize(-1)" title="Decrease text size">A-</button>
+  <button class="font-btn" onclick="adjustFontSize(1)" title="Increase text size">A+</button>
+</div>
+{
       position: sticky;
       top: 0;
       z-index: 100;
@@ -903,7 +907,34 @@
   </div>
 </footer>
 
+<style>
+  .font-controls {
+    display: inline-flex;
+    gap: 0.4rem;
+    align-items: center;
+  }
+  .font-btn {
+    background: var(--bg-elevated);
+    color: var(--accent-gold);
+    border: 1px solid var(--border-light);
+    border-radius: 6px;
+    padding: 0.25rem 0.6rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .font-btn:hover {
+    border-color: var(--accent-gold);
+  }
+</style>
 
+<script>
+  let currentScale = 100;
+  function adjustFontSize(delta) {
+    currentScale = Math.min(130, Math.max(85, currentScale + delta * 10));
+    document.documentElement.style.fontSize = currentScale + '%';
+  }
+</script>
   <script>
     const gurusData = [
       { num: 1, name: "The Earth (Pṛthvī)", category: "resilience", lesson: "Steadfastness and forbearance even when trodden upon; serving all beings without resentment.", modern: "Foundational Grit: Remain grounded and constructive amid external turbulence." },
