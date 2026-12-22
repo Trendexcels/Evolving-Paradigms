@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guru Dattatreya | Time Teaches, So/Sow Its True Aims Enriches</title>
+  <style>
+    :root {
+      --bg-primary: #f7f5f0;
+      --bg-surface: #ffffff;
+      --bg-subtle: #efeae1;
+      --text-primary: #1c2120;
+      --text-secondary: #4a5451;
+      --accent-saffron: #b85d19;
+      --accent-gold: #9a7424;
+      --accent-teal: #1f4e52;
+      --border-light: #ded7c9;
+      --shadow-soft: 0 10px 30px rgba(28, 33, 32, 0.06);
+      --radius: 12px;
+      --font-serif: "Georgia", "Times New Roman", serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(247, 245, 240, 0.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .nav-container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0.9rem 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.85rem;
+    }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      flex-wrap: wrap;
+    }
+
+    .home-site-link {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      text-decoration: none;
+      background: var(--bg-subtle);
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-light);
+      transition: background 0.2s ease;
+    }
+
+    .home-site-link:hover {
+      background: #e4ddd0;
+      color: var(--text-primary);
+    }
+
+    .brand {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--accent-teal);
+      text-decoration: none;
+      letter-spacing: 0.02em;
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+    }
+
+    .nav-btn {
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--text-secondary);
+      font-size: 0.86rem;
+      font-weight: 500;
+      padding: 0.42rem 0.8rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      text-decoration: none;
+    }
+
+    .nav-btn:hover {
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+    }
+
+    .nav-btn.active {
+      background: var(--accent-teal);
+      color: #ffffff;
+    }
+
+    main {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 2.25rem 1.5rem 4.5rem;
+    }
+
+    .page-view {
+      display: none;
+      animation: fadeIn 0.3s ease;
+    }
+
+    .page-view.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius);
+      padding: 2.5rem 2.25rem;
+      box-shadow: var(--shadow-soft);
+      margin-bottom: 2.25rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 6px;
+      height: 100%;
+      background: linear-gradient(180deg, var(--accent-saffron), var(--accent-teal));
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--accent-saffron);
+      margin-bottom: 0.65rem;
+      display: block;
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+      line-height: 1.25;
+      color: var(--text-primary);
+      margin-bottom: 1rem;
+    }
+
+    .motto {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.15rem;
+      color: var(--accent-teal);
+      margin-bottom: 1.35rem;
+      padding-left: 1rem;
+      border-left: 2px solid var(--accent-gold);
+    }
+
+    .lead-text {
+      font-size: 1.02rem;
+      color: var(--text-secondary);
+      max-width: 78ch;
+      margin-bottom: 1.1rem;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      margin-bottom: 0.45rem;
+      color: var(--text-primary);
+    }
+
+    .section-subtitle {
+      color: var(--text-secondary);
+      margin-bottom: 1.6rem;
+      font-size: 0.96rem;
+    }
+
+    .grid-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1.4rem;
+      margin-bottom: 2.25rem;
+    }
+
+    .card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius);
+      padding: 1.65rem;
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent-gold);
+    }
+
+    .card-icon {
+      font-size: 1.55rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      margin-bottom: 0.55rem;
+      color: var(--text-primary);
+    }
+
+    .card p {
+      font-size: 0.94rem;
+      color: var(--text-secondary);
+      margin-bottom: 1.2rem;
+    }
+
+    .tag-modern {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 600;
+      background: var(--bg-subtle);
+      color: var(--accent-teal);
+      padding: 0.25rem 0.6rem;
+      border-radius: 6px;
+      margin-bottom: 0.8rem;
+    }
+
+    .btn-link {
+      align-self: flex-start;
+      background: none;
+      border: none;
+      color: var(--accent-saffron);
+      font-weight: 600;
+      font-size: 0.92rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0;
+    }
+
+    .btn-link:hover {
+      text-decoration: underline;
+    }
+
+    .breadcrumb {
+      margin-bottom: 1.2rem;
+    }
+
+    .breadcrumb button {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-light);
+      padding: 0.42rem 0.9rem;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      color: var(--text-primary);
+      cursor: pointer;
+    }
+
+    .breadcrumb button:hover {
+      background: #e4ddd0;
+    }
+
+    .dual-framework {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.4rem;
+      margin: 1.85rem 0;
+    }
+
+    .pillar-box {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius);
+      padding: 1.65rem;
+    }
+
+    .pillar-box.traditional {
+      border-top: 4px solid var(--accent-saffron);
+    }
+
+    .pillar-box.modern {
+      border-top: 4px solid var(--accent-teal);
+    }
+
+    .pillar-box h3 {
+      font-family: var(--font-serif);
+      margin-bottom: 0.7rem;
+      font-size: 1.12rem;
+    }
+
+    .protocol-list {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius);
+      padding: 1.65rem;
+      margin-top: 1.4rem;
+    }
+
+    .protocol-list h3 {
+      font-family: var(--font-serif);
+      margin-bottom: 0.9rem;
+      color: var(--accent-teal);
+    }
+
+    .protocol-list ul {
+      list-style: none;
+      display: grid;
+      gap: 0.85rem;
+    }
+
+    .protocol-list li {
+      padding-left: 1.45rem;
+      position: relative;
+      color: var(--text-secondary);
+    }
+
+    .protocol-list li::before {
+      content: "✦";
+      position: absolute;
+      left: 0;
+      color: var(--accent-saffron);
+    }
+
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .filter-chip {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      padding: 0.42rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      cursor: pointer;
+      color: var(--text-secondary);
+    }
+
+    .filter-chip.active {
+      background: var(--accent-saffron);
+      color: #ffffff;
+      border-color: var(--accent-saffron);
+    }
+
+    .guru-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 1.1rem;
+    }
+
+    .guru-item {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: 10px;
+      padding: 1.25rem;
+    }
+
+    .guru-num {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--accent-saffron);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .guru-name {
+      font-family: var(--font-serif);
+      font-size: 1.08rem;
+      font-weight: 700;
+      margin: 0.25rem 0 0.5rem;
+      color: var(--text-primary);
+    }
+
+    .guru-lesson {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      margin-bottom: 0.65rem;
+    }
+
+    .guru-modern {
+      font-size: 0.82rem;
+      background: var(--bg-subtle);
+      padding: 0.45rem 0.65rem;
+      border-radius: 6px;
+      color: var(--accent-teal);
+      font-weight: 500;
+    }
+
+    .sub-footer {
+      margin-top: 2.25rem;
+      padding-top: 1.4rem;
+      border-top: 1px solid var(--border-light);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1.5rem;
+      border-top: 1px solid var(--border-light);
+      color: var(--text-secondary);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+
