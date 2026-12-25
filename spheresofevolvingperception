@@ -181,9 +181,15 @@ o
 
         <footer class="signature-footer">
             <div class="signature-handle">@Lifexcels/Vashi Chandi</div>
-            <div class="copyright">© 2026 All rights reserved.</div>
-        </footer>
-    </div>
+              .copyright {
+            font-size: 0.75rem;
+            color: var(--text-secondary);
+            margin-top: 0.35rem;
+            letter-spacing: 0.5px;
+        }
+    </style>
+</head>
+<body>
 
 </body>
 </html>
