@@ -106,108 +106,12 @@
             letter-spacing: 0.03em;
         }
 
-        article p {
-            margin-bottom: 1.6rem;
-            font-size: 1.06rem;
-        }
-
-        .calibration-list {
-            display: grid;
-            gap: 1.25rem;
-            margin: 2.5rem 0;
-        }
-
-        .calibration-card {
-            background: var(--surface);
-            border: 1px solid var(--border);
-            border-left: 3px solid var(--accent-warm);
-            box-shadow: var(--shadow);
-            padding: 1.5rem;
-            border-radius: 4px;
-        }
-
-        .calibration-card h2 {
-            font-size: 1.05rem;
-            font-weight: 600;
-            margin-bottom: 0.4rem;
-            color: var(--text-primary);
-        }
-
-        .calibration-card p {
-            margin-bottom: 0;
-            font-size: 0.96rem;
-            color: var(--text-secondary);
-        }
-
-        .bilingual-closing {
-            margin: 3rem 0 2rem;
-            padding: 2rem;
-            background: var(--surface);
-            border: 1px solid var(--border);
-            box-shadow: var(--shadow);
-            border-radius: 6px;
-            text-align: center;
-        }
-
-        .en-quote {
-            font-family: Georgia, "Times New Roman", serif;
-            font-style: italic;
-            font-size: 1.15rem;
-            margin-bottom: 0.75rem;
-        }
-
-        .zh-quote {
-            font-size: 1.1rem;
-            letter-spacing: 0.12em;
-            color: var(--accent-warm);
-            font-weight: 500;
-        }
-
-        .location-footer {
-            margin-top: 2.5rem;
-            padding-top: 1.25rem;
-            border-top: 1px solid var(--border);
-            font-size: 0.85rem;
-            color: var(--text-secondary);
-            display: flex;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            gap: 1rem;
-        }
-
-        .signature-footer {
-            text-align: center;
-            margin-top: 2.5rem;
-            padding: 1rem 0;
-        }
-
-        .signature-handle {
-            font-family: "Brush Script MT", "Apple Chancery", cursive;
-            color: var(--accent-warm);
-            font-size: 1.5rem;
-        }
-
-        .copyright {
-            font-size: 0.75rem;
-            color: var(--text-secondary);
-            margin-top: 0.35rem;
-            letter-spacing: 0.5px;
-        }
-    </style>
-</head>
-<body>
-
-    <div class="container">
-        <header>
-            <span class="meta-tag">Victoria Peak Reflections &bull; Perceptual Architecture</span>
-            <h1>Spheres of Evolving Perception</h1>
-            <p class="subtitle">Recalibrating internal awareness when external horizons shift into mist.</p>
-        </header>
-
-        <article>
+                <article>
             <p>
                 When winter mist settles over Victoria Peak, the familiar city skyline vanishes—not because the architecture below has disappeared, but because the medium through which we perceive it has changed. Suddenly, the eye stops scanning the distant harbor and turns inward toward the warm glow of a timber archway, the grain of weathered wood, and the quiet geometry of lights standing directly before us.
             </p>
+
+            <img src="https://workers.dev" alt="Christmas Village timber archway in the mist at Victoria Peak" class="peak-photo" />
 
             <div class="diagram-wrapper">
                 <svg width="240" height="160" viewBox="0 0 240 160" fill="none" xmlns="http://w3.org" aria-label="Concentric Spheres of Perception Diagram">
@@ -224,6 +128,8 @@
             <p>
                 This is the mechanics of evolving paradigms. Sustainable clarity rarely comes from adding more data to our field of vision; it emerges from recalibrating how we see. As our perception matures, rigid expectations give way to concentric spheres of understanding—revealing that obscured visibility is often an invitation to refine our internal instruments.
             </p>
+
+            <img src="https://workers.dev" alt="Misty view from Victoria Peak" class="peak-photo" />
 
             <div class="calibration-list">
                 <section class="calibration-card">
@@ -246,6 +152,8 @@
                 True insight is not merely discovering new landscapes; it is developing the perceptual poise to witness the coherence that was quietly holding every trajectory together all along.
             </p>
 
+            <img src="https://workers.dev" alt="Misty summit atmosphere at The Peak, Hong Kong" class="peak-photo img-60" />
+
             <div class="bilingual-closing">
                 <p class="en-quote">“Stillness clarifies the path; alignment shapes the summit.”</p>
                 <p class="zh-quote">靜觀雲霧變幻，心定自見真章。</p>
@@ -256,6 +164,20 @@
             <span>The Peak, Hong Kong</span>
             <span>Coherence &bull; Calibration &bull; Being</span>
         </footer>
+        .peak-photo {
+            display: block;
+            width: 100%;
+            height: auto;
+            image-orientation: from-image;
+            border-radius: 6px;
+            margin: 2.25rem 0;
+        }
+
+        .img-60 {
+            margin-top: 3.75rem;
+            margin-bottom: 2.25rem;
+        }
+o
 
         <footer class="signature-footer">
             <div class="signature-handle">@Lifexcels/Vashi Chandi</div>
