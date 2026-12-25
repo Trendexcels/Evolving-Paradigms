@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -84,6 +85,33 @@
         .subtitle {
             font-size: 1.05rem;
             color: var(--text-secondary);
+        }
+
+        /* Peak Photo Sequence Styles */
+        .peak-photo {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 6px;
+            border: 1px solid var(--border);
+            box-shadow: var(--shadow);
+        }
+
+        /* First photo: IMG_4458 */
+        .img-58 {
+            margin-top: 2rem;
+        }
+
+        /* Second photo: IMG_4459 spaced slightly below */
+        .img-59 {
+            margin-top: 2.5rem;
+            margin-bottom: 2.5rem;
+        }
+
+        /* Third misty photo: IMG_4460 spaced further down the page */
+        .img-60 {
+            margin-top: 6rem;
+            margin-bottom: 2.5rem;
         }
 
         .diagram-wrapper {
@@ -209,6 +237,22 @@
                 When winter mist settles over Victoria Peak, the familiar city skyline vanishes—not because the architecture below has disappeared, but because the medium through which we perceive it has changed. Suddenly, the eye stops scanning the distant harbor and turns inward toward the warm glow of a timber archway, the grain of weathered wood, and the quiet geometry of lights standing directly before us.
             </p>
 
+            <!-- First image: IMG_4458 -->
+            <img 
+                src="https://workers.dev" 
+                alt="Christmas Village At The Peak 2026" 
+                class="peak-photo img-58" 
+                loading="lazy"
+            />
+
+            <!-- Second image: IMG_4459 spaced slightly below -->
+            <img 
+                src="https://workers.dev" 
+                alt="Victoria Peak sequence" 
+                class="peak-photo img-59" 
+                loading="lazy"
+            />
+
             <div class="diagram-wrapper">
                 <svg width="240" height="160" viewBox="0 0 240 160" fill="none" xmlns="http://w3.org" aria-label="Concentric Spheres of Perception Diagram">
                     <circle cx="120" cy="80" r="68" stroke="currentColor" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="4 4"/>
@@ -238,30 +282,18 @@
 
                 <section class="calibration-card">
                     <h2>03. Anchor in Grounded Actuality</h2>
-                    <p>Like a mountain tram calibrated to the steep incline of its track, balance decisive momentum with quiet stillness—trusting the underlying structure of the ascent.</p>
-                </section>
-            </div>
-
-            <p>
-                True insight is not merely discovering new landscapes; it is developing the perceptual poise to witness the coherence that was quietly holding every trajectory together all along.
-            </p>
-
-            <div class="bilingual-closing">
-                <p class="en-quote">“Stillness clarifies the path; alignment shapes the summit.”</p>
-                <p class="zh-quote">靜觀雲霧變幻，心定自見真章。</p>
-            </div>
-        </article>
-
-        <footer class="location-footer">
-            <span>The Peak, Hong Kong</span>
-            <span>Coherence &bull; Calibration &bull; Being</span>
-        </footer>
-
-        <footer class="signature-footer">
-            <div class="signature-handle">@Lifexcels/Vashi Chandi</div>
-            <div class="copyright">© 2026 All rights reserved.</div>
-        </footer>
-    </div>
+Use code with caution.
+Like a mountain tram calibrated to the steep incline of its track, balance decisive momentum with quiet stillness—trusting the underlying structure of the ascent.
+True insight is not merely discovering new landscapes; it is developing the perceptual poise to witness the coherence that was quietly holding every trajectory together all along.
+“Stillness clarifies the path; alignment shapes the summit.”
+靜觀雲霧變幻，心定自見真章。
+The Peak, Hong Kong
+Coherence • Calibration • Being
+@Lifexcels/Vashi Chandi
+© 2026 All rights reserved.
+ </div>
 
 </body>
 </html>
+
+
