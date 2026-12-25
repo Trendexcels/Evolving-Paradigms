@@ -97,22 +97,11 @@
             box-shadow: var(--shadow);
         }
 
-        /* First photo: IMG_4458 */
-        .img-58 {
-            margin-top: 2rem;
+       <img src="IMG_4458.jpeg" alt="Peak Archway" class="peak-photo img-58" loading="lazy" />
+<img src="IMG_4459.jpeg" alt="Peak Sequence" class="peak-photo img-59" loading="lazy" />
         }
 
-        /* Second photo: IMG_4459 spaced slightly below */
-        .img-59 {
-            margin-top: 2.5rem;
-            margin-bottom: 2.5rem;
-        }
-
-        /* Third misty photo: IMG_4460 spaced further down the page */
-        .img-60 {
-            margin-top: 6rem;
-            margin-bottom: 2.5rem;
-        }
+        <img src="IMG_4460.jpeg" alt="Misty Peak" class="peak-photo img-60" loading="lazy" />
 
         .diagram-wrapper {
             background: var(--surface);
