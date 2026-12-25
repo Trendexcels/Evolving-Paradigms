@@ -4,104 +4,33 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Spheres of Evolving Perception — Victoria Peak Reflections</title>
-  <meta name="description" content="Recalibrating internal awareness when external horizons shift into mist." />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@Lifexcels" />
   <meta name="twitter:creator" content="@Lifexcels" />
   <style>
-    :root {
-      --bg: #faf6ee;
-      --surface: #fffdf8;
-      --text: #241f1c;
-      --muted: #5a524a;
-      --accent: #8c6218;
-      --border: rgba(140, 98, 24, 0.22);
-    }
+    :root { --bg: #faf6ee; --surface: #fffdf8; --text: #241f1c; --muted: #5a524a; --accent: #8c6218; --border: rgba(140, 98, 24, 0.22); }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      background: var(--bg);
-      color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Georgia, serif;
-      line-height: 1.75;
-      padding: 2.5rem 1.25rem 4rem;
-    }
+    body { background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Georgia, serif; line-height: 1.75; padding: 2.5rem 1.25rem 4rem; }
     .container { max-width: 680px; margin: 0 auto; }
     header { text-align: center; margin-bottom: 2.5rem; }
-    .meta-tag {
-      display: inline-block;
-      font-size: 0.78rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 0.75rem;
-    }
+    .meta-tag { display: inline-block; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.75rem; }
     h1 { font-size: 2rem; line-height: 1.25; margin-bottom: 0.75rem; font-weight: 600; }
     .subtitle { color: var(--muted); font-size: 1.05rem; font-style: italic; }
     p { margin-bottom: 1.5rem; font-size: 1.05rem; }
-    .peak-photo {
-      display: block;
-      width: 100%;
-      height: auto;
-      image-orientation: from-image;
-      border-radius: 8px;
-      margin: 2.25rem 0;
-      border: 1px solid var(--border);
-    }
+    .peak-photo { display: block; width: 100%; height: auto; image-orientation: from-image; border-radius: 8px; margin: 2.25rem 0; border: 1px solid var(--border); }
     .img-60 { margin-top: 3.5rem; }
-    .diagram-wrapper {
-      text-align: center;
-      margin: 2.25rem 0;
-      padding: 1.5rem 1rem;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      color: var(--accent);
-    }
-    .diagram-caption {
-      display: block;
-      font-size: 0.82rem;
-      color: var(--muted);
-      margin-top: 0.5rem;
-    }
+    .diagram-wrapper { text-align: center; margin: 2.25rem 0; padding: 1.5rem 1rem; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; color: var(--accent); }
+    .diagram-caption { display: block; font-size: 0.82rem; color: var(--muted); margin-top: 0.5rem; }
     .calibration-list { display: grid; gap: 1.25rem; margin: 2rem 0; }
-    .calibration-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 1.35rem 1.5rem;
-    }
-    .calibration-card h2 {
-      font-size: 1.05rem;
-      color: var(--accent);
-      margin-bottom: 0.5rem;
-      letter-spacing: 0.02em;
-    }
+    .calibration-card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 1.35rem 1.5rem; }
+    .calibration-card h2 { font-size: 1.05rem; color: var(--accent); margin-bottom: 0.5rem; }
     .calibration-card p { margin-bottom: 0; font-size: 0.98rem; color: var(--muted); }
-    .bilingual-closing {
-      text-align: center;
-      margin: 2.5rem 0;
-      padding: 1.75rem 1.25rem;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-    }
+    .bilingual-closing { text-align: center; margin: 2.5rem 0; padding: 1.75rem 1.25rem; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; }
     .en-quote { font-style: italic; font-size: 1.1rem; margin-bottom: 0.5rem; }
     .zh-quote { color: var(--accent); font-size: 1.05rem; letter-spacing: 0.12em; margin-bottom: 0; }
-    .location-footer {
-      display: flex;
-      justify-content: space-between;
-      font-size: 0.82rem;
-      color: var(--muted);
-      border-top: 1px solid var(--border);
-      padding-top: 1.25rem;
-      margin-top: 2rem;
-    }
+    .location-footer { display: flex; justify-content: space-between; font-size: 0.82rem; color: var(--muted); border-top: 1px solid var(--border); padding-top: 1.25rem; margin-top: 2rem; }
     .signature-footer { text-align: center; margin-top: 2rem; }
-    .signature-handle {
-      font-family: "Brush Script MT", "Apple Chancery", cursive;
-      color: var(--accent);
-      font-size: 1.5rem;
-    }
+    .signature-handle { font-family: "Brush Script MT", "Apple Chancery", cursive; color: var(--accent); font-size: 1.5rem; }
     .copyright { font-size: 0.75rem; color: var(--muted); margin-top: 0.35rem; }
   </style>
 </head>
@@ -114,11 +43,9 @@
     </header>
 
     <article>
-      <p>
-        When winter mist settles over Victoria Peak, the familiar city skyline vanishes—not because the architecture below has disappeared, but because the medium through which we perceive it has changed. Suddenly, the eye stops scanning the distant harbor and turns inward toward the warm glow of a timber archway, the grain of weathered wood, and the quiet geometry of lights standing directly before us.
-      </p>
+      <p>When winter mist settles over Victoria Peak, the familiar city skyline vanishes—not because the architecture below has disappeared, but because the medium through which we perceive it has changed. Suddenly, the eye stops scanning the distant harbor and turns inward toward the warm glow of a timber archway, the grain of weathered wood, and the quiet geometry of lights standing directly before us.</p>
 
-      <img src="https://workers.dev" alt="Christmas Village timber archway in the mist at Victoria Peak" class="peak-photo" />
+      <img src="IMG_4458.jpeg" alt="Christmas Village archway" class="peak-photo" />
 
       <div class="diagram-wrapper">
         <svg width="240" height="160" viewBox="0 0 240 160" fill="none" xmlns="http://w3.org" aria-label="Concentric Spheres of Perception Diagram">
@@ -132,34 +59,28 @@
         <span class="diagram-caption">Concentric Alignment: External Volatility &rarr; Purposeful Values &rarr; Grounded Actuality</span>
       </div>
 
-      <p>
-        This is the mechanics of evolving paradigms. Sustainable clarity rarely comes from adding more data to our field of vision; it emerges from recalibrating how we see. As our perception matures, rigid expectations give way to concentric spheres of understanding—revealing that obscured visibility is often an invitation to refine our internal instruments.
-      </p>
+      <p>This is the mechanics of evolving paradigms. Sustainable clarity rarely comes from adding more data to our field of vision; it emerges from recalibrating how we see. As our perception matures, rigid expectations give way to concentric spheres of understanding—revealing that obscured visibility is often an invitation to refine our internal instruments.</p>
 
-      <img src="https://workers.dev" alt="Misty view from Victoria Peak" class="peak-photo" />
+      <img src="IMG_4459.jpeg" alt="Peak view" class="peak-photo" />
 
       <div class="calibration-list">
         <section class="calibration-card">
           <h2>01. Audit Your Focal Length</h2>
           <p>When distant outcomes blur, shift attention to high-signal execution in the immediate present. Treat reduced external visibility as a prompt to sharpen daily discipline.</p>
         </section>
-
         <section class="calibration-card">
           <h2>02. Filter Through Purposeful Values</h2>
           <p>Evaluate emerging opportunities against foundational principles rather than reactive urgency. Internal coherence naturally eliminates decision fatigue.</p>
         </section>
-
         <section class="calibration-card">
           <h2>03. Anchor in Grounded Actuality</h2>
           <p>Like a mountain tram calibrated to the steep incline of its track, balance decisive momentum with quiet stillness—trusting the underlying structure of the ascent.</p>
         </section>
       </div>
 
-      <p>
-        True insight is not merely discovering new landscapes; it is developing the perceptual poise to witness the coherence that was quietly holding every trajectory together all along.
-      </p>
+      <p>True insight is not merely discovering new landscapes; it is developing the perceptual poise to witness the coherence that was quietly holding every trajectory together all along.</p>
 
-      <img src="https://workers.dev" alt="Misty summit atmosphere at The Peak, Hong Kong" class="peak-photo img-60" />
+      <img src="IMG_4460.jpeg" alt="Misty Peak" class="peak-photo img-60" />
 
       <div class="bilingual-closing">
         <p class="en-quote">“Stillness clarifies the path; alignment shapes the summit.”</p>
