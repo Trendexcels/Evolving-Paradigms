@@ -2,11 +2,9 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+  <meta name="referrer" content="no-referrer" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Spheres of Evolving Perception — Victoria Peak Reflections</title>
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:site" content="@Lifexcels" />
-  <meta name="twitter:creator" content="@Lifexcels" />
   <style>
     :root { --bg: #faf6ee; --surface: #fffdf8; --text: #241f1c; --muted: #5a524a; --accent: #8c6218; --border: rgba(140, 98, 24, 0.22); }
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -45,7 +43,7 @@
     <article>
       <p>When winter mist settles over Victoria Peak, the familiar city skyline vanishes—not because the architecture below has disappeared, but because the medium through which we perceive it has changed. Suddenly, the eye stops scanning the distant harbor and turns inward toward the warm glow of a timber archway, the grain of weathered wood, and the quiet geometry of lights standing directly before us.</p>
 
-      <img src="IMG_4458.jpeg" alt="Christmas Village archway" class="peak-photo" />
+      <img src="/IMG_4458.jpeg" alt="Christmas Village archway" class="peak-photo" />
 
       <div class="diagram-wrapper">
         <svg width="240" height="160" viewBox="0 0 240 160" fill="none" xmlns="http://w3.org" aria-label="Concentric Spheres of Perception Diagram">
@@ -61,7 +59,7 @@
 
       <p>This is the mechanics of evolving paradigms. Sustainable clarity rarely comes from adding more data to our field of vision; it emerges from recalibrating how we see. As our perception matures, rigid expectations give way to concentric spheres of understanding—revealing that obscured visibility is often an invitation to refine our internal instruments.</p>
 
-      <img src="IMG_4459.jpeg" alt="Peak view" class="peak-photo" />
+      <img src="/IMG_4459.jpeg" alt="Peak view" class="peak-photo" />
 
       <div class="calibration-list">
         <section class="calibration-card">
@@ -80,7 +78,7 @@
 
       <p>True insight is not merely discovering new landscapes; it is developing the perceptual poise to witness the coherence that was quietly holding every trajectory together all along.</p>
 
-      <img src="IMG_4460.jpeg" alt="Misty Peak" class="peak-photo img-60" />
+      <img src="/IMG_4460.jpeg" alt="Misty Peak" class="peak-photo img-60" />
 
       <div class="bilingual-closing">
         <p class="en-quote">“Stillness clarifies the path; alignment shapes the summit.”</p>
@@ -100,3 +98,4 @@
   </div>
 </body>
 </html>
+
