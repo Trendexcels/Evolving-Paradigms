@@ -1,30 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Spheres of Evolving Perception | Daily Calibration</title>
     <style>
         :root {
-            --bg-color: #f4f5f6;
-            --surface: #ffffff;
+            --bg-color: #eef1f4;
+            --bg-glow: radial-gradient(circle at 50% 0%, #ffffff 0%, #e6ebf0 100%);
+            --surface: rgba(255, 255, 255, 0.92);
             --text-primary: #181a1c;
-            --text-secondary: #525860;
+            --text-secondary: #4e555e;
             --accent: #2b4c59;
             --accent-warm: #b8860b;
-            --border: #dfe3e6;
+            --border: #d5dce2;
+            --shadow: 0 4px 20px rgba(24, 26, 28, 0.04);
         }
 
         @media (prefers-color-scheme: dark) {
             :root {
-                --bg-color: #111315;
-                --surface: #181b1e;
-                --text-primary: #e8eaed;
-                --text-secondary: #9aa0a6;
+                --bg-color: #0d1015;
+                --bg-glow: radial-gradient(circle at 50% 0%, #18202c 0%, #0b0d11 100%);
+                --surface: rgba(24, 28, 35, 0.88);
+                --text-primary: #eceff4;
+                --text-secondary: #9aa4b2;
                 --accent: #7fa8b8;
                 --accent-warm: #d4af37;
-                --border: #282c30;
+                --border: #262d38;
+                --shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
             }
         }
 
@@ -36,12 +39,16 @@
 
         body {
             background-color: var(--bg-color);
+            background-image: var(--bg-glow);
+            background-attachment: fixed;
             color: var(--text-primary);
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
             line-height: 1.8;
             padding: 3.5rem 1.5rem;
             display: flex;
-            justify-content: center;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
         }
 
         .container {
@@ -82,6 +89,7 @@
         .diagram-wrapper {
             background: var(--surface);
             border: 1px solid var(--border);
+            box-shadow: var(--shadow);
             border-radius: 6px;
             padding: 2rem 1rem;
             margin: 2.5rem 0;
@@ -113,6 +121,7 @@
             background: var(--surface);
             border: 1px solid var(--border);
             border-left: 3px solid var(--accent-warm);
+            box-shadow: var(--shadow);
             padding: 1.5rem;
             border-radius: 4px;
         }
@@ -134,8 +143,9 @@
             margin: 3rem 0 2rem;
             padding: 2rem;
             background: var(--surface);
-            border-top: 1px solid var(--border);
-            border-bottom: 1px solid var(--border);
+            border: 1px solid var(--border);
+            box-shadow: var(--shadow);
+            border-radius: 6px;
             text-align: center;
         }
 
@@ -153,14 +163,35 @@
             font-weight: 500;
         }
 
-        footer {
+        .location-footer {
             margin-top: 2.5rem;
+            padding-top: 1.25rem;
+            border-top: 1px solid var(--border);
             font-size: 0.85rem;
             color: var(--text-secondary);
             display: flex;
             justify-content: space-between;
             flex-wrap: wrap;
             gap: 1rem;
+        }
+
+        .signature-footer {
+            text-align: center;
+            margin-top: 2.5rem;
+            padding: 1rem 0;
+        }
+
+        .signature-handle {
+            font-family: "Brush Script MT", "Apple Chancery", cursive;
+            color: var(--accent-warm);
+            font-size: 1.5rem;
+        }
+
+        .copyright {
+            font-size: 0.75rem;
+            color: var(--text-secondary);
+            margin-top: 0.35rem;
+            letter-spacing: 0.5px;
         }
     </style>
 </head>
@@ -180,12 +211,12 @@
 
             <div class="diagram-wrapper">
                 <svg width="240" height="160" viewBox="0 0 240 160" fill="none" xmlns="http://w3.org" aria-label="Concentric Spheres of Perception Diagram">
-                    <circle cx="120" cy="80" r="68" stroke="currentColor" stroke-opacity="0.2" stroke-width="1" stroke-dasharray="4 4"/>
-                    <circle cx="120" cy="80" r="46" stroke="currentColor" stroke-opacity="0.45" stroke-width="1.2"/>
-                    <circle cx="120" cy="80" r="24" stroke="#b8860b" stroke-width="1.5"/>
-                    <circle cx="120" cy="80" r="4.5" fill="#b8860b"/>
-                    <line x1="30" y1="80" x2="210" y2="80" stroke="currentColor" stroke-opacity="0.15" stroke-width="1"/>
-                    <line x1="120" y1="6" x2="120" y2="154" stroke="currentColor" stroke-opacity="0.15" stroke-width="1"/>
+                    <circle cx="120" cy="80" r="68" stroke="currentColor" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="4 4"/>
+                    <circle cx="120" cy="80" r="46" stroke="currentColor" stroke-opacity="0.5" stroke-width="1.2"/>
+                    <circle cx="120" cy="80" r="24" stroke="var(--accent-warm)" stroke-width="1.5"/>
+                    <circle cx="120" cy="80" r="4.5" fill="var(--accent-warm)"/>
+                    <line x1="30" y1="80" x2="210" y2="80" stroke="currentColor" stroke-opacity="0.18" stroke-width="1"/>
+                    <line x1="120" y1="6" x2="120" y2="154" stroke="currentColor" stroke-opacity="0.18" stroke-width="1"/>
                 </svg>
                 <span class="diagram-caption">Concentric Alignment: External Volatility &rarr; Purposeful Values &rarr; Grounded Actuality</span>
             </div>
@@ -221,19 +252,16 @@
             </div>
         </article>
 
-        <footer>
+        <footer class="location-footer">
             <span>The Peak, Hong Kong</span>
             <span>Coherence &bull; Calibration &bull; Being</span>
         </footer>
+
+        <footer class="signature-footer">
+            <div class="signature-handle">@Lifexcels/Vashi Chandi</div>
+            <div class="copyright">© 2026 All rights reserved.</div>
+        </footer>
     </div>
-    <footer style="text-align: center; margin-top: 40px; padding: 20px;">
-  <div style="font-family: 'Brush Script MT', cursive; color: #D4AF37; font-size: 1.5rem;">
-    @Lifexcels/Vashi Chandi
-  </div>
-  <div style="font-size: 0.75rem; color: #888888; margin-top: 6px; letter-spacing: 0.5px;">
-    © 2026 All rights reserved.
-  </div>
-</footer>
 
 </body>
 </html>
