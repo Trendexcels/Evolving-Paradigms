@@ -294,5 +294,41 @@ Object.entries(L).forEach(([k, v]) => s.add(new Option(v[0], k)));
 document.querySelector("header").appendChild(s);
 s.onchange = () => { const d = L[s.value]; document.querySelector("h1").innerText = d[1]; document.querySelector(".lead-aphorism").innerText = d[2]; document.querySelector("footer p").innerText = d[3]; };
 </script>
+  <script>
+(() => {
+  const h = document.querySelector("header");
+  const bar = document.createElement("div");
+  bar.style.cssText = "display:inline-flex;gap:6px;align-items:center;margin-left:0.75rem;";
+  let scale = 100, light = false;
+
+  const mkBtn = (txt, fn) => {
+    const b = document.createElement("button");
+    b.innerText = txt;
+    b.style.cssText = "background:#121722;color:#e2b86b;border:1px solid #e2b86b;padding:4px 8px;border-radius:6px;font-size:0.8rem;cursor:pointer;";
+    b.onclick = fn;
+    bar.appendChild(b);
+    return b;
+  };
+
+  mkBtn("A−", () => { scale = Math.max(90, scale - 10); document.documentElement.style.fontSize = scale + "%"; });
+  mkBtn("A+", () => { scale = Math.min(140, scale + 10); document.documentElement.style.fontSize = scale + "%"; });
+  const tBtn = mkBtn("☀️", () => {
+    light = !light;
+    const r = document.documentElement.style;
+    r.setProperty("--bg-primary", light ? "#f7f4eb" : "#0b0e14");
+    r.setProperty("--bg-card", light ? "#efeadd" : "#121722");
+    r.setProperty("--bg-accent", light ? "#e5dec9" : "#182030");
+    r.setProperty("--text-main", light ? "#1c212b" : "#e6eaf2");
+    r.setProperty("--text-muted", light ? "#4a5568" : "#9aa5b8");
+    r.setProperty("--gold-ray", light ? "#9c6b19" : "#e2b86b");
+    r.setProperty("--cyan-prism", light ? "#1d6fa5" : "#64b5f6");
+    document.querySelectorAll("h1, h2, h3").forEach(el => el.style.color = light ? "#141820" : "#ffffff");
+    tBtn.innerText = light ? "🌙" : "☀️";
+  });
+
+  h.appendChild(bar);
+})();
+</script>
+
 </body>
 </html>
