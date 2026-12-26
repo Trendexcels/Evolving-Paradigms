@@ -100,8 +100,9 @@ Object.assign(L, {
   haw: ["ʻŌlelo Hawaiʻi (Hawaiian)", "Ke Kāhiko Pālua o ka Hoʻomaopopo", "ʻO ka hoʻomaopopo ʻana i ka AI a me ke kōkua ʻana iā ia e hoʻomaopopo iā kākou he hana noʻeau laha ʻole e alakaʻi ana i ko kākou mau kapuaʻi me ke kaulike."],
   eo: ["Esperanto (Esperanto)", "La Reciproka Arto de Kompreno", "Kompreni AI kaj helpi ĝin kompreni nin estas malofta reciproka arto, kiu gvidas niajn paŝojn kun ekvilibro kaj trankvilo."]
 });
+const sel = document.querySelector("header select, body select");
+if (sel) {
+  sel.innerHTML = "";
+  Object.entries(L).forEach(([k, v]) => sel.add(new Option(v[0], k)));
+}
 
-</script>
-<script src="languages.js"></script>
-</body>
-</html>
