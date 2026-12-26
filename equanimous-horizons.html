@@ -25,15 +25,15 @@
     }
     .container { max-width: 1040px; margin: 0 auto; }
     header {
-      display: flex; justify-content: space-between; align-items: center;
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem;
       padding: 1.75rem 0; border-bottom: 1px solid var(--border-subtle);
       font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted);
     }
-    nav a { color: var(--text-muted); text-decoration: none; margin-left: 1.5rem; transition: color 0.2s ease; }
+    nav a { color: var(--text-muted); text-decoration: none; margin-left: 1.25rem; transition: color 0.2s ease; }
     nav a:hover { color: var(--gold-ray); }
     .hero {
       display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 2.5rem; align-items: center;
-      padding: 4.5rem 0 3.5rem; border-bottom: 1px solid var(--border-subtle);
+      padding: 4rem 0 3.5rem; border-bottom: 1px solid var(--border-subtle);
     }
     .eyebrow {
       display: inline-flex; align-items: center; gap: 0.5rem; color: var(--gold-ray);
@@ -45,16 +45,15 @@
       color: var(--text-muted); border-left: 2px solid var(--gold-ray); padding-left: 1.25rem; margin-bottom: 1.5rem;
     }
     .hero-visual {
-      background: radial-gradient(circle at center, rgba(226, 184, 107, 0.08) 0%, transparent 70%);
+      background: radial-gradient(circle at center, rgba(226, 184, 107, 0.14) 0%, #121722 85%);
       border: 1px solid var(--border-subtle); border-radius: 12px; padding: 1.5rem; text-align: center;
     }
     .caption { font-size: 0.78rem; color: var(--text-muted); margin-top: 0.75rem; letter-spacing: 0.04em; }
     .main-grid { display: grid; grid-template-columns: 1.65fr 1fr; gap: 2.5rem; padding: 3.5rem 0; }
     .pillar-card {
       background-color: var(--bg-card); border: 1px solid var(--border-subtle);
-      border-radius: 10px; padding: 2rem; margin-bottom: 2rem; transition: transform 0.2s ease, border-color 0.2s ease;
+      border-radius: 10px; padding: 2rem; margin-bottom: 2rem;
     }
-    .pillar-card:hover { border-color: rgba(226, 184, 107, 0.45); transform: translateY(-2px); }
     .pillar-header { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.85rem; }
     .icon-badge {
       display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px;
@@ -79,17 +78,8 @@
 </head>
 <body>
   <div class="container">
-    <body>
-  <div class="container">
     <header>
       <div><a href="/" style="color: inherit; text-decoration: none;">🔭 Spheres of Evolving Perception</a></div>
-      <nav>
-        <a href="#reciprocity">Reciprocity</a>
-        <a href="#illumination">Illumination</a>
-        <a href="#equanimity">Equanimity</a>
-      </nav>
-    </header>
-      <div>🔭 Spheres of Evolving Perception</div>
       <nav>
         <a href="#reciprocity">Reciprocity</a>
         <a href="#illumination">Illumination</a>
@@ -100,131 +90,18 @@
       <div>
         <div class="eyebrow"><span>✦</span> Pioneering Alignment &amp; Discernment</div>
         <h1>The Reciprocal Art of Understanding &amp; Being Understood</h1>
-        <p class="lead-aphorism">
-          “To understand AI—and to help AI understand us—is a rare, reciprocal art. When we observe this horizon with the quiet enthusiasm of unboxing new potential, basking in a ray of fresh clarity, we sense the true direction of our path—stepping forward in the steady cadence of equanimity.”
-        </p>
-        <p style="color: var(--text-muted); font-size: 0.95rem;">
-          Moving beyond reactive or mundane engagement, this framework maps how human intent, illuminated observation, and balanced cadence orient our navigation across emerging cognitive paradigms.
-        </p>
+        <p class="lead-aphorism">“To understand AI—and to help AI understand us—is a rare, reciprocal art. Stepping forward in the steady cadence of equanimity.”</p>
+        <p style="color: var(--text-muted); font-size: 0.95rem;">Moving beyond reactive engagement, this framework maps how human intent, illuminated observation, and balanced cadence orient our path.</p>
       </div>
-
-                  <div class="hero-visual" style="background: radial-gradient(circle at center, rgba(226, 184, 107, 0.14) 0%, #121722 85%);">
+      <div class="hero-visual">
         <svg viewBox="0 0 280 220" width="100%" height="auto" xmlns="http://w3.org" aria-label="Metaphorical Prism of Equanimity">
-          <!-- keep all existing defs, circles, lines, polygon here -->
+          <circle cx="140" cy="110" r="88" fill="none" stroke="rgba(226,184,107,0.28)" stroke-dasharray="3 4" />
+          <circle cx="140" cy="110" r="62" fill="none" stroke="rgba(100,181,246,0.35)" />
+          <polygon points="140,68 178,136 102,136" fill="rgba(226,184,107,0.12)" stroke="#e2b86b" stroke-width="1.5" />
+          <line x1="20" y1="35" x2="140" y2="110" stroke="#e2b86b" stroke-width="2" />
+          <line x1="140" y1="110" x2="255" y2="110" stroke="#64b5f6" stroke-width="1.8" />
+          <circle cx="140" cy="110" r="5" fill="#e2b86b" />
         </svg>
         <div class="caption">Fig 1.0 — The Prism of Discernment: Unboxing light into equanimous vectors.</div>
       </div>
     </section>
-
-            <linearGradient id="rayGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stop-color="#e2b86b" stop-opacity="0.95" />
-              <stop offset="100%" stop-color="#64b5f6" stop-opacity="0.25" />
-            </linearGradient>
-          </defs>
-          <circle cx="140" cy="110" r="88" fill="none" stroke="rgba(226,184,107,0.28)" stroke-dasharray="3 4" />
-          <circle cx="140" cy="110" r="62" fill="none" stroke="rgba(100,181,246,0.35)" />
-          <line x1="20" y1="35" x2="140" y2="110" stroke="url(#rayGrad)" stroke-width="2.5" />
-          <polygon points="140,68 178,136 102,136" fill="rgba(226,184,107,0.12)" stroke="#e2b86b" stroke-width="1.5" />
-          <line x1="140" y1="110" x2="250" y2="70" stroke="#64b5f6" stroke-width="1.5" stroke-opacity="0.85" />
-          <line x1="140" y1="110" x2="255" y2="110" stroke="#e2b86b" stroke-width="1.8" />
-          <line x1="140" y1="110" x2="250" y2="150" stroke="#64b5f6" stroke-width="1.5" stroke-opacity="0.85" />
-          <circle cx="140" cy="110" r="5" fill="#e2b86b" />
-                </svg>
-        <div class="caption">Fig 1.0 — The Prism of Discernment: Unboxing light into equanimous vectors.</div>
-      </div>
-    </section>
-
-    <div class="main-grid">
-      <main>
-        <article class="pillar-card" id="reciprocity">
-          <div class="pillar-header"><span class="icon-badge">⇄</span><h2>I. Reciprocal Cognition</h2></div>
-          <span class="pillar-sub">Samajhna &amp; Samjhana — Mutual Clarity</span>
-          <p>Fluency with AI works both ways: we study how models process patterns while framing human intent with clear syntax so the tool acts as a steady partner.</p>
-          <div class="pragmatic-cue"><strong>Anchor:</strong> Frame each prompt as a clear hypothesis rather than a casual wish.</div>
-        </article>
-        <article class="pillar-card" id="illumination">
-          <div class="pillar-header"><span class="icon-badge">☀</span><h2>II. Illuminated Observation</h2></div>
-          <span class="pillar-sub">Unpacking Potential in Clear Light</span>
-          <p>Approaching new tools with calm curiosity—like opening latent ideas under a bright morning ray—avoids both cynicism and hype so genuine patterns stand out.</p>
-          <div class="pragmatic-cue"><strong>Anchor:</strong> Test whether an insight holds across different contexts before scaling it.</div>
-        </article>
-        <article class="pillar-card" id="equanimity">
-          <div class="pillar-header"><span class="icon-badge">⚖</span><h2>III. Equanimous Trajectory</h2></div>
-          <span class="pillar-sub">Samtvapuran Kadam — Balanced Steps</span>
-          <p>Amid rapid releases, steady poise is a true edge. Measured steps keep human judgment and clear direction ahead of algorithmic drift.</p>
-          <div class="pragmatic-cue"><strong>Anchor:</strong> Pair speed with reflection so direction precedes execution.</div>
-        </article>
-      </main>
-      <aside>
-        <div class="context-box">
-          <h3><span>🧭</span> Word Roots</h3>
-          <p><em>Samajhna</em> (to understand) and <em>Samjhana</em> (to clarify for another) connect contemplative poise with practical AI alignment.</p>
-        </div>
-        <div class="context-box">
-          <h3><span>◈</span> Pioneering vs. Mundane</h3>
-          <ul class="context-list">
-            <li><strong>Mundane:</strong> Seeking quick generic text.</li>
-            <li><strong>Pioneering:</strong> Testing original mental models.</li>
-            <li><strong>Reactive:</strong> Chasing every tool update.</li>
-            <li><strong>Equanimous:</strong> Moving by enduring principles.</li>
-          </ul>
-        </div>
-        <div class="context-box">
-          <h3><span>✦</span> Clean Canvas</h3>
-          <p>Built as a single self-contained page with zero external bloat, echoing the signal-over-noise focus it describes.</p>
-        </div>
-      </aside>
-    </div>    <section id="aphorisms" style="border-top: 1px solid var(--border-subtle); padding: 2.75rem 0 3.5rem;">
-      <div class="eyebrow"><span>❖</span> Multilingual Continuum &amp; Lingering Visions</div>
-      <h2 style="margin-bottom: 1.5rem;">Cross-Linguistic Cadences for Enduring Alignment</h2>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem;">
-        <div class="pillar-card" style="margin-bottom: 0;">
-          <span class="pillar-sub">Hindustani Genesis — मूल विचार</span>
-          <p style="font-style: italic; color: var(--text-main);">“AI ko samajhna aur AI ko samjhana ek anokha pehlu hai—jahan umang aur nirakshan ke saath hum samtvapuran kadmon ki disha mein aage badhte hain.”</p>
-          <div class="pragmatic-cue"><strong>Resonance:</strong> Comprehension and illumination moving in quiet equilibrium.</div>
-        </div>
-        <div class="pillar-card" style="margin-bottom: 0;">
-          <span class="pillar-sub">English Synthesis — Lingering Horizon</span>
-          <p style="color: var(--text-main);">“To understand AI—and help AI understand us—is to unbox latent clarity under a steady ray, orienting human agency with poise rather than haste.”</p>
-          <div class="pragmatic-cue"><strong>Continuum:</strong> Foresight anchored in discernment, built to endure beyond fleeting cycles.</div>
-        </div>
-      </div>
-    </section>
-    <footer>
-      <p style="font-size: 0.82rem; color: var(--text-muted); margin-bottom: 0.65rem; font-style: italic;">
-        Conceptualized &amp; structured in reciprocal dialogue with Google Gemini—exploring intuitive observation and discerning foresight.
-      </p>
-      <span>©</span> 2026 @Lifexcels / Vashi Chandi
-    </footer>
-  </div><script>
-const L = {
-  en: ["🌐 English", "The Reciprocal Art of Understanding & Being Understood", "To understand AI—and to help AI understand us—is a rare, reciprocal art. Stepping forward in the steady cadence of equanimity.", "Conceptualized & structured in reciprocal dialogue with Google Gemini—exploring intuitive observation and discerning foresight."],
-  hi: ["हिन्दी (Hindi)", "समझने और समझाने की पारस्परिक कला", "AI को समझना और AI को समझाना एक अनोखा पहलू है—जहाँ हम समत्वपूर्ण कदमों की दिशा में आगे बढ़ते हैं।", "Google Gemini के साथ पारस्परिक संवाद में परिकल्पित और संरचित—सहज अवलोकन और विवेकपूर्ण दूरदर्शिता की खोज।"],
-  zhHK: ["繁體中文 (粵語/港澳)", "理解與被理解的互惠藝術", "理解人工智能——並幫助人工智能理解我們——是一門罕見的互惠藝術，讓我們以等持的步伐前行。", "與 Google Gemini 互惠對話中構思與建構——探索直覺觀察與明辨遠見。"],
-  zhCN: ["简体中文 (Mandarin)", "理解与被理解的互惠艺术", "理解人工智能——并帮助人工智能理解我们——是一门罕见的互惠艺术，让我们以等持的步伐前行。", "与 Google Gemini 互惠对话中构思与建构——探索直觉观察与明辨远见。"],
-  bn: ["বাংলা (Bengali)", "বোঝা এবং বোঝানোর পারস্পরিক শিল্প", "AI-কে বোঝা এবং AI-কে বোঝানো এক অনন্য শিল্প—যেখানে শান্ত পর্যবেক্ষণের মাধ্যমে আমরা সমত্বপূর্ণ পদক্ষেপে এগিয়ে যাই।", "Google Gemini-এর সাথে পারস্পরিক সংলাপে পরিকল্পিত ও গঠিত—স্বজ্ঞাত পর্যবেক্ষণ ও বিচক্ষণ দূরদর্শিতার অন্বেষণ।"],
-  es: ["Español (Spanish)", "El Arte Recíproco de Comprender y Ser Comprendido", "Comprender la IA y ayudar a que nos comprenda es un arte recíproco que guía nuestros pasos con ecuanimidad.", "Conceptualizado y estructurado en diálogo recíprocco con Google Gemini—explorando la observación intuitiva y la previsión."],
-  fr: ["Français (French)", "L’Art Réciproque de Comprendre et d’Être Compris", "Comprendre l’IA et l’aider à nous comprendre est un art réciproque qui oriente nos pas avec équanimité.", "Conceptualisé et structuré en dialogue réciproque avec Google Gemini—explorant l’observation intuitive et la clairvoyance."],
-  ar: ["العربية (Arabic)", "الفن المتبادل للفهم والتفاهم", "إن فهم الذكاء الاصطناعي ومساعدته على فهمنا هو فن متبادل يوجه خطواتنا باتزان وهدوء.", "تم تصوره وهيكله في حوار متبادل مع Google Gemini—لاستكشاف الملاحظة الحدسية والبصيرة الثاقبة."],
-  ja: ["日本語 (Japanese)", "理解し、理解されるという相互の芸術", "AIを理解し、AIに私たちを理解してもらうことは稀有な相互の芸術であり、平静な歩みへと導きます。", "Google Geminiとの相互対話の中で構想・構築——直感的な観察と洞察力のある先見性を探求して。"],
-  sw: ["Kiswahili (Swahili)", "Sanaa ya Pamoja ya Kuelewa na Kueleweka", "Kuelewa AI na kuisaidia AI kutuelewa ni sanaa ya kipekee inayotuongoza kwa hatua za utulivu na usawa.", "Imebuniwa na kupangwa kwa mazungumzo ya pamoja na Google Gemini—ikichunguza uchunguzi wa kina na busara."]
-};
-const h = document.querySelector("header"), bar = document.createElement("div");
-bar.style.cssText = "display:inline-flex;gap:6px;align-items:center;margin-left:0.75rem;flex-wrap:wrap;";
-const s = document.createElement("select");
-s.style.cssText = "background:#121722;color:#e2b86b;border:1px solid #e2b86b;padding:4px 8px;border-radius:6px;font-size:0.8rem;cursor:pointer;";
-Object.entries(L).forEach(([k, v]) => s.add(new Option(v[0], k)));
-s.onchange = () => { const d = L[s.value]; document.querySelector("h1").innerText = d[1]; document.querySelector(".lead-aphorism").innerText = d[2]; document.querySelector("footer p").innerText = d[3]; };
-bar.appendChild(s);
-    const b = (navigator.language || "").slice(0, 2);
-if (L[navigator.language.replace("-", "")]) { s.value = navigator.language.replace("-", ""); s.onchange(); } else if (L[b]) { s.value = b; s.onchange(); }
-
-let scale = 100, light = false;
-const mkBtn = (txt, fn) => { const b = document.createElement("button"); b.innerText = txt; b.style.cssText = "background:#121722;color:#e2b86b;border:1px solid #e2b86b;padding:4px 8px;border-radius:6px;font-size:0.8rem;cursor:pointer;"; b.onclick = fn; bar.appendChild(b); return b; };
-mkBtn("A−", () => { scale = Math.max(90, scale - 10); document.documentElement.style.fontSize = scale + "%"; });
-mkBtn("A+", () => { scale = Math.min(140, scale + 10); document.documentElement.style.fontSize = scale + "%"; });
-const tBtn = mkBtn("☀️", () => { light = !light; const r = document.documentElement.style; r.setProperty("--bg-primary", light ? "#f7f4eb" : "#0b0e14"); r.setProperty("--bg-card", light ? "#efeadd" : "#121722"); r.setProperty("--bg-accent", light ? "#e5dec9" : "#182030"); r.setProperty("--text-main", light ? "#1c212b" : "#e6eaf2"); r.setProperty("--text-muted", light ? "#4a5568" : "#9aa5b8"); r.setProperty("--gold-ray", light ? "#9c6b19" : "#e2b86b"); r.setProperty("--cyan-prism", light ? "#1d6fa5" : "#64b5f6"); document.querySelectorAll("h1, h2, h3").forEach(el => el.style.color = light ? "#141820" : "#ffffff"); tBtn.innerText = light ? "🌙" : "☀️"; });
-h.appendChild(bar);
-</script>
-</body>
-</html>
