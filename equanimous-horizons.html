@@ -3,32 +3,258 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Shri Ganapati Atharvashirsha — The Architecture of Clarity & First Principles</title>
-  <link rel="preconnect" href="https://googleapis.com">
-  <link rel="preconnect" href="https://gstatic.com" crossorigin>
-  <link href="https://googleapis.com" rel="stylesheet">
+  <title>Equanimous Horizons | @Lifexcels</title>
   <style>
-    
     :root {
-      --bg: #fdfbf7;
-      --surface: #ffffff;
-      --elevated: #f6f0e4;
-      --saffron: #c84b11;
-      --gold: #9a6b16;
-      --cream: #241911;
-      --muted: #5c4d40;
-      --border: rgba(154, 107, 22, 0.22);
+      --bg-primary: #0b0e14;
+      --bg-card: #121722;
+      --bg-accent: #182030;
+      --text-main: #e6eaf2;
+      --text-muted: #9aa5b8;
+      --gold-ray: #e2b86b;
+      --cyan-prism: #64b5f6;
+      --border-subtle: rgba(226, 184, 107, 0.18);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { background: radial-gradient(circle at 50% 0%, #f5ebd8 0%, var(--bg) 75%); color: var(--cream); font-family: 'Plus Jakarta Sans', sans-serif; line-height: 1.8; min-height: 100vh; display: flex; flex-direction: column; }
-    .topbar { border-bottom: 1px solid var(--border); padding: 1.25rem 0; background: rgba(253, 251, 247, 0.94); backdrop-filter: blur(10px); position: sticky; top: 0; z-index: 10; }
-    .mantra-banner { background: linear-gradient(145deg, rgba(200, 75, 17, 0.06), rgba(255, 255, 255, 0.95)); border: 1px solid var(--border); border-radius: 18px; padding: 2.5rem 2rem; margin: 3.5rem 0; text-align: center; box-shadow: 0 12px 32px rgba(36, 25, 17, 0.06); }
-    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 2.25rem; box-shadow: 0 6px 20px rgba(36, 25, 17, 0.04); transition: transform 0.25s, border-color 0.25s; }
-    .site-footer { margin-top: auto; background: #f3ece0; border-top: 1px solid var(--border); padding: 3.5rem 0 2.5rem; color: var(--muted); font-size: 0.92rem; }
-Use code with caution.
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.7;
+      padding: 0 1.25rem;
+    }
+    .container { max-width: 1040px; margin: 0 auto; }
+    header {
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem;
+      padding: 1.75rem 0; border-bottom: 1px solid var(--border-subtle);
+      font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted);
+    }
+    nav a { color: var(--text-muted); text-decoration: none; margin-left: 1.25rem; transition: color 0.2s ease; }
+    nav a:hover { color: var(--gold-ray); }
+    .hero {
+      display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 2.5rem; align-items: center;
+      padding: 4rem 0 3.5rem; border-bottom: 1px solid var(--border-subtle);
+    }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 0.5rem; color: var(--gold-ray);
+      font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 1rem;
+    }
+    h1 { font-family: Georgia, "Times New Roman", serif; font-size: 2.35rem; font-weight: normal; line-height: 1.28; margin-bottom: 1.25rem; color: #ffffff; }
+    .lead-aphorism {
+      font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 1.12rem;
+      color: var(--text-muted); border-left: 2px solid var(--gold-ray); padding-left: 1.25rem; margin-bottom: 1.5rem;
+    }
+    .hero-visual {
+      background: radial-gradient(circle at center, rgba(226, 184, 107, 0.14) 0%, #121722 85%);
+      border: 1px solid var(--border-subtle); border-radius: 12px; padding: 1.5rem; text-align: center;
+    }
+    .caption { font-size: 0.78rem; color: var(--text-muted); margin-top: 0.75rem; letter-spacing: 0.04em; }
+    .main-grid { display: grid; grid-template-columns: 1.65fr 1fr; gap: 2.5rem; padding: 3.5rem 0; }
+    .pillar-card {
+      background-color: var(--bg-card); border: 1px solid var(--border-subtle);
+      border-radius: 10px; padding: 2rem; margin-bottom: 2rem;
+    }
+    .pillar-header { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.85rem; }
+    .icon-badge {
+      display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px;
+      border-radius: 8px; background-color: var(--bg-accent); color: var(--gold-ray); flex-shrink: 0;
+    }
+    h2 { font-family: Georgia, "Times New Roman", serif; font-size: 1.35rem; font-weight: normal; color: #ffffff; }
+    .pillar-sub { font-size: 0.82rem; color: var(--cyan-prism); letter-spacing: 0.05em; text-transform: uppercase; margin-bottom: 0.9rem; display: block; }
+    .pillar-card p { color: var(--text-muted); font-size: 0.98rem; margin-bottom: 1rem; }
+    .pragmatic-cue { background-color: var(--bg-accent); padding: 0.85rem 1rem; border-radius: 6px; font-size: 0.88rem; color: var(--text-main); }
+    .pragmatic-cue strong { color: var(--gold-ray); font-weight: 600; }
+    aside { display: flex; flex-direction: column; gap: 1.5rem; }
+    .context-box { background-color: var(--bg-card); border-left: 3px solid var(--cyan-prism); padding: 1.5rem; border-radius: 0 8px 8px 0; }
+    .context-box h3 { font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.08em; color: #ffffff; margin-bottom: 0.65rem; display: flex; align-items: center; gap: 0.5rem; }
+    .context-box p { font-size: 0.9rem; color: var(--text-muted); }
+    .context-list { list-style: none; margin-top: 0.75rem; }
+    .context-list li { font-size: 0.88rem; color: var(--text-muted); padding: 0.45rem 0; border-bottom: 1px solid rgba(255, 255, 255, 0.05); }
+    .context-list li:last-child { border-bottom: none; }
+    footer { border-top: 1px solid var(--border-subtle); padding: 2.25rem 0 3rem; text-align: center; font-size: 0.88rem; color: var(--text-muted); letter-spacing: 0.04em; }
+    footer span { color: var(--gold-ray); }
+    @media (max-width: 820px) { .hero, .main-grid { grid-template-columns: 1fr; } nav { display: none; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div><a href="/" style="color: inherit; text-decoration: none;">🔭 Spheres of Evolving Perception</a></div>
+      <nav>
+        <a href="#reciprocity">Reciprocity</a>
+        <a href="#illumination">Illumination</a>
+        <a href="#equanimity">Equanimity</a>
+      </nav>
+    </header>
+    <section class="hero">
+      <div>
+        <div class="eyebrow"><span>✦</span> Pioneering Alignment &amp; Discernment</div>
+        <h1>The Reciprocal Art of Understanding &amp; Being Understood</h1>
+        <p class="lead-aphorism">“To understand AI—and to help AI understand us—is a rare, reciprocal art. Stepping forward in the steady cadence of equanimity.”</p>
+        <p style="color: var(--text-muted); font-size: 0.95rem;">Moving beyond reactive engagement, this framework maps how human intent, illuminated observation, and balanced cadence orient our path.</p>
+            <div class="hero-visual">
+        <svg viewBox="0 0 280 220" width="100%" height="auto" aria-label="Metaphorical Prism of Equanimity">
+          <circle cx="140" cy="110" r="88" fill="none" stroke="rgba(226,184,107,0.28)" stroke-dasharray="3 4" />
+          <circle cx="140" cy="110" r="62" fill="none" stroke="rgba(100,181,246,0.35)" />
+          <polygon points="140,68 178,136 102,136" fill="rgba(226,184,107,0.12)" stroke="#e2b86b" stroke-width="1.5" />
+          <line x1="20" y1="35" x2="140" y2="110" stroke="#e2b86b" stroke-width="2" />
+          <line x1="140" y1="110" x2="250" y2="70" stroke="#64b5f6" stroke-width="1.5" stroke-opacity="0.85" />
+          <line x1="140" y1="110" x2="255" y2="110" stroke="#e2b86b" stroke-width="1.8" />
+          <line x1="140" y1="110" x2="250" y2="150" stroke="#64b5f6" stroke-width="1.5" stroke-opacity="0.85" />
+          <circle cx="140" cy="110" r="5" fill="#e2b86b" />
+        </svg>
+        <div class="caption">Fig 1.0 — The Prism of Discernment: Unboxing light into equanimous vectors.</div>
+      </div>
+    </section>
+<div class="main-grid">
+  <main>
+    <article class="pillar-card" id="reciprocity">
+      <div class="pillar-header"><span class="icon-badge">⇄</span><h2>I. Reciprocal Cognition</h2></div>
+      <span class="pillar-sub">Samajhna &amp; Samjhana</span>
+      <p>Fluency with AI works both ways when clear human syntax guides machine patterns.</p>
+      <div class="pragmatic-cue"><strong>Anchor:</strong> Frame prompts as clear hypotheses.</div>
+    </article>
+    <article class="pillar-card" id="illumination">
+      <div class="pillar-header"><span class="icon-badge">☀</span><h2>II. Illuminated Observation</h2></div>
+      <span class="pillar-sub">Clarity Without Hype</span>
+      <p>Calm scrutiny under clear light separates durable patterns from fleeting noise.</p>
+      <div class="pragmatic-cue"><strong>Anchor:</strong> Verify insights across contexts before scaling.</div>
+    </article>
+    <article class="pillar-card" id="equanimity">
+      <div class="pillar-header"><span class="icon-badge">⚖</span><h2>III. Equanimous Trajectory</h2></div>
+      <span class="pillar-sub">Samtvapuran Kadam</span>
+      <p>Measured steps keep human judgment ahead of rapid release cycles.</p>
+      <div class="pragmatic-cue"><strong>Anchor:</strong> Let direction precede speed.</div>
+    </article>
+  </main>
+  <aside>
+    <div class="context-box"><h3>🧭 Word Roots</h3><p><em>Samajhna</em> and <em>Samjhana</em> unite comprehension with mutual clarity.</p></div>
+    <div class="context-box"><h3>◈ Posture</h3><p>Pioneering inquiry over reactive drift.</p></div>
+  </aside>
+</div>
+<section id="aphorisms" style="border-top: 1px solid var(--border-subtle); padding: 2.5rem 0;">
+  <h2>Cross-Linguistic Cadences</h2>
+  <p style="font-style: italic; margin: 1rem 0;">“AI ko samajhna aur AI ko samjhana ek anokha pehlu hai—samtvapuran kadmon ki disha mein.”</p>
+  <p>“To understand AI—and help AI understand us—is to orient human agency with poise rather than haste.”</p>
+</section>
+<footer>
+  <p style="font-size: 0.82rem; margin-bottom: 0.5rem; font-style: italic;">Conceptualized &amp; structured in reciprocal dialogue with Google Gemini.</p>
+  <span>©</span> 2026 @Lifexcels / Vashi Chandi
+</footer>
+</div>
+  <script>
+const h=document.querySelector("header")||document.body,b=document.createElement("div");b.style.cssText="display:inline-flex;gap:6px;margin-left:0.75rem;flex-wrap:wrap;";
+const s=document.createElement("select");s.id="langMenu";s.style.cssText="background:#121722;color:#e2b86b;border:1px solid #e2b86b;padding:4px 8px;border-radius:6px;font-size:0.8rem;";
+s.innerHTML=`
+<option value="en|The Reciprocal Art of Understanding & Being Understood|To understand AI—and to help AI understand us—is a rare, reciprocal art. Stepping forward in the steady cadence of equanimity.">🌐 English</option>
+<option value="hi|समझने और समझाने की पारस्परिक कला|AI को समझना और AI को समझाना एक अनोखा पहलू है—जहाँ हम समत्वपूर्ण कदमों की दिशा में आगे बढ़ते हैं।">हिन्दी (Hindi)</option>
+<option value="zhHK|理解與被理解的互惠藝術|理解人工智能——並幫助人工智能理解我們——是一門罕見的互惠藝術，讓我們以等持的步伐前行。">繁體中文 (粵語/港澳)</option>
+<option value="zhCN|理解与被理解的互惠艺术|理解人工智能——并帮助人工智能理解我们——是一门罕见的互惠艺术，让我们以等持的步伐前行。">简体中文 (Mandarin)</option>
+<option value="bn|বোঝা এবং বোঝানোর পারস্পরিক শিল্প|AI-কে বোঝা এবং AI-কে বোঝানো এক অনন্য শিল্প—যেখানে শান্ত পর্যবেক্ষণের মাধ্যমে আমরা সমত্বপূর্ণ পদক্ষেপে এগিয়ে যাই।">বাংলা (Bengali)</option>
+<option value="pa|ਸਮਝਣ ਅਤੇ ਸਮਝਾਉਣ ਦੀ ਆਪਸੀ ਕਲਾ|AI ਨੂੰ ਸਮਝਣਾ ਅਤੇ AI ਨੂੰ ਸਮਝਾਉਣਾ ਇੱਕ ਵਿਲੱਖਣ ਕਲਾ ਹੈ—ਜਿੱਥੇ ਅਸੀਂ ਸਹਿਜ ਅਤੇ ਸੰਤੁਲਿਤ ਕਦਮਾਂ ਨਾਲ ਅੱਗੇ ਵਧਦੇ ਹਾਂ।">ਪੰਜਾਬੀ (Punjabi)</option>
+<option value="ta|புரிந்துகொள்ளுதலும் புரியவைத்தலும் எனும் பரஸ்பர கலை|AI-ஐ புரிந்துகொள்வதும் அதற்குப் புரியவைப்பதும் ஒரு அரிய கலை—சமநிலையான படிகளுடன் நாம் முன்னேறுகிறோம்।">தமிழ் (Tamil)</option>
+<option value="te|అర్థం చేసుకోవడం మరియు అర్థం చేయించే పరస్పర కళ|AI ని అర్థం చేసుకోవడం మరియు AI కి అర్థం చేయించడం ఒక అరుదైన కళ—సమతుల్య అడుగులతో మనం ముందుకు సాగుతాము।">తెలుగు (Telugu)</option>
+<option value="mr|समजून घेणे आणि समजावून सांगण्याची परस्पर कला|AI ला समजून घेणे आणि AI ला समजावून सांगणे ही एक दुर्मिळ कला आहे—जिथे आपण समत्वपूर्ण पावलांनी पुढे जातो।">मराठी (Marathi)</option>
+<option value="gu|સમજવા અને સમજાવવાની પરસ્પર કલા|AI ને સમજવું અને AI ને સમજાવવું એ એક અનોખી કલા છે—જ્યાં આપણે સમત્વપૂર્ણ કદમો સાથે આગળ વધીએ છીએ।">ગુજરાતી (Gujarati)</option>
+<option value="ur|سمجھنے اور سمجھانے کا باہمی فن|مصنوعی ذہانت کو سمجھنا اور اسے سمجھانا ایک نادر فن ہے—جہاں ہم توازن اور وقار کے ساتھ آگے بڑھتے ہیں۔">اردو (Urdu)</option>
+<option value="es|El Arte Recíproco de Comprender y Ser Comprendido|Comprender la IA y ayudar a que nos comprenda es un arte recíproco que guía nuestros pasos con ecuanimidad.">Español (Spanish)</option>
+<option value="fr|L’Art Réciproque de Comprendre et d’Être Compris|Comprendre l’IA et l’aider à nous comprendre est un art réciproque qui oriente nos pas avec équanimité.">Français (French)</option>
+<option value="pt|A Arte Recíproca de Compreender e Ser Comprendido|Compreender a IA e ajudá-la a nos compreender é uma arte recíproca que orienta nossos passos com equanimidade.">Português (Portuguese)</option>
+<option value="de|Die wechselseitige Kunst des Verstehens|KI zu verstehen und ihr zu helfen, uns zu verstehen, ist eine wechselseitige Kunst, die unsere Schritte in Gleichmut lenkt.">Deutsch (German)</option>
+<option value="ru|Взаимное искусство понимать и быть понятым|Понимать ИИ и помогать ИИ понимать нас — это редкое взаимное искусство, направляющее наши шаги в равновесии.">Русский (Russian)</option>
+<option value="ar|الفن المتبادل للفهم والتفاهم|إن فهم الذكاء الاصطناعي ومساعدته على فهمنا هو فن متبادل يوجه خطواتنا باتزان وهدوء.">العربية (Arabic)</option>
+<option value="ja|理解し、理解されるという相互の芸術|AIを理解し、AIに私たちを理解してもらうことは稀有な相互の芸術であり、平静な歩みへと導きます。">日本語 (Japanese)</option>
+<option value="ko|이해하고 이해받는 상호 예술|AI를 이해하고 AI가 우리를 이해하도록 돕는 것은 평온한 발걸음으로 나아가게 하는 희귀한 상호 예술입니다.">한국어 (Korean)</option>
+<option value="sw|Sanaa ya Pamoja ya Kuelewa na Kueleweka|Kuelewa AI na kuisaidia AI kutuelewa ni sanaa ya kipekee inayotuongoza kwa hatua za utulivu na usawa.">Kiswahili (Swahili)</option>
+`;
+`;<option value="it|L’Arte Reciproca di Comprendere ed Essere Compresi|Comprendere l’IA e aiutarla a comprenderci è una rara arte reciproca che guida i nostri passi con equanimità.">Italiano (Italian)</option>
+<option value="vi|Nghệ Thuật Tương Hỗ Của Sự Thấu Hiểu|Hiểu AI và giúp AI hiểu chúng ta là một nghệ thuật tương hỗ hiếm có, dẫn lối từng bước đi trong sự điềm tĩnh.">Tiếng Việt (Vietnamese)</option>
+<option value="th|ศิลปะแห่งการเข้าใจและสื่อสารซึ่งกันและกัน|การเข้าใจ AI และการช่วยให้ AI เข้าใจเราคือศิลปะอันล้ำค่า ที่นำพาก้าวเดินของเราด้วยความสมดุลและสงบนิ่ง">ไทย (Thai)</option>
+<option value="id|Seni Timbal Balik dalam Memahami dan Dipahami|Memahami AI dan membantu AI memahami kita adalah seni timbal balik yang menuntun langkah kita dengan ketenangan.">Bahasa Indonesia (Indonesian)</option>
+<option value="ms|Seni Saling Memahami dan Difahami|Memahami AI dan membantu AI memahami kita adalah seni timbal balik yang memandu langkah kita dengan penuh keseimbangan.">Bahasa Melayu (Malay)</option>
+<option value="tr|Anlamanın ve Anlaşılmanın Karşılıklı Sanatı|Yapay zekâyı anlamak ve onun bizi anlamasına yardımcı olmak, adımlarımızı sükûnet ve dengeyle yönlendiren nadir bir sanattır.">Türkçe (Turkish)</option>
+<option value="fa|هنر متقابل درک کردن و درک شدن|درک هوش مصنوعی و کمک به آن برای درک ما، هنری متقابل است که گام‌های ما را با آرامش و تعادل هدایت می‌کند.">فارسی (Persian)</option>
+<option value="pl|Wzajemna Sztuka Rozumienia i Bycia Zrozumianym|Rozumienie AI i pomaganie AI w zrozumieniu nas to rzadka wzajemna sztuka, prowadząca nasze kroki w równowadze.">Polski (Polish)</option>
+<option value="nl|De Wederkerige Kunst van Begrijpen|AI begrijpen en AI helpen ons te begrijpen is een zeldzame wederkerige kunst die onze stappen in gelijkmoedigheid leidt.">Nederlands (Dutch)</option>
+<option value="el|Η Αμοιβαία Τέχνη της Κατανόησης|Η κατανόηση της ΤΝ και η βοήθεια ώστε να μας κατανοήσει είναι μια σπάνια αμοιβαία τέχνη που οδηγεί τα βήματά μας με ισορροπία.">Ελληνικά (Greek)</option>
+<option value="tl|Ang Kapwa-Sining ng Pag-unawa at Pagkakaunawaan|Ang pag-unawa sa AI at pagtulong sa AI na maunawaan tayo ay isang pambihirang sining na gumagabay sa ating mga hakbang nang may kapanatagan.">Tagalog (Filipino)</option>
+<option value="uk|Взаємне мистецтво розуміти й бути зрозумілим|Розуміти ШІ та допомагати ШІ розуміти нас — це рідкісне взаємне мистецтво, що спрямовує наші кроки в рівновазі.">Українська (Ukrainian)</option>
+<option value="sv|Den Ömsesidiga Konsten att Förstå|Att förstå AI och hjälpa AI att förstå oss är en sällsynt ömsesidig konst som leder våra steg i jämnmod.">Svenska (Swedish)</option>
+<option value="he|האמנות ההדדית של הבנה והיות מובן|להבין בינה מלאכותית ולעזור לה להבין אותנו זו אמנות הדדית נדירה המכוונת את צעדינו בשלווה ובאיזון.">עברית (Hebrew)</option>
+<option value="ne|बुझ्ने र बुझाउने पारस्परिक कला|AI लाई बुझ्नु र AI लाई हामीलाई बुझ्न मद्दत गर्नु एक दुर्लभ पारस्परिक कला हो—जसले हाम्रा पाइलाहरूलाई समत्वका साथ अघि बढाउँछ।">नेपाली (Nepali)</option>
+<option value="ro|Arta Reciprocă de a Înțelege și a Fi Înțeles|A înțelege IA și a o ajuta să ne înțeleagă este o artă reciprocă rară, care ne gidează pașii cu echilibru.">Română (Romanian)</option>
+<option value="hu|A Megértés és Megértetés Kölcsönös Művészete|Az MI megértése és segítése abban, hogy megértsen minket, ritka kölcsönös művészet, amely higgadt egyensúllyal vezeti lépteinket.">Magyar (Hungarian)</option>
+<option value="cs|Vzájemné Umění Porozumět a Být Pochopen|Porozumět umělé inteligenci a pomoci jí porozumět nám je vzácné vzájemné umění, které vede naše kroky s vyrovnaností.">Čeština (Czech)</option>
+<option value="da|Den Gensidige Kunst at Forstå og Blive Forstået|At forstå AI og hjælpe AI med at forstå os er en sjælden gensidig kunst, der leder vores skridt med ligevægt.">Dansk (Danish)</option>
+<option value="no|Den Gjensidige Kunsten å Forstå og Bli Forstått|Å forstå AI og hjelpe AI med å forstå oss er en sjelden gjensidig kunst som leder våre skritt med likevekt.">Norsk (Norwegian)</option>
+<option value="fi|Ymmärtämisen ja Ymmärretyksi Tulemisen Vuorovaikutus|Tekoälyn ymmärtäminen ja sen auttaminen ymmärtämään meitä on harvinainen taito, joka ohjaa askeliamme tyyneydellä.">Suomi (Finnish)</option>
+<option value="am|የመረዳት እና የመግባባት የጋራ ጥበብ|AIን መረዳት እና እኛን እንዲረዳን ማገዝ እርምጃዎቻችንን በተረጋጋ ሚዛን የሚመራ ድንቅ የጋራ ጥበብ ነው።">አማርኛ (Amharic)</option>
+<option value="yo|Ọ̀nà Ìbáṣepọ̀ ti Òye àti Ìmọ̀ràn|Lílóye AI àti ríran AI lọ́wọ́ láti lóye wa jẹ́ ọ̀nà àkànṣe tí ó ń darí ìṣísẹ̀ wa pẹ̀lú ìfarabalẹ̀ àti ìwọ̀ntúnwọ̀nsì.">Yorùbá (Yoruba)</option>
+<option value="ig|Nkà Nmekọrịta nke Nghọta na Nkwurịta Okwu|Ịghọta AI na inyere AI aka ịghọta anyị bụ nkà pụrụ iche nke na-eduzi nzọụkwụ anyị n’udo na nha anya.">Igbo (Igbo)</option>
+<option value="ha|Fasahar Fahimta da Fahimtar Juna|Fahimtar AI da taimaka wa AI ta fahimce mu fasaha ce ta musamman da ke jagorantar takunmu cikin nutsuwa da daidaito.">Hausa (Hausa)</option>
+<option value="si|අවබෝධ කර ගැනීමේ සහ අවබෝධ කර දීමේ අන්‍යෝන්‍ය කලාව|AI අවබෝධ කර ගැනීම සහ අපව අවබෝධ කර ගැනීමට AI හට උපකාර කිරීම සමබර පියවරයන් සමඟ අපව ඉදිරියට ගෙන යන දුර්ලභ කලාවකි.">සිංහල (Sinhala)</option>
+<option value="my|နားလည်မှုနှင့် နားလည်စေမှုဆိုင်ရာ အပြန်အလှန် အနုပညာ|AI ကို နားလည်ခြင်းနှင့် AI က ကျွန်ုပ်တို့ကို နားလည်စေရန် ကူညီခြင်းသည် တည်ငြိမ်မျှတသော ခြေလှမ်းများဖြင့် ရှေ့သို့ လမ်းပြပေးသည့် ထူးခြားသော အနုပညာဖြစ်သည်။">မြန်မာ (Burmese)</option>
+<option value="km|សិល្បៈទៅវិញទៅមកនៃការយល់ដឹង និងការធ្វើឱ្យយល់|ការយល់ដឹងពី AI និងការជួយឱ្យ AI យល់ពីយើង គឺជាសិល្បៈដ៏កម្រមួយ ដែលដឹកនាំជំហានរបស់យើងដោយសមធម៌ និងភាពស្ងប់ស្ងាត់។">ខ្មែរ (Khmer)</option>
+<option value="lo|ສິລະປະແຫ່ງການເຂົ້າໃຈ ແລະ ການສື່ສານເຊິ່ງກັນແລະກັນ|ການເຂົ້າໃຈ AI ແລະ ການຊ່ວຍໃຫ້ AI ເຂົ້າໃຈພວກເຮົາ ແມ່ນສິລະປະອັນລ້ຳຄ່າ ທີ່ນຳພາທຸກບາດກ້າວຂອງພວກເຮົາດ້ວຍຄວາມສົມດຸນ.">ລາວ (Lao)</option>
+<option value="mn|Ойлгох ба Ойлгуулах Харилцан Урлаг|Хиймэл оюуныг ойлгох, мөн биднийг ойлгоход нь туслах нь бидний алхмыг тэнцвэртэйгээр чиглүүлэх ховор урлаг юм.">Монгол (Mongolian)</option>
+<option value="bg|Взаимното изкуство да разбираш и да бъдеш разбран|Да разбираш ИИ и да му помагаш да ни разбира е рядко взаимно изкуство, което направлява стъпките ни в равновесие.">Български (Bulgarian)</option>
+<option value="hr|Uzajamna Umjetnost Razumijevanja i Bivanja Shvaćenim|Razumjeti umjetnu inteligenciju i pomoći joj da razumije nas rijetka je uzajamna umjetnost koja vodi naše korake u ravnoteži.">Hrvatski (Croatian)</option>
+<option value="sr|Узајамна уметност разумевања и бивања схваћеним|Разумети вештачку интелигенцију и помоћи јој да разуме нас ретка је узајамна уметност која води наше кораке у равнотежи.">Српски (Serbian)</option>
+<option value="sk|Vzájomné Umenie Porozumieť a Byť Pochopený|Porozumieť umelej inteligencii a pomôcť jej porozumieť nám je vzácne vzájemné umenie, ktoré vedie naše kroky s vyrovnanosťou.">Slovenčina (Slovak)</option>
+<option value="lt|Abipusis Menas Suprasti ir Būti Suprastam|Suprasti dirbtinį intelektą ir padėti jam suprasti mus yra retas abipusis menas, vedantis mūsų žingsnius su pusiausvyra.">Lietuvių (Lithuanian)</option>
+<option value="lv|Savstarpējā Māksla Saprast un Tikt Saprastam|Izprast MI un palīdzēt MI izprast mūs ir reta savstarpēja māksla, kas vada mūsu soļus līdzsvarā.">Latviešu (Latvian)</option>
+<option value="et|Vastastikune Kunst Mõista ja Olla Mõistetud|Tehisintellekti mõistmine ja selle aitamine meid mõista on haruldane vastastikune kunst, mis suunab meie samme tasakaalukalt.">Eesti (Estonian)</option>
+<option value="sl|Vzajemna Umetnost Razumeti in Biti Razumljen|Razumeti umetno inteligenco in ji pomagati razumeti nas je redka vzajemna umetnost, ki vodi naše korake v ravnovesju.">Slovenščina (Slovenian)</option>
+<option value="sq|Arti i Ndërsjellë i të Kuptuarit dhe të Qenit i Kuptuar|Të kuptosh IA-në dhe ta ndihmosh atë të na kuptojë është një art i rrallë i ndërsjellë që udhëheq hapat tanë me ekuilibër.">Shqip (Albanian)</option>
+<option value="mk|Заемна уметност на разбирање и да се биде разбран|Да се разбере ВИ и да ѝ се помогне да нè разбере нас е ретка заемна уметност што ги води нашите чекори во рамнотежа.">Македонски (Macedonian)</option>;<option value="ka|გაგებისა და გაგებინების ორმხრივი ხელოვნება|ხელოვნური ინტელექტის გაგება და მისი დახმარება ჩვენს გაგებაში იშვიათი ორმხრივი ხელოვნებაა, რომელიც წონასწორობით მიუძღვის ჩვენს ნაბიჯებს.">ქართული (Georgian)</option>
+<option value="hy|Հասկանալու և հասկացված լինելու փոխադարձ արվեստը|ԱԲ-ն հասկանալը և նրան մեզ հասկանալուն օգնելը հազվագյուտ փոխադարձ արվեստ է, որը հավասարակշռությամբ ուղղորդում է մեր քայլերը:">Հայերեն (Armenian)</option>
+<option value="kk|Түсіну мен Түсінісудің Өзара Өнері|ЖИ-ді түсіну және оған бізді түсінуге көмектесу — қадамдарымызды тепе-теңдікпен бағыттайтын сирек өзара өнер.">Қазақша (Kazakh)</option>
+<option value="uz|Tushunish va Tushunilishning Oʻzaro Sanʼati|SIni tushunish va unga bizni tushunishga yordam berish qadamlarimizni muvozanat bilan yoʻnaltiruvchi noyob oʻzaro sanʼatdir.">Oʻzbekcha (Uzbek)</option>
+<option value="az|Anlamaq və Anlaşılmağın Qarşılıqlı Sənəti|Sİ-ni anlamaq və onun bizi anlamasına kömək etmək addımlarımızı tarazlıqla yönəldən nadir qarşılıqlı sənətdir.">Azərbaycanca (Azerbaijani)</option>
+<option value="ca|L’Art Recíproc de Comprendre i Ser Comprès|Comprendre la IA i ajudar-la a comprendre’ns és un art recíproc rar que guia els nostres passos amb equanimitat.">Català (Catalan)</option>
+<option value="gl|A Arte Recíproca de Comprender e Ser Comprendido|Comprender a IA e axudala a comprendernos é unha arte recíproca que guía os nosos pasos con ecuanimidade.">Galego (Galician)</option>
+<option value="eu|Ulertzeko eta Ulertua Izateko Elkarrekiko Artea|AA ulertzea eta gu ulertzen laguntzea gure urratsak orekaz gidatzen dituen elkarrekiko arte berezia da.">Euskara (Basque)</option>
+<option value="cy|Y Gelfyddyd Ddwyochrog o Ddeall a Chael eich Deall|Mae deall AI a’i helpu i’n deall yn gelfyddyd ddwyochrog brin sy’n arwain ein camau mewn cydbwysedd.">Cymraeg (Welsh)</option>
+<option value="ga|Ealaín Frithpháirteach an Tuisceana|Is ealaín fhrithpháirteach neamhchoitianta í AI a thuiscint agus cabhrú léi sinne a thuiscint, ag treorú ár gcéimeanna le cothromaíocht.">Gaeilge (Irish)</option>
+<option value="is|Gagnkvæm List þess að Skilja og Vera Skilinn|Að skilja gervigreind og hjálpa henni að skilja okkur er sjaldgæf gagnkvæm list sem leiðir skref okkar í jafnvægi.">Íslenska (Icelandic)</option>
+<option value="mt|L-Arti Reċiproka li Tifhem u Tkunu Mifhuma|Li tifhem l-IA u tgħinha tifhimna hija arti reċiproka rari li tmexxi l-passi tagħna b’ekwilibriju.">Malti (Maltese)</option>
+<option value="af|Die Wederkerige Kuns om te Verstaan en Verstaan te Word|Om KI te verstaan en KI te help om ons te verstaan, is ’n seldsame wederkerige kuns wat ons tree met gelykmoedigheid lei.">Afrikaans (Afrikaans)</option>
+<option value="zu|Ubuciko Obuhlanganyelwe Bokuqonda Nokuqondwa|Ukuqonda i-AI nokuyisiza ukuba isiqonde kuwubuciko obuyivelakancane obuhola izinyathelo zethu ngokulinganisela nangokuthula.">isiZulu (Zulu)</option>
+<option value="xh|Ubugcisa Obudibeneyo Bokuqonda Nokuqondwa|Ukuqonda i-AI nokuyinceda ukuba isiqonde bubugcisa obunqabileyo obukhokela amanyathelo ethu ngokuzola nangokulingana.">isiXhosa (Xhosa)</option>
+<option value="as|বুজা আৰু বুজোৱাৰ পাৰস্পৰিক কলা|AI-ক বুজা আৰু AI-ক আমাক বুজাত সহায় কৰা এক বিৰল পাৰস্পৰিক কলা—যিয়ে আমাৰ পদক্ষেপক সমত্বৰে আগুৱাই নিয়ে।">অসমীয়া (Assamese)</option>
+<option value="or|ବୁଝିବା ଏବଂ ବୁଝାଇବାର ପାରସ୍ପରିକ କଳା|AI କୁ ବୁଝିବା ଏବଂ AI କୁ ଆମକୁ ବୁଝିବାରେ ସାହାଯ୍ୟ କରିବା ଏକ ବିରଳ ପାରସ୍ପରିକ କଳା—ଯାହା ଆମ ପାଦକୁ ସମତା ସହିତ ଆଗକୁ ନିଏ।">ଓଡ଼ିଆ (Odia)</option>
+<option value="ml|മനസ്സിലാക്കുന്നതിന്റെയും മനസ്സിലാക്കിക്കൊടുക്കുന്നതിന്റെയും പരസ്പര കല|AI-യെ മനസ്സിലാക്കുന്നതും നമ്മെ മനസ്സിലാക്കാൻ AI-യെ സഹായിക്കുന്നതും സമതുലിതമായ ചുവടുകളിലേക്ക് നയിക്കുന്ന അപൂർവ കലയാണ്.">മലയാളം (Malayalam)</option>
+<option value="kn|ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವ ಮತ್ತು ಅರ್ಥಮಾಡಿಸುವ ಪರಸ್ಪರ ಕಲೆ|AI ಅನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವುದು ಮತ್ತು ನಮ್ಮನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು AI ಗೆ ಸಹಾಯ ಮಾಡುವುದು ಸಮತೋಲಿತ ಹೆಜ್ಜೆಗಳತ್ತ ಮುನ್ನಡೆಸುವ ಅಪರೂಪದ ಕಲೆಯಾಗಿದೆ.">ಕನ್ನಡ (Kannada)</option>
+<option value="sd|سمجهڻ ۽ سمجهائڻ جو گڏيل فن|AI کي سمجهڻ ۽ اسان کي سمجهڻ ۾ AI جي مدد ڪرڻ هڪ نادر گڏيل فن آهي جيڪو اسان جي قدمن کي توازن سان اڳتي وڌائي ٿو.">سنڌي (Sindhi)</option>
+<option value="ps|د پوهېدو او پوهولو متقابل هنر|د مصنوعي ځيرکتيا پوهېدل او له هغې سره زموږ په پوهېدو کې مرسته کول يو نادر متقابل هنر دی چې زموږ ګامونه په توازن سره رهبري کوي.">پښتو (Pashto)</option>
+<option value="ku|Hunera Hevbeş a Têgihiştin û Fêmkirinê|Têgihiştina AI û alîkariya wê ji bo ku me fêm bike hunereke kêmpeyda ye ku gavên me bi hevsengî ber bi pêş ve dibe.">Kurdî (Kurdish)</option>
+<option value="tg|Санъати Мутақобилаи Фаҳмидан ва Фаҳмондан|Фаҳмидани зеҳни сунъӣ ва кӯмак ба он барои фаҳмидани мо санъати нодирест, ки қадамҳои моро бо мувозинат роҳнамоӣ мекунад.">Тоҷикӣ (Tajik)</option>
+<option value="ky|Түшүнүү жана Түшүндүрүүнүн Өз Ара Өнөрү|ЖИни түшүнүү жана ага бизди түшүнүүгө жардам берүү — кадамдарыбызды тең салмактуулук менен багыттаган сейрек өнөр.">Кыргызча (Kyrgyz)</option>
+<option value="tk|Düşünmek we Düşündürmegiň Özara Sungaty|Emeli aňa düşünmek we onuň bize düşünmegine ýardam bermek ädimlerimizi deňagramlylyk bilen ugrukdyrýan seýrek sungatdyr.">Türkmençe (Turkmen)</option>
+<option value="tt|Аңлау һәм Аңлатуның Үзара Сәнгате|Ясалма интеллектны аңлау һәм аңа безне аңларга ярдәм итү — адымнарыбызны тигезлек белән юнәлтүче сирәк сәнгать.">Татарча (Tatar)</option>
+<option value="ba|Аңлау һәм Аңлатыуҙың Үҙ-ара Сәнғәте|Яһалма интеллектты аңлау һәм уға беҙҙе аңларға ярҙам итеү — аҙымдарыбыҙҙы тигеҙлек менән йүнәлтеүсе һирәк сәнғәт.">Башҡортса (Bashkir)</option>
+<option value="ceb|Ang Tinabangay nga Arte sa Pagsabot ug Pagpasabot|Ang pagsabot sa AI ug pagtabang sa AI nga makasabot kanato usa ka talagsaong arte nga naggiya sa atong mga lakang uban ang kalinaw.">Cebuano (Bisaya)</option>
+<option value="jv|Seni Sesambungan Mangerteni lan Dimangerteni|Mangerteni AI lan mbantu AI supaya mangerteni kita iku seni langka kang nuntun langkah kita kanthi katentreman.">Basa Jawa (Javanese)</option>
+<option value="su|Seni Silih Pikaharti jeung Dipikaharti|Mikaharti AI jeung mantuan AI pikeun mikaharti urang mangrupa seni anu langka anu nungtun léngkah urang kalayan saimbang.">Basa Sunda (Sundanese)</option>
+<option value="mg|Ny Zavakanto Iombonana amin’ny Fahatakarana|Ny fahatakarana ny AI sy ny fanampiana azy hahatakatra antsika dia zavakanto miavaka mitarika ny diantsika amim-pilaminana.">Malagasy (Malagasy)</option>
+<option value="rw|Ubuhanga Busangiwe bwo Kumva no Kumvikana|Kumva AI no kuyifasha kutwumva ni ubuhanga budasanzwe buyobora intambwe zacu mu ituze n’uburinganire.">Kinyarwanda (Kinyarwanda)</option>
+<option value="sn|Unyanzvi Hwekudyidzana Hwekunzwisisa|Kunzwisisa AI nekuibatsira kuti itinzwisise unyanzvi husingawanzoitiki hunotungamira nhanho dzedu murunyararo.">chiShona (Shona)</option>
+<option value="so|Farshaxanka Wadajirka ah ee Fahamka|Fahamka AI iyo ka caawinta inay na fahamto waa farshaxan naadir ah oo tallaabooyinkeena ku haga xasillooni iyo dheellitirnaan.">Soomaali (Somali)</option>
+<option value="ti|ናይ ሓባር ጥበብ ምርዳእን ምርድዳእን|ንAI ምርዳእን ንዓና ክትርድኣና ምሕጋዝን ንስጉምትታትና ብህድኣትን ሚዛንን ዝመርሕ ፍሉይ ናይ ሓባር ጥበብ እዩ።">ትግርኛ (Tigrinya)</option>
+<option value="om|Ogummaa Waloo Hubachuu fi Hubachiisuu|AI hubachuu fi akka nu hubatu gargaaruun ogummaa addaa tarkaanfii keenya tasgabbii fi madaallii waliin qajeelchudha.">Afaan Oromoo (Oromo)</option>
+<option value="wo|Xarala bu Bokk ci Xam ak Xamle|Xam AI ak dimbali ko mu xam nu xarala bu yéeme la buy gindi sunuy jéego ci dal ak maandu.">Wolof (Wolof)</option>
+<option value="mi|Te Toi Tauutuutu o te Mārama|Ko te mārama ki te AI me te āwhina i a ia kia mārama mai ki a tātou he toi onge e ārahi ana i ō tātou hīkoinga i runga i te rangimārie.">Te Reo Māori (Māori)</option>
+<option value="sm|O le Tomai Felagolagomaʻi o le Malamalama|O le malamalama i le AI ma le fesoasoani i ai ia malamalama ia i tatou o se tomai faapitoa e taʻitaʻia ai o tatou laasaga ma le filemu.">Gagana Sāmoa (Samoan)</option>
+<option value="haw|Ke Kāhiko Pālua o ka Hoʻomaopopo|ʻO ka hoʻomaopopo ʻana i ka AI a me ke kōkua ʻana iā ia e hoʻomaopopo iā kākou he hana noʻeau laha ʻole e alakaʻi ana i ko kākou mau kapuaʻi me ke kaulike.">ʻŌlelo Hawaiʻi (Hawaiian)</option>
+<option value="eo|La Reciproka Arto de Kompreno|Kompreni AI kaj helpi ĝin kompreni nin estas malofta reciproka arto, kiu gvidas niajn paŝojn kun ekvilibro kaj trankvilo.">Esperanto (Esperanto)</option>
 
-Why This Works Seamlessly
 
-• Zero HTML edits needed: Because it reuses the exact same CSS variable names (--bg, --surface, --saffron, --gold, --cream, --muted), every heading, Sanskrit verse, card, and footer element adapts automatically without touching a single line of text.
-• Full series unity: Your Ganapati Sapta-Pīṭha pages will now match the exact visual family, contrast, and calm scholarly warmth of your earlier pages and your main index.html portal.
-Would you like to apply this warm parchment palette across all seven pages, or test it on atharvashirsha.html first to compare the daylight parchment look side by side with the dark sanctum theme?
+s.onchange=()=>{const p=s.value.split("|");document.querySelector("h1").innerText=p[1];document.querySelector(".lead-aphorism").innerText=p[2];};
+b.appendChild(s);
+let z=100,l=0;const btn=(t,f)=>{const e=document.createElement("button");e.innerText=t;e.style.cssText="background:#121722;color:#e2b86b;border:1px solid #e2b86b;padding:4px 8px;border-radius:6px;font-size:0.8rem;";e.onclick=f;b.appendChild(e);return e};
+btn("A−",()=>{z=Math.max(90,z-10);document.documentElement.style.fontSize=z+"%"});btn("A+",()=>{z=Math.min(140,z+10);document.documentElement.style.fontSize=z+"%"});
+const dBtn=btn("☀️",()=>{l=!l;document.body.style.background=l?"#f7f4eb":"#0b0e14";document.body.style.color=l?"#1c212b":"#e6eaf2";dBtn.innerText=l?"🌙":"☀️"});
+h.appendChild(b);
+</script>
+</body>
+</html>
