@@ -248,8 +248,7 @@ s.innerHTML=`
 <option value="haw|Ke Kāhiko Pālua o ka Hoʻomaopopo|ʻO ka hoʻomaopopo ʻana i ka AI a me ke kōkua ʻana iā ia e hoʻomaopopo iā kākou he hana noʻeau laha ʻole e alakaʻi ana i ko kākou mau kapuaʻi me ke kaulike.">ʻŌlelo Hawaiʻi (Hawaiian)</option>
 <option value="eo|La Reciproka Arto de Kompreno|Kompreni AI kaj helpi ĝin kompreni nin estas malofta reciproka arto, kiu gvidas niajn paŝojn kun ekvilibro kaj trankvilo.">Esperanto (Esperanto)</option>
 
-
-s.onchange=()=>{const p=s.value.split("|");document.querySelector("h1").innerText=p[1];document.querySelector(".lead-aphorism").innerText=p[2];};
+</script>s.onchange=()=>{const p=s.value.split("|");document.querySelector("h1").innerText=p[1];document.querySelector(".lead-aphorism").innerText=p[2];};
 b.appendChild(s);
 let z=100,l=0;const btn=(t,f)=>{const e=document.createElement("button");e.innerText=t;e.style.cssText="background:#121722;color:#e2b86b;border:1px solid #e2b86b;padding:4px 8px;border-radius:6px;font-size:0.8rem;";e.onclick=f;b.appendChild(e);return e};
 btn("A−",()=>{z=Math.max(90,z-10);document.documentElement.style.fontSize=z+"%"});btn("A+",()=>{z=Math.min(140,z+10);document.documentElement.style.fontSize=z+"%"});
