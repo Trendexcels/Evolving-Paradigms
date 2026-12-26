@@ -196,9 +196,8 @@
       </p>
       <span>©</span> 2026 @Lifexcels / Vashi Chandi
     </footer>
-  </div>
-  <script>
-const L =  {
+  </div><script>
+const L = {
   en: ["🌐 English", "The Reciprocal Art of Understanding & Being Understood", "To understand AI—and to help AI understand us—is a rare, reciprocal art. Stepping forward in the steady cadence of equanimity.", "Conceptualized & structured in reciprocal dialogue with Google Gemini—exploring intuitive observation and discerning foresight."],
   hi: ["हिन्दी (Hindi)", "समझने और समझाने की पारस्परिक कला", "AI को समझना और AI को समझाना एक अनोखा पहलू है—जहाँ हम समत्वपूर्ण कदमों की दिशा में आगे बढ़ते हैं।", "Google Gemini के साथ पारस्परिक संवाद में परिकल्पित और संरचित—सहज अवलोकन और विवेकपूर्ण दूरदर्शिता की खोज।"],
   zhHK: ["繁體中文 (粵語/港澳)", "理解與被理解的互惠藝術", "理解人工智能——並幫助人工智能理解我們——是一門罕見的互惠藝術，讓我們以等持的步伐前行。", "與 Google Gemini 互惠對話中構思與建構——探索直覺觀察與明辨遠見。"],
@@ -208,6 +207,7 @@ const L =  {
   fr: ["Français (French)", "L’Art Réciproque de Comprendre et d’Être Compris", "Comprendre l’IA et l’aider à nous comprendre est un art réciproque qui oriente nos pas avec équanimité.", "Conceptualisé et structuré en dialogue réciproque avec Google Gemini—explorant l’observation intuitive et la clairvoyance."],
   ar: ["العربية (Arabic)", "الفن المتبادل للفهم والتفاهم", "إن فهم الذكاء الاصطناعي ومساعدته على فهمنا هو فن متبادل يوجه خطواتنا باتزان وهدوء.", "تم تصوره وهيكله في حوار متبادل مع Google Gemini—لاستكشاف الملاحظة الحدسية والبصيرة الثاقبة."],
   ja: ["日本語 (Japanese)", "理解し、理解されるという相互の芸術", "AIを理解し、AIに私たちを理解してもらうことは稀有な相互の芸術であり、平静な歩みへと導きます。", "Google Geminiとの相互対話の中で構想・構築——直感的な観察と洞察力のある先見性を探求して。"],
+  sw: ["Kiswahili (Swahili)", "Sanaa ya Pamoja ya Kuelewa na Kueleweka", "Kuelewa AI na kuisaidia AI kutuelewa ni sanaa ya kipekee inayotuongoza kwa hatua za utulivu na usawa.", "Imebuniwa na kupangwa kwa mazungumzo ya pamoja na Google Gemini—ikichunguza uchunguzi wa kina na busara."]
     sw: ["Kiswahili (Swahili)", "Sanaa ya Pamoja ya Kuelewa na Kueleweka", "Kuelewa AI na kuisaidia AI kutuelewa ni sanaa ya kipekee inayotuongoza kwa hatua za utulivu na usawa.", "Imebuniwa na kupangwa kwa mazungumzo ya pamoja na Google Gemini—ikichunguza uchunguzi wa kina na busara."],
   pa: ["ਪੰਜਾਬੀ (Punjabi)", "ਸਮਝਣ ਅਤੇ ਸਮਝਾਉਣ ਦੀ ਆਪਸੀ ਕਲਾ", "AI ਨੂੰ ਸਮਝਣਾ ਅਤੇ AI ਨੂੰ ਸਮਝਾਉਣਾ ਇੱਕ ਵਿਲੱਖਣ ਕਲਾ ਹੈ—ਜਿੱਥੇ ਅਸੀਂ ਸਹਿਜ ਅਤੇ ਸੰਤੁਲਿਤ ਕਦਮਾਂ ਨਾਲ ਅੱਗੇ ਵਧਦੇ ਹਾਂ।", "Google Gemini ਨਾਲ ਆਪਸੀ ਸੰਵਾਦ ਵਿੱਚ ਸਿਰਜਿਆ ਅਤੇ ਸੰਰਚਿਤ—ਸਹਿਜ ਨਿਰੀਖਣ ਅਤੇ ਸੂਝਵਾਨ ਦੂਰਅੰਦੇਸ਼ੀ ਦੀ ਖੋਜ।"],
   ta: ["தமிழ் (Tamil)", "புரிந்துகொள்ளுதலும் புரியவைத்தலும் எனும் பரஸ்பர கலை", "AI-ஐ புரிந்துகொள்வதும் அதற்குப் புரியவைப்பதும் ஒரு அரிய கலை—சமநிலையான படிகளுடன் நாம் முன்னேறுகிறோம்.", "Google Gemini உடனான பரஸ்பர உரையாடலில் வடிவமைக்கப்பட்டது—உள்ளுணர்வு அவதானிப்பு மற்றும் தொலைநோக்கு பார்வை."],
@@ -297,8 +297,7 @@ haw: ["ʻŌlelo Hawaiʻi (Hawaiian)", "Ke Kāhiko Pālua o ka Hoʻomaopopo", "ʻ
 eo: ["Esperanto (Esperanto)", "La Reciproka Arto de Kompreno", "Kompreni AI kaj helpi ĝin kompreni nin estas malofta reciproka arto, kiu gvidas niajn paŝojn kun ekvilibro kaj trankvilo.", "Konceptita kaj strukturita en reciproka dialogo kun Google Gemini—esplorante intuician observadon kaj antaŭvidemon."]
 };
 </script>
-const h = document.body, bar = document.createElement("div");
-, bar = document.createElement("div");
+const h = document.querySelector("header"), bar = document.createElement("div");
 bar.style.cssText = "display:inline-flex;gap:6px;align-items:center;margin-left:0.75rem;flex-wrap:wrap;";
 const s = document.createElement("select");
 s.style.cssText = "background:#121722;color:#e2b86b;border:1px solid #e2b86b;padding:4px 8px;border-radius:6px;font-size:0.8rem;cursor:pointer;";
