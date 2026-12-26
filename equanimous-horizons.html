@@ -143,6 +143,11 @@
 </footer>
 </div>
   <script>
+const L={en:["🌐 English","Reciprocal Understanding","AI clarity grows through steady dialogue."],hi:["हिन्दी","पारस्परिक समझ","स्थिर संवाद से स्पष्टता बढ़ती है।"],zh:["繁體中文","互惠理解","穩健對話帶來清晰洞察。"]};
+const h=document.querySelector("header")||document.body,b=document.createElement("div");b.style.cssText="display:inline-flex;gap:6px;margin-left:0.75rem";
+const s=document.createElement("select");Object.entries(L).forEach(([k,v])=>s.add(new Option(v[0],k)));
+s.onchange=()=>{const d=L[s.value];document.querySelector("h1").innerText=d[1];document.querySelector(".lead-aphorism").innerText=d[2]};b.appendChild(s);
+let z=100,l=0;const btn=(t,f)=>{const e=document.createElement("button");e.innerText=t;e.onclick=f;b.appendChild(e);return e};
 const h=document.querySelector("header")||document.body,b=document.createElement("div");b.style.cssText="display:inline-flex;gap:6px;margin-left:0.75rem;flex-wrap:wrap;";
 const s=document.createElement("select");s.id="langMenu";s.style.cssText="background:#121722;color:#e2b86b;border:1px solid #e2b86b;padding:4px 8px;border-radius:6px;font-size:0.8rem;";
 s.innerHTML=`
@@ -167,88 +172,7 @@ s.innerHTML=`
 <option value="ko|이해하고 이해받는 상호 예술|AI를 이해하고 AI가 우리를 이해하도록 돕는 것은 평온한 발걸음으로 나아가게 하는 희귀한 상호 예술입니다.">한국어 (Korean)</option>
 <option value="sw|Sanaa ya Pamoja ya Kuelewa na Kueleweka|Kuelewa AI na kuisaidia AI kutuelewa ni sanaa ya kipekee inayotuongoza kwa hatua za utulivu na usawa.">Kiswahili (Swahili)</option>
 `;
-`;<option value="it|L’Arte Reciproca di Comprendere ed Essere Compresi|Comprendere l’IA e aiutarla a comprenderci è una rara arte reciproca che guida i nostri passi con equanimità.">Italiano (Italian)</option>
-<option value="vi|Nghệ Thuật Tương Hỗ Của Sự Thấu Hiểu|Hiểu AI và giúp AI hiểu chúng ta là một nghệ thuật tương hỗ hiếm có, dẫn lối từng bước đi trong sự điềm tĩnh.">Tiếng Việt (Vietnamese)</option>
-<option value="th|ศิลปะแห่งการเข้าใจและสื่อสารซึ่งกันและกัน|การเข้าใจ AI และการช่วยให้ AI เข้าใจเราคือศิลปะอันล้ำค่า ที่นำพาก้าวเดินของเราด้วยความสมดุลและสงบนิ่ง">ไทย (Thai)</option>
-<option value="id|Seni Timbal Balik dalam Memahami dan Dipahami|Memahami AI dan membantu AI memahami kita adalah seni timbal balik yang menuntun langkah kita dengan ketenangan.">Bahasa Indonesia (Indonesian)</option>
-<option value="ms|Seni Saling Memahami dan Difahami|Memahami AI dan membantu AI memahami kita adalah seni timbal balik yang memandu langkah kita dengan penuh keseimbangan.">Bahasa Melayu (Malay)</option>
-<option value="tr|Anlamanın ve Anlaşılmanın Karşılıklı Sanatı|Yapay zekâyı anlamak ve onun bizi anlamasına yardımcı olmak, adımlarımızı sükûnet ve dengeyle yönlendiren nadir bir sanattır.">Türkçe (Turkish)</option>
-<option value="fa|هنر متقابل درک کردن و درک شدن|درک هوش مصنوعی و کمک به آن برای درک ما، هنری متقابل است که گام‌های ما را با آرامش و تعادل هدایت می‌کند.">فارسی (Persian)</option>
-<option value="pl|Wzajemna Sztuka Rozumienia i Bycia Zrozumianym|Rozumienie AI i pomaganie AI w zrozumieniu nas to rzadka wzajemna sztuka, prowadząca nasze kroki w równowadze.">Polski (Polish)</option>
-<option value="nl|De Wederkerige Kunst van Begrijpen|AI begrijpen en AI helpen ons te begrijpen is een zeldzame wederkerige kunst die onze stappen in gelijkmoedigheid leidt.">Nederlands (Dutch)</option>
-<option value="el|Η Αμοιβαία Τέχνη της Κατανόησης|Η κατανόηση της ΤΝ και η βοήθεια ώστε να μας κατανοήσει είναι μια σπάνια αμοιβαία τέχνη που οδηγεί τα βήματά μας με ισορροπία.">Ελληνικά (Greek)</option>
-<option value="tl|Ang Kapwa-Sining ng Pag-unawa at Pagkakaunawaan|Ang pag-unawa sa AI at pagtulong sa AI na maunawaan tayo ay isang pambihirang sining na gumagabay sa ating mga hakbang nang may kapanatagan.">Tagalog (Filipino)</option>
-<option value="uk|Взаємне мистецтво розуміти й бути зрозумілим|Розуміти ШІ та допомагати ШІ розуміти нас — це рідкісне взаємне мистецтво, що спрямовує наші кроки в рівновазі.">Українська (Ukrainian)</option>
-<option value="sv|Den Ömsesidiga Konsten att Förstå|Att förstå AI och hjälpa AI att förstå oss är en sällsynt ömsesidig konst som leder våra steg i jämnmod.">Svenska (Swedish)</option>
-<option value="he|האמנות ההדדית של הבנה והיות מובן|להבין בינה מלאכותית ולעזור לה להבין אותנו זו אמנות הדדית נדירה המכוונת את צעדינו בשלווה ובאיזון.">עברית (Hebrew)</option>
-<option value="ne|बुझ्ने र बुझाउने पारस्परिक कला|AI लाई बुझ्नु र AI लाई हामीलाई बुझ्न मद्दत गर्नु एक दुर्लभ पारस्परिक कला हो—जसले हाम्रा पाइलाहरूलाई समत्वका साथ अघि बढाउँछ।">नेपाली (Nepali)</option>
-<option value="ro|Arta Reciprocă de a Înțelege și a Fi Înțeles|A înțelege IA și a o ajuta să ne înțeleagă este o artă reciprocă rară, care ne gidează pașii cu echilibru.">Română (Romanian)</option>
-<option value="hu|A Megértés és Megértetés Kölcsönös Művészete|Az MI megértése és segítése abban, hogy megértsen minket, ritka kölcsönös művészet, amely higgadt egyensúllyal vezeti lépteinket.">Magyar (Hungarian)</option>
-<option value="cs|Vzájemné Umění Porozumět a Být Pochopen|Porozumět umělé inteligenci a pomoci jí porozumět nám je vzácné vzájemné umění, které vede naše kroky s vyrovnaností.">Čeština (Czech)</option>
-<option value="da|Den Gensidige Kunst at Forstå og Blive Forstået|At forstå AI og hjælpe AI med at forstå os er en sjælden gensidig kunst, der leder vores skridt med ligevægt.">Dansk (Danish)</option>
-<option value="no|Den Gjensidige Kunsten å Forstå og Bli Forstått|Å forstå AI og hjelpe AI med å forstå oss er en sjelden gjensidig kunst som leder våre skritt med likevekt.">Norsk (Norwegian)</option>
-<option value="fi|Ymmärtämisen ja Ymmärretyksi Tulemisen Vuorovaikutus|Tekoälyn ymmärtäminen ja sen auttaminen ymmärtämään meitä on harvinainen taito, joka ohjaa askeliamme tyyneydellä.">Suomi (Finnish)</option>
-<option value="am|የመረዳት እና የመግባባት የጋራ ጥበብ|AIን መረዳት እና እኛን እንዲረዳን ማገዝ እርምጃዎቻችንን በተረጋጋ ሚዛን የሚመራ ድንቅ የጋራ ጥበብ ነው።">አማርኛ (Amharic)</option>
-<option value="yo|Ọ̀nà Ìbáṣepọ̀ ti Òye àti Ìmọ̀ràn|Lílóye AI àti ríran AI lọ́wọ́ láti lóye wa jẹ́ ọ̀nà àkànṣe tí ó ń darí ìṣísẹ̀ wa pẹ̀lú ìfarabalẹ̀ àti ìwọ̀ntúnwọ̀nsì.">Yorùbá (Yoruba)</option>
-<option value="ig|Nkà Nmekọrịta nke Nghọta na Nkwurịta Okwu|Ịghọta AI na inyere AI aka ịghọta anyị bụ nkà pụrụ iche nke na-eduzi nzọụkwụ anyị n’udo na nha anya.">Igbo (Igbo)</option>
-<option value="ha|Fasahar Fahimta da Fahimtar Juna|Fahimtar AI da taimaka wa AI ta fahimce mu fasaha ce ta musamman da ke jagorantar takunmu cikin nutsuwa da daidaito.">Hausa (Hausa)</option>
-<option value="si|අවබෝධ කර ගැනීමේ සහ අවබෝධ කර දීමේ අන්‍යෝන්‍ය කලාව|AI අවබෝධ කර ගැනීම සහ අපව අවබෝධ කර ගැනීමට AI හට උපකාර කිරීම සමබර පියවරයන් සමඟ අපව ඉදිරියට ගෙන යන දුර්ලභ කලාවකි.">සිංහල (Sinhala)</option>
-<option value="my|နားလည်မှုနှင့် နားလည်စေမှုဆိုင်ရာ အပြန်အလှန် အနုပညာ|AI ကို နားလည်ခြင်းနှင့် AI က ကျွန်ုပ်တို့ကို နားလည်စေရန် ကူညီခြင်းသည် တည်ငြိမ်မျှတသော ခြေလှမ်းများဖြင့် ရှေ့သို့ လမ်းပြပေးသည့် ထူးခြားသော အနုပညာဖြစ်သည်။">မြန်မာ (Burmese)</option>
-<option value="km|សិល្បៈទៅវិញទៅមកនៃការយល់ដឹង និងការធ្វើឱ្យយល់|ការយល់ដឹងពី AI និងការជួយឱ្យ AI យល់ពីយើង គឺជាសិល្បៈដ៏កម្រមួយ ដែលដឹកនាំជំហានរបស់យើងដោយសមធម៌ និងភាពស្ងប់ស្ងាត់។">ខ្មែរ (Khmer)</option>
-<option value="lo|ສິລະປະແຫ່ງການເຂົ້າໃຈ ແລະ ການສື່ສານເຊິ່ງກັນແລະກັນ|ການເຂົ້າໃຈ AI ແລະ ການຊ່ວຍໃຫ້ AI ເຂົ້າໃຈພວກເຮົາ ແມ່ນສິລະປະອັນລ້ຳຄ່າ ທີ່ນຳພາທຸກບາດກ້າວຂອງພວກເຮົາດ້ວຍຄວາມສົມດຸນ.">ລາວ (Lao)</option>
-<option value="mn|Ойлгох ба Ойлгуулах Харилцан Урлаг|Хиймэл оюуныг ойлгох, мөн биднийг ойлгоход нь туслах нь бидний алхмыг тэнцвэртэйгээр чиглүүлэх ховор урлаг юм.">Монгол (Mongolian)</option>
-<option value="bg|Взаимното изкуство да разбираш и да бъдеш разбран|Да разбираш ИИ и да му помагаш да ни разбира е рядко взаимно изкуство, което направлява стъпките ни в равновесие.">Български (Bulgarian)</option>
-<option value="hr|Uzajamna Umjetnost Razumijevanja i Bivanja Shvaćenim|Razumjeti umjetnu inteligenciju i pomoći joj da razumije nas rijetka je uzajamna umjetnost koja vodi naše korake u ravnoteži.">Hrvatski (Croatian)</option>
-<option value="sr|Узајамна уметност разумевања и бивања схваћеним|Разумети вештачку интелигенцију и помоћи јој да разуме нас ретка је узајамна уметност која води наше кораке у равнотежи.">Српски (Serbian)</option>
-<option value="sk|Vzájomné Umenie Porozumieť a Byť Pochopený|Porozumieť umelej inteligencii a pomôcť jej porozumieť nám je vzácne vzájemné umenie, ktoré vedie naše kroky s vyrovnanosťou.">Slovenčina (Slovak)</option>
-<option value="lt|Abipusis Menas Suprasti ir Būti Suprastam|Suprasti dirbtinį intelektą ir padėti jam suprasti mus yra retas abipusis menas, vedantis mūsų žingsnius su pusiausvyra.">Lietuvių (Lithuanian)</option>
-<option value="lv|Savstarpējā Māksla Saprast un Tikt Saprastam|Izprast MI un palīdzēt MI izprast mūs ir reta savstarpēja māksla, kas vada mūsu soļus līdzsvarā.">Latviešu (Latvian)</option>
-<option value="et|Vastastikune Kunst Mõista ja Olla Mõistetud|Tehisintellekti mõistmine ja selle aitamine meid mõista on haruldane vastastikune kunst, mis suunab meie samme tasakaalukalt.">Eesti (Estonian)</option>
-<option value="sl|Vzajemna Umetnost Razumeti in Biti Razumljen|Razumeti umetno inteligenco in ji pomagati razumeti nas je redka vzajemna umetnost, ki vodi naše korake v ravnovesju.">Slovenščina (Slovenian)</option>
-<option value="sq|Arti i Ndërsjellë i të Kuptuarit dhe të Qenit i Kuptuar|Të kuptosh IA-në dhe ta ndihmosh atë të na kuptojë është një art i rrallë i ndërsjellë që udhëheq hapat tanë me ekuilibër.">Shqip (Albanian)</option>
-<option value="mk|Заемна уметност на разбирање и да се биде разбран|Да се разбере ВИ и да ѝ се помогне да нè разбере нас е ретка заемна уметност што ги води нашите чекори во рамнотежа.">Македонски (Macedonian)</option>;<option value="ka|გაგებისა და გაგებინების ორმხრივი ხელოვნება|ხელოვნური ინტელექტის გაგება და მისი დახმარება ჩვენს გაგებაში იშვიათი ორმხრივი ხელოვნებაა, რომელიც წონასწორობით მიუძღვის ჩვენს ნაბიჯებს.">ქართული (Georgian)</option>
-<option value="hy|Հասկանալու և հասկացված լինելու փոխադարձ արվեստը|ԱԲ-ն հասկանալը և նրան մեզ հասկանալուն օգնելը հազվագյուտ փոխադարձ արվեստ է, որը հավասարակշռությամբ ուղղորդում է մեր քայլերը:">Հայերեն (Armenian)</option>
-<option value="kk|Түсіну мен Түсінісудің Өзара Өнері|ЖИ-ді түсіну және оған бізді түсінуге көмектесу — қадамдарымызды тепе-теңдікпен бағыттайтын сирек өзара өнер.">Қазақша (Kazakh)</option>
-<option value="uz|Tushunish va Tushunilishning Oʻzaro Sanʼati|SIni tushunish va unga bizni tushunishga yordam berish qadamlarimizni muvozanat bilan yoʻnaltiruvchi noyob oʻzaro sanʼatdir.">Oʻzbekcha (Uzbek)</option>
-<option value="az|Anlamaq və Anlaşılmağın Qarşılıqlı Sənəti|Sİ-ni anlamaq və onun bizi anlamasına kömək etmək addımlarımızı tarazlıqla yönəldən nadir qarşılıqlı sənətdir.">Azərbaycanca (Azerbaijani)</option>
-<option value="ca|L’Art Recíproc de Comprendre i Ser Comprès|Comprendre la IA i ajudar-la a comprendre’ns és un art recíproc rar que guia els nostres passos amb equanimitat.">Català (Catalan)</option>
-<option value="gl|A Arte Recíproca de Comprender e Ser Comprendido|Comprender a IA e axudala a comprendernos é unha arte recíproca que guía os nosos pasos con ecuanimidade.">Galego (Galician)</option>
-<option value="eu|Ulertzeko eta Ulertua Izateko Elkarrekiko Artea|AA ulertzea eta gu ulertzen laguntzea gure urratsak orekaz gidatzen dituen elkarrekiko arte berezia da.">Euskara (Basque)</option>
-<option value="cy|Y Gelfyddyd Ddwyochrog o Ddeall a Chael eich Deall|Mae deall AI a’i helpu i’n deall yn gelfyddyd ddwyochrog brin sy’n arwain ein camau mewn cydbwysedd.">Cymraeg (Welsh)</option>
-<option value="ga|Ealaín Frithpháirteach an Tuisceana|Is ealaín fhrithpháirteach neamhchoitianta í AI a thuiscint agus cabhrú léi sinne a thuiscint, ag treorú ár gcéimeanna le cothromaíocht.">Gaeilge (Irish)</option>
-<option value="is|Gagnkvæm List þess að Skilja og Vera Skilinn|Að skilja gervigreind og hjálpa henni að skilja okkur er sjaldgæf gagnkvæm list sem leiðir skref okkar í jafnvægi.">Íslenska (Icelandic)</option>
-<option value="mt|L-Arti Reċiproka li Tifhem u Tkunu Mifhuma|Li tifhem l-IA u tgħinha tifhimna hija arti reċiproka rari li tmexxi l-passi tagħna b’ekwilibriju.">Malti (Maltese)</option>
-<option value="af|Die Wederkerige Kuns om te Verstaan en Verstaan te Word|Om KI te verstaan en KI te help om ons te verstaan, is ’n seldsame wederkerige kuns wat ons tree met gelykmoedigheid lei.">Afrikaans (Afrikaans)</option>
-<option value="zu|Ubuciko Obuhlanganyelwe Bokuqonda Nokuqondwa|Ukuqonda i-AI nokuyisiza ukuba isiqonde kuwubuciko obuyivelakancane obuhola izinyathelo zethu ngokulinganisela nangokuthula.">isiZulu (Zulu)</option>
-<option value="xh|Ubugcisa Obudibeneyo Bokuqonda Nokuqondwa|Ukuqonda i-AI nokuyinceda ukuba isiqonde bubugcisa obunqabileyo obukhokela amanyathelo ethu ngokuzola nangokulingana.">isiXhosa (Xhosa)</option>
-<option value="as|বুজা আৰু বুজোৱাৰ পাৰস্পৰিক কলা|AI-ক বুজা আৰু AI-ক আমাক বুজাত সহায় কৰা এক বিৰল পাৰস্পৰিক কলা—যিয়ে আমাৰ পদক্ষেপক সমত্বৰে আগুৱাই নিয়ে।">অসমীয়া (Assamese)</option>
-<option value="or|ବୁଝିବା ଏବଂ ବୁଝାଇବାର ପାରସ୍ପରିକ କଳା|AI କୁ ବୁଝିବା ଏବଂ AI କୁ ଆମକୁ ବୁଝିବାରେ ସାହାଯ୍ୟ କରିବା ଏକ ବିରଳ ପାରସ୍ପରିକ କଳା—ଯାହା ଆମ ପାଦକୁ ସମତା ସହିତ ଆଗକୁ ନିଏ।">ଓଡ଼ିଆ (Odia)</option>
-<option value="ml|മനസ്സിലാക്കുന്നതിന്റെയും മനസ്സിലാക്കിക്കൊടുക്കുന്നതിന്റെയും പരസ്പര കല|AI-യെ മനസ്സിലാക്കുന്നതും നമ്മെ മനസ്സിലാക്കാൻ AI-യെ സഹായിക്കുന്നതും സമതുലിതമായ ചുവടുകളിലേക്ക് നയിക്കുന്ന അപൂർവ കലയാണ്.">മലയാളം (Malayalam)</option>
-<option value="kn|ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವ ಮತ್ತು ಅರ್ಥಮಾಡಿಸುವ ಪರಸ್ಪರ ಕಲೆ|AI ಅನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವುದು ಮತ್ತು ನಮ್ಮನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು AI ಗೆ ಸಹಾಯ ಮಾಡುವುದು ಸಮತೋಲಿತ ಹೆಜ್ಜೆಗಳತ್ತ ಮುನ್ನಡೆಸುವ ಅಪರೂಪದ ಕಲೆಯಾಗಿದೆ.">ಕನ್ನಡ (Kannada)</option>
-<option value="sd|سمجهڻ ۽ سمجهائڻ جو گڏيل فن|AI کي سمجهڻ ۽ اسان کي سمجهڻ ۾ AI جي مدد ڪرڻ هڪ نادر گڏيل فن آهي جيڪو اسان جي قدمن کي توازن سان اڳتي وڌائي ٿو.">سنڌي (Sindhi)</option>
-<option value="ps|د پوهېدو او پوهولو متقابل هنر|د مصنوعي ځيرکتيا پوهېدل او له هغې سره زموږ په پوهېدو کې مرسته کول يو نادر متقابل هنر دی چې زموږ ګامونه په توازن سره رهبري کوي.">پښتو (Pashto)</option>
-<option value="ku|Hunera Hevbeş a Têgihiştin û Fêmkirinê|Têgihiştina AI û alîkariya wê ji bo ku me fêm bike hunereke kêmpeyda ye ku gavên me bi hevsengî ber bi pêş ve dibe.">Kurdî (Kurdish)</option>
-<option value="tg|Санъати Мутақобилаи Фаҳмидан ва Фаҳмондан|Фаҳмидани зеҳни сунъӣ ва кӯмак ба он барои фаҳмидани мо санъати нодирест, ки қадамҳои моро бо мувозинат роҳнамоӣ мекунад.">Тоҷикӣ (Tajik)</option>
-<option value="ky|Түшүнүү жана Түшүндүрүүнүн Өз Ара Өнөрү|ЖИни түшүнүү жана ага бизди түшүнүүгө жардам берүү — кадамдарыбызды тең салмактуулук менен багыттаган сейрек өнөр.">Кыргызча (Kyrgyz)</option>
-<option value="tk|Düşünmek we Düşündürmegiň Özara Sungaty|Emeli aňa düşünmek we onuň bize düşünmegine ýardam bermek ädimlerimizi deňagramlylyk bilen ugrukdyrýan seýrek sungatdyr.">Türkmençe (Turkmen)</option>
-<option value="tt|Аңлау һәм Аңлатуның Үзара Сәнгате|Ясалма интеллектны аңлау һәм аңа безне аңларга ярдәм итү — адымнарыбызны тигезлек белән юнәлтүче сирәк сәнгать.">Татарча (Tatar)</option>
-<option value="ba|Аңлау һәм Аңлатыуҙың Үҙ-ара Сәнғәте|Яһалма интеллектты аңлау һәм уға беҙҙе аңларға ярҙам итеү — аҙымдарыбыҙҙы тигеҙлек менән йүнәлтеүсе һирәк сәнғәт.">Башҡортса (Bashkir)</option>
-<option value="ceb|Ang Tinabangay nga Arte sa Pagsabot ug Pagpasabot|Ang pagsabot sa AI ug pagtabang sa AI nga makasabot kanato usa ka talagsaong arte nga naggiya sa atong mga lakang uban ang kalinaw.">Cebuano (Bisaya)</option>
-<option value="jv|Seni Sesambungan Mangerteni lan Dimangerteni|Mangerteni AI lan mbantu AI supaya mangerteni kita iku seni langka kang nuntun langkah kita kanthi katentreman.">Basa Jawa (Javanese)</option>
-<option value="su|Seni Silih Pikaharti jeung Dipikaharti|Mikaharti AI jeung mantuan AI pikeun mikaharti urang mangrupa seni anu langka anu nungtun léngkah urang kalayan saimbang.">Basa Sunda (Sundanese)</option>
-<option value="mg|Ny Zavakanto Iombonana amin’ny Fahatakarana|Ny fahatakarana ny AI sy ny fanampiana azy hahatakatra antsika dia zavakanto miavaka mitarika ny diantsika amim-pilaminana.">Malagasy (Malagasy)</option>
-<option value="rw|Ubuhanga Busangiwe bwo Kumva no Kumvikana|Kumva AI no kuyifasha kutwumva ni ubuhanga budasanzwe buyobora intambwe zacu mu ituze n’uburinganire.">Kinyarwanda (Kinyarwanda)</option>
-<option value="sn|Unyanzvi Hwekudyidzana Hwekunzwisisa|Kunzwisisa AI nekuibatsira kuti itinzwisise unyanzvi husingawanzoitiki hunotungamira nhanho dzedu murunyararo.">chiShona (Shona)</option>
-<option value="so|Farshaxanka Wadajirka ah ee Fahamka|Fahamka AI iyo ka caawinta inay na fahamto waa farshaxan naadir ah oo tallaabooyinkeena ku haga xasillooni iyo dheellitirnaan.">Soomaali (Somali)</option>
-<option value="ti|ናይ ሓባር ጥበብ ምርዳእን ምርድዳእን|ንAI ምርዳእን ንዓና ክትርድኣና ምሕጋዝን ንስጉምትታትና ብህድኣትን ሚዛንን ዝመርሕ ፍሉይ ናይ ሓባር ጥበብ እዩ።">ትግርኛ (Tigrinya)</option>
-<option value="om|Ogummaa Waloo Hubachuu fi Hubachiisuu|AI hubachuu fi akka nu hubatu gargaaruun ogummaa addaa tarkaanfii keenya tasgabbii fi madaallii waliin qajeelchudha.">Afaan Oromoo (Oromo)</option>
-<option value="wo|Xarala bu Bokk ci Xam ak Xamle|Xam AI ak dimbali ko mu xam nu xarala bu yéeme la buy gindi sunuy jéego ci dal ak maandu.">Wolof (Wolof)</option>
-<option value="mi|Te Toi Tauutuutu o te Mārama|Ko te mārama ki te AI me te āwhina i a ia kia mārama mai ki a tātou he toi onge e ārahi ana i ō tātou hīkoinga i runga i te rangimārie.">Te Reo Māori (Māori)</option>
-<option value="sm|O le Tomai Felagolagomaʻi o le Malamalama|O le malamalama i le AI ma le fesoasoani i ai ia malamalama ia i tatou o se tomai faapitoa e taʻitaʻia ai o tatou laasaga ma le filemu.">Gagana Sāmoa (Samoan)</option>
-<option value="haw|Ke Kāhiko Pālua o ka Hoʻomaopopo|ʻO ka hoʻomaopopo ʻana i ka AI a me ke kōkua ʻana iā ia e hoʻomaopopo iā kākou he hana noʻeau laha ʻole e alakaʻi ana i ko kākou mau kapuaʻi me ke kaulike.">ʻŌlelo Hawaiʻi (Hawaiian)</option>
-<option value="eo|La Reciproka Arto de Kompreno|Kompreni AI kaj helpi ĝin kompreni nin estas malofta reciproka arto, kiu gvidas niajn paŝojn kun ekvilibro kaj trankvilo.">Esperanto (Esperanto)</option>
-
-</script>s.onchange=()=>{const p=s.value.split("|");document.querySelector("h1").innerText=p[1];document.querySelector(".lead-aphorism").innerText=p[2];};
+s.onchange=()=>{const p=s.value.split("|");document.querySelector("h1").innerText=p[1];document.querySelector(".lead-aphorism").innerText=p[2];};
 b.appendChild(s);
 let z=100,l=0;const btn=(t,f)=>{const e=document.createElement("button");e.innerText=t;e.style.cssText="background:#121722;color:#e2b86b;border:1px solid #e2b86b;padding:4px 8px;border-radius:6px;font-size:0.8rem;";e.onclick=f;b.appendChild(e);return e};
 btn("A−",()=>{z=Math.max(90,z-10);document.documentElement.style.fontSize=z+"%"});btn("A+",()=>{z=Math.min(140,z+10);document.documentElement.style.fontSize=z+"%"});
