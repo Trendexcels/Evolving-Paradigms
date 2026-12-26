@@ -1,228 +1,230 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Equanimous Horizons | @Lifexcels</title>
-  <style>
-    :root {
-      --bg-primary: #0b0e14;
-      --bg-card: #121722;
-      --bg-accent: #182030;
-      --text-main: #e6eaf2;
-      --text-muted: #9aa5b8;
-      --gold-ray: #e2b86b;
-      --cyan-prism: #64b5f6;
-      --border-subtle: rgba(226, 184, 107, 0.18);
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      background-color: var(--bg-primary);
-      color: var(--text-main);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      line-height: 1.7;
-      padding: 0 1.25rem;
-    }
-    .container { max-width: 1040px; margin: 0 auto; }
-    header {
-      display: flex; justify-content: space-between; align-items: center;
-      padding: 1.75rem 0; border-bottom: 1px solid var(--border-subtle);
-      font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted);
-    }
-    nav a { color: var(--text-muted); text-decoration: none; margin-left: 1.5rem; transition: color 0.2s ease; }
-    nav a:hover { color: var(--gold-ray); }
-    .hero {
-      display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 2.5rem; align-items: center;
-      padding: 4.5rem 0 3.5rem; border-bottom: 1px solid var(--border-subtle);
-    }
-    .eyebrow {
-      display: inline-flex; align-items: center; gap: 0.5rem; color: var(--gold-ray);
-      font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 1rem;
-    }
-    h1 { font-family: Georgia, "Times New Roman", serif; font-size: 2.35rem; font-weight: normal; line-height: 1.28; margin-bottom: 1.25rem; color: #ffffff; }
-    .lead-aphorism {
-      font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 1.12rem;
-      color: var(--text-muted); border-left: 2px solid var(--gold-ray); padding-left: 1.25rem; margin-bottom: 1.5rem;
-    }
-    .hero-visual {
-      background: radial-gradient(circle at center, rgba(226, 184, 107, 0.08) 0%, transparent 70%);
-      border: 1px solid var(--border-subtle); border-radius: 12px; padding: 1.5rem; text-align: center;
-    }
-    .caption { font-size: 0.78rem; color: var(--text-muted); margin-top: 0.75rem; letter-spacing: 0.04em; }
-    .main-grid { display: grid; grid-template-columns: 1.65fr 1fr; gap: 2.5rem; padding: 3.5rem 0; }
-    .pillar-card {
-      background-color: var(--bg-card); border: 1px solid var(--border-subtle);
-      border-radius: 10px; padding: 2rem; margin-bottom: 2rem; transition: transform 0.2s ease, border-color 0.2s ease;
-    }
-    .pillar-card:hover { border-color: rgba(226, 184, 107, 0.45); transform: translateY(-2px); }
-    .pillar-header { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.85rem; }
-    .icon-badge {
-      display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px;
-      border-radius: 8px; background-color: var(--bg-accent); color: var(--gold-ray); flex-shrink: 0;
-    }
-    h2 { font-family: Georgia, "Times New Roman", serif; font-size: 1.35rem; font-weight: normal; color: #ffffff; }
-    .pillar-sub { font-size: 0.82rem; color: var(--cyan-prism); letter-spacing: 0.05em; text-transform: uppercase; margin-bottom: 0.9rem; display: block; }
-    .pillar-card p { color: var(--text-muted); font-size: 0.98rem; margin-bottom: 1rem; }
-    .pragmatic-cue { background-color: var(--bg-accent); padding: 0.85rem 1rem; border-radius: 6px; font-size: 0.88rem; color: var(--text-main); }
-    .pragmatic-cue strong { color: var(--gold-ray); font-weight: 600; }
-    aside { display: flex; flex-direction: column; gap: 1.5rem; }
-    .context-box { background-color: var(--bg-card); border-left: 3px solid var(--cyan-prism); padding: 1.5rem; border-radius: 0 8px 8px 0; }
-    .context-box h3 { font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.08em; color: #ffffff; margin-bottom: 0.65rem; display: flex; align-items: center; gap: 0.5rem; }
-    .context-box p { font-size: 0.9rem; color: var(--text-muted); }
-    .context-list { list-style: none; margin-top: 0.75rem; }
-    .context-list li { font-size: 0.88rem; color: var(--text-muted); padding: 0.45rem 0; border-bottom: 1px solid rgba(255, 255, 255, 0.05); }
-    .context-list li:last-child { border-bottom: none; }
-    footer { border-top: 1px solid var(--border-subtle); padding: 2.25rem 0 3rem; text-align: center; font-size: 0.88rem; color: var(--text-muted); letter-spacing: 0.04em; }
-    footer span { color: var(--gold-ray); }
-    @media (max-width: 820px) { .hero, .main-grid { grid-template-columns: 1fr; } nav { display: none; } }
-  </style>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Equanimous Horizons | @Lifexcels</title>
+<style>
+:root {
+--bg-primary: #0b0e14;
+--bg-card: #121722;
+--bg-accent: #182030;
+--text-main: #e6eaf2;
+--text-muted: #9aa5b8;
+--gold-ray: #e2b86b;
+--cyan-prism: #64b5f6;
+--border-subtle: rgba(226, 184, 107, 0.18);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+background-color: var(--bg-primary);
+color: var(--text-main);
+font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+line-height: 1.7;
+padding: 0 1.25rem;
+}
+.container { max-width: 1040px; margin: 0 auto; }
+header {
+display: flex; justify-content: space-between; align-items: center;
+padding: 1.75rem 0; border-bottom: 1px solid var(--border-subtle);
+font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted);
+}
+nav a { color: var(--text-muted); text-decoration: none; margin-left: 1.5rem; transition: color 0.2s ease; }
+nav a:hover { color: var(--gold-ray); }
+.hero {
+display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 2.5rem; align-items: center;
+padding: 4.5rem 0 3.5rem; border-bottom: 1px solid var(--border-subtle);
+}
+.eyebrow {
+display: inline-flex; align-items: center; gap: 0.5rem; color: var(--gold-ray);
+font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 1rem;
+}
+h1 { font-family: Georgia, "Times New Roman", serif; font-size: 2.35rem; font-weight: normal; line-height: 1.28; margin-bottom: 1.25rem; color: #ffffff; }
+.lead-aphorism {
+font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 1.12rem;
+color: var(--text-muted); border-left: 2px solid var(--gold-ray); padding-left: 1.25rem; margin-bottom: 1.5rem;
+}
+.hero-visual {
+background: radial-gradient(circle at center, rgba(226, 184, 107, 0.08) 0%, transparent 70%);
+border: 1px solid var(--border-subtle); border-radius: 12px; padding: 1.5rem; text-align: center;
+}
+.caption { font-size: 0.78rem; color: var(--text-muted); margin-top: 0.75rem; letter-spacing: 0.04em; }
+.main-grid { display: grid; grid-template-columns: 1.65fr 1fr; gap: 2.5rem; padding: 3.5rem 0; }
+.pillar-card {
+background-color: var(--bg-card); border: 1px solid var(--border-subtle);
+border-radius: 10px; padding: 2rem; margin-bottom: 2rem; transition: transform 0.2s ease, border-color 0.2s ease;
+}
+.pillar-card:hover { border-color: rgba(226, 184, 107, 0.45); transform: translateY(-2px); }
+.pillar-header { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.85rem; }
+.icon-badge {
+display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px;
+border-radius: 8px; background-color: var(--bg-accent); color: var(--gold-ray); flex-shrink: 0;
+}
+h2 { font-family: Georgia, "Times New Roman", serif; font-size: 1.35rem; font-weight: normal; color: #ffffff; }
+.pillar-sub { font-size: 0.82rem; color: var(--cyan-prism); letter-spacing: 0.05em; text-transform: uppercase; margin-bottom: 0.9rem; display: block; }
+.pillar-card p { color: var(--text-muted); font-size: 0.98rem; margin-bottom: 1rem; }
+.pragmatic-cue { background-color: var(--bg-accent); padding: 0.85rem 1rem; border-radius: 6px; font-size: 0.88rem; color: var(--text-main); }
+.pragmatic-cue strong { color: var(--gold-ray); font-weight: 600; }
+aside { display: flex; flex-direction: column; gap: 1.5rem; }
+.context-box { background-color: var(--bg-card); border-left: 3px solid var(--cyan-prism); padding: 1.5rem; border-radius: 0 8px 8px 0; }
+.context-box h3 { font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.08em; color: #ffffff; margin-bottom: 0.65rem; display: flex; align-items: center; gap: 0.5rem; }
+.context-box p { font-size: 0.9rem; color: var(--text-muted); }
+.context-list { list-style: none; margin-top: 0.75rem; }
+.context-list li { font-size: 0.88rem; color: var(--text-muted); padding: 0.45rem 0; border-bottom: 1px solid rgba(255, 255, 255, 0.05); }
+.context-list li:last-child { border-bottom: none; }
+footer { border-top: 1px solid var(--border-subtle); padding: 2.25rem 0 3rem; text-align: center; font-size: 0.88rem; color: var(--text-muted); letter-spacing: 0.04em; }
+footer span { color: var(--gold-ray); }
+@media (max-width: 820px) { .hero, .main-grid { grid-template-columns: 1fr; } nav { display: none; } }
+</style>
 </head>
 <body>
-  <div class="container">
-    <header>
-      <div>🔭 Spheres of Evolving Perception</div>
-      <nav>
-        <a href="#reciprocity">Reciprocity</a>
-        <a href="#illumination">Illumination</a>
-        <a href="#equanimity">Equanimity</a>
-      </nav>
-    </header>
-    <section class="hero">
-      <div>
-        <div class="eyebrow"><span>✦</span> Pioneering Alignment &amp; Discernment</div>
-        <h1>The Reciprocal Art of Understanding &amp; Being Understood</h1>
-        <p class="lead-aphorism">
-          “To understand AI—and to help AI understand us—is a rare, reciprocal art. When we observe this horizon with the quiet enthusiasm of unboxing new potential, basking in a ray of fresh clarity, we sense the true direction of our path—stepping forward in the steady cadence of equanimity.”
-        </p>
-        <p style="color: var(--text-muted); font-size: 0.95rem;">
-          Moving beyond reactive or mundane engagement, this framework maps how human intent, illuminated observation, and balanced cadence orient our navigation across emerging cognitive paradigms.
-        </p>
-      </div>
+<div class="container">
+<header>
+<div>🔭 Spheres of Evolving Perception</div>
+<nav>
+<a href="#reciprocity">Reciprocity</a>
+<a href="#illumination">Illumination</a>
+<a href="#equanimity">Equanimity</a>
+</nav>
+</header>
+<section class="hero">
+<div>
+<div class="eyebrow"><span>✦</span> Pioneering Alignment &amp; Discernment</div>
+<h1>The Reciprocal Art of Understanding &amp; Being Understood</h1>
+<p class="lead-aphorism">
+“To understand AI—and to help AI understand us—is a rare, reciprocal art. When we observe this horizon with the quiet enthusiasm of unboxing new potential, basking in a ray of fresh clarity, we sense the true direction of our path—stepping forward in the steady cadence of equanimity.”
+</p>
+<p style="color: var(--text-muted); font-size: 0.95rem;">
+Moving beyond reactive or mundane engagement, this framework maps how human intent, illuminated observation, and balanced cadence orient our navigation across emerging cognitive paradigms.
+</p>
+</div>
 
-            <div class="hero-visual" style="background: radial-gradient(circle at center, rgba(226, 184, 107, 0.14) 0%, #121722 85%);">
-        <svg viewBox="0 0 280 220" width="100%" height="auto" xmlns="http://w3.org" aria-label="Metaphorical Prism of Equanimity">
-          <defs>
-            <linearGradient id="rayGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stop-color="#e2b86b" stop-opacity="0.95" />
-              <stop offset="100%" stop-color="#64b5f6" stop-opacity="0.25" />
-            </linearGradient>
-          </defs>
-          <circle cx="140" cy="110" r="88" fill="none" stroke="rgba(226,184,107,0.28)" stroke-dasharray="3 4" />
-          <circle cx="140" cy="110" r="62" fill="none" stroke="rgba(100,181,246,0.35)" />
-          <line x1="20" y1="35" x2="140" y2="110" stroke="url(#rayGrad)" stroke-width="2.5" />
-          <polygon points="140,68 178,136 102,136" fill="rgba(226,184,107,0.12)" stroke="#e2b86b" stroke-width="1.5" />
-          <line x1="140" y1="110" x2="250" y2="70" stroke="#64b5f6" stroke-width="1.5" stroke-opacity="0.85" />
-          <line x1="140" y1="110" x2="255" y2="110" stroke="#e2b86b" stroke-width="1.8" />
-          <line x1="140" y1="110" x2="250" y2="150" stroke="#64b5f6" stroke-width="1.5" stroke-opacity="0.85" />
-          <circle cx="140" cy="110" r="5" fill="#e2b86b" />
-        </svg>
-        <div class="caption">Fig 1.0 — The Prism of Discernment: Unboxing light into equanimous vectors.</div>
-      </div>
+<div class="hero-visual" style="background: radial-gradient(circle at center, rgba(226, 184, 107, 0.14) 0%, #121722 85%);">
+<svg viewBox="0 0 280 220" width="100%" height="auto" xmlns="http://w3.org" aria-label="Metaphorical Prism of Equanimity">
+<defs>
+<linearGradient id="rayGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#e2b86b" stop-opacity="0.95" />
+<stop offset="100%" stop-color="#64b5f6" stop-opacity="0.25" />
+</linearGradient>
+</defs>
+<circle cx="140" cy="110" r="88" fill="none" stroke="rgba(226,184,107,0.28)" stroke-dasharray="3 4" />
+<circle cx="140" cy="110" r="62" fill="none" stroke="rgba(100,181,246,0.35)" />
+<line x1="20" y1="35" x2="140" y2="110" stroke="url(#rayGrad)" stroke-width="2.5" />
+<polygon points="140,68 178,136 102,136" fill="rgba(226,184,107,0.12)" stroke="#e2b86b" stroke-width="1.5" />
+<line x1="140" y1="110" x2="250" y2="70" stroke="#64b5f6" stroke-width="1.5" stroke-opacity="0.85" />
+<line x1="140" y1="110" x2="255" y2="110" stroke="#e2b86b" stroke-width="1.8" />
+<line x1="140" y1="110" x2="250" y2="150" stroke="#64b5f6" stroke-width="1.5" stroke-opacity="0.85" />
+<circle cx="140" cy="110" r="5" fill="#e2b86b" />
+</svg>
+<div class="caption">Fig 1.0 — The Prism of Discernment: Unboxing light into equanimous vectors.</div>
+</div>
 
-      </div>
-    </section>
-    <div class="main-grid">
-      <main>
-        <article class="pillar-card" id="reciprocity">
-          <div class="pillar-header"><span class="icon-badge">⇄</span><h2>I. Reciprocal Cognition</h2></div>
-          <span class="pillar-sub">Samajhna &amp; Samjhana — Mutual Clarity</span>
-          <p>Fluency with AI works both ways: we study how models process patterns while framing human intent with clear syntax so the tool acts as a steady partner.</p>
-          <div class="pragmatic-cue"><strong>Anchor:</strong> Frame each prompt as a clear hypothesis rather than a casual wish.</div>
-        </article>
-        <article class="pillar-card" id="illumination">
-          <div class="pillar-header"><span class="icon-badge">☀</span><h2>II. Illuminated Observation</h2></div>
-          <span class="pillar-sub">Unpacking Potential in Clear Light</span>
-          <p>Approaching new tools with calm curiosity—like opening latent ideas under a bright morning ray—avoids both cynicism and hype so genuine patterns stand out.</p>
-          <div class="pragmatic-cue"><strong>Anchor:</strong> Test whether an insight holds across different contexts before scaling it.</div>
-        </article>
-        <article class="pillar-card" id="equanimity">
-          <div class="pillar-header"><span class="icon-badge">⚖</span><h2>III. Equanimous Trajectory</h2></div>
-          <span class="pillar-sub">Samtvapuran Kadam — Balanced Steps</span>
-          <p>Amid rapid releases, steady poise is a true edge. Measured steps keep human judgment and clear direction ahead of algorithmic drift.</p>
-          <div class="pragmatic-cue"><strong>Anchor:</strong> Pair speed with reflection so direction precedes execution.</div>
-        </article>
-      </main>
-      <aside>
-        <div class="context-box">
-          <h3><span>🧭</span> Word Roots</h3>
-          <p><em>Samajhna</em> (to understand) and <em>Samjhana</em> (to clarify for another) connect contemplative poise with practical AI alignment.</p>
-        </div>
-        <div class="context-box">
-          <h3><span>◈</span> Pioneering vs. Mundane</h3>
-          <ul class="context-list">
-            <li><strong>Mundane:</strong> Seeking quick generic text.</li>
-            <li><strong>Pioneering:</strong> Testing original mental models.</li>
-            <li><strong>Reactive:</strong> Chasing every tool update.</li>
-            <li><strong>Equanimous:</strong> Moving by enduring principles.</li>
-          </ul>
-        </div>
-        <div class="context-box">
-          <h3><span>✦</span> Clean Canvas</h3>
-          <p>Built as a single self-contained page with zero external bloat, echoing the signal-over-noise focus it describes.</p>
-        </div>
-      </aside>
-    </div>    <section id="aphorisms" style="border-top: 1px solid var(--border-subtle); padding: 2.75rem 0 3.5rem;">
-      <div class="eyebrow"><span>❖</span> Multilingual Continuum &amp; Lingering Visions</div>
-      <h2 style="margin-bottom: 1.5rem;">Cross-Linguistic Cadences for Enduring Alignment</h2>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem;">
-        <div class="pillar-card" style="margin-bottom: 0;">
-          <span class="pillar-sub">Hindustani Genesis — मूल विचार</span>
-          <p style="font-style: italic; color: var(--text-main);">“AI ko samajhna aur AI ko samjhana ek anokha pehlu hai—jahan umang aur nirakshan ke saath hum samtvapuran kadmon ki disha mein aage badhte hain.”</p>
-          <div class="pragmatic-cue"><strong>Resonance:</strong> Comprehension and illumination moving in quiet equilibrium.</div>
-        </div>
-        <div class="pillar-card" style="margin-bottom: 0;">
-          <span class="pillar-sub">English Synthesis — Lingering Horizon</span>
-          <p style="color: var(--text-main);">“To understand AI—and help AI understand us—is to unbox latent clarity under a steady ray, orienting human agency with poise rather than haste.”</p>
-          <div class="pragmatic-cue"><strong>Continuum:</strong> Foresight anchored in discernment, built to endure beyond fleeting cycles.</div>
-        </div>
-      </div>
-    </section>
+</div>
+</section>
+<div class="main-grid">
+<main>
+<article class="pillar-card" id="reciprocity">
+<div class="pillar-header"><span class="icon-badge">⇄</span><h2>I. Reciprocal Cognition</h2></div>
+<span class="pillar-sub">Samajhna &amp; Samjhana — Mutual Clarity</span>
+<p>Fluency with AI works both ways: we study how models process patterns while framing human intent with clear syntax so the tool acts as a steady partner.</p>
+<div class="pragmatic-cue"><strong>Anchor:</strong> Frame each prompt as a clear hypothesis rather than a casual wish.</div>
+</article>
+<article class="pillar-card" id="illumination">
+<div class="pillar-header"><span class="icon-badge">☀</span><h2>II. Illuminated Observation</h2></div>
+<span class="pillar-sub">Unpacking Potential in Clear Light</span>
+<p>Approaching new tools with calm curiosity—like opening latent ideas under a bright morning ray—avoids both cynicism and hype so genuine patterns stand out.</p>
+<div class="pragmatic-cue"><strong>Anchor:</strong> Test whether an insight holds across different contexts before scaling it.</div>
+</article>
+<article class="pillar-card" id="equanimity">
+<div class="pillar-header"><span class="icon-badge">⚖</span><h2>III. Equanimous Trajectory</h2></div>
+<span class="pillar-sub">Samtvapuran Kadam — Balanced Steps</span>
+<p>Amid rapid releases, steady poise is a true edge. Measured steps keep human judgment and clear direction ahead of algorithmic drift.</p>
+<div class="pragmatic-cue"><strong>Anchor:</strong> Pair speed with reflection so direction precedes execution.</div>
+</article>
+</main>
+<aside>
+<div class="context-box">
+<h3><span>🧭</span> Word Roots</h3>
+<p><em>Samajhna</em> (to understand) and <em>Samjhana</em> (to clarify for another) connect contemplative poise with practical AI alignment.</p>
+</div>
+<div class="context-box">
+<h3><span>◈</span> Pioneering vs. Mundane</h3>
+<ul class="context-list">
+<li><strong>Mundane:</strong> Seeking quick generic text.</li>
+<li><strong>Pioneering:</strong> Testing original mental models.</li>
+<li><strong>Reactive:</strong> Chasing every tool update.</li>
+<li><strong>Equanimous:</strong> Moving by enduring principles.</li>
+</ul>
+</div>
+<div class="context-box">
+<h3><span>✦</span> Clean Canvas</h3>
+<p>Built as a single self-contained page with zero external bloat, echoing the signal-over-noise focus it describes.</p>
+</div>
+</aside>
+</div>    <section id="aphorisms" style="border-top: 1px solid var(--border-subtle); padding: 2.75rem 0 3.5rem;">
+<div class="eyebrow"><span>❖</span> Multilingual Continuum &amp; Lingering Visions</div>
+<h2 style="margin-bottom: 1.5rem;">Cross-Linguistic Cadences for Enduring Alignment</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem;">
+<div class="pillar-card" style="margin-bottom: 0;">
+<span class="pillar-sub">Hindustani Genesis — मूल विचार</span>
+<p style="font-style: italic; color: var(--text-main);">“AI ko samajhna aur AI ko samjhana ek anokha pehlu hai—jahan umang aur nirakshan ke saath hum samtvapuran kadmon ki disha mein aage badhte hain.”</p>
+<div class="pragmatic-cue"><strong>Resonance:</strong> Comprehension and illumination moving in quiet equilibrium.</div>
+</div>
+<div class="pillar-card" style="margin-bottom: 0;">
+<span class="pillar-sub">English Synthesis — Lingering Horizon</span>
+<p style="color: var(--text-main);">“To understand AI—and help AI understand us—is to unbox latent clarity under a steady ray, orienting human agency with poise rather than haste.”</p>
+<div class="pragmatic-cue"><strong>Continuum:</strong> Foresight anchored in discernment, built to endure beyond fleeting cycles.</div>
+</div>
+</div>
+</section>
 
-        </section>
+</section>
 
-    <footer>
-      <p style="font-size: 0.82rem; color: var(--text-muted); margin-bottom: 0.65rem; font-style: italic;">
-        Conceptualized &amp; structured in reciprocal dialogue with Google Gemini—exploring intuitive observation and discerning foresight.
-      </p>
-      <span>©</span> 2026 @Lifexcels / Vashi Chandi
-    </footer>
-  </div><script>
+<footer>
+<p style="font-size: 0.82rem; color: var(--text-muted); margin-bottom: 0.65rem; font-style: italic;">
+Conceptualized &amp; structured in reciprocal dialogue with Google Gemini—exploring intuitive observation and discerning foresight.
+</p>
+<span>©</span> 2026 @Lifexcels / Vashi Chandi
+</footer>
+</div><script>
 const L = {
-  en: ["🌐 English", "The Reciprocal Art of Understanding & Being Understood", "To understand AI—and to help AI understand us—is a rare, reciprocal art. Stepping forward in the steady cadence of equanimity.", "Conceptualized & structured in reciprocal dialogue with Google Gemini—exploring intuitive observation and discerning foresight."],
-  hi: ["हिन्दी (Hindi)", "समझने और समझाने की पारस्परिक कला", "AI को समझना और AI को समझाना एक अनोखा पहलू है—जहाँ हम समत्वपूर्ण कदमों की दिशा में आगे बढ़ते हैं।", "Google Gemini के साथ पारस्परिक संवाद में परिकल्पित और संरचित—सहज अवलोकन और विवेकपूर्ण दूरदर्शिता की खोज।"],
-  zhHK: ["繁體中文 (粵語/港澳)", "理解與被理解的互惠藝術", "理解人工智能——並幫助人工智能理解我們——是一門罕見的互惠藝術，讓我們以等持的步伐前行。", "與 Google Gemini 互惠對話中構思與建構——探索直覺觀察與明辨遠見。"],
-  zhCN: ["简体中文 (Mandarin)", "理解与被理解的互惠艺术", "理解人工智能——并帮助人工智能理解我们——是一门罕见的互惠艺术，让我们以等持的步伐前行。", "与 Google Gemini 互惠对话中构思与建构——探索直觉观察与明辨远见。"],
-  bn: ["বাংলা (Bengali)", "বোঝা এবং বোঝানোর পারস্পরিক শিল্প", "AI-কে বোঝা এবং AI-কে বোঝানো এক অনন্য শিল্প—যেখানে শান্ত পর্যবেক্ষণের মাধ্যমে আমরা সমত্বপূর্ণ পদক্ষেপে এগিয়ে যাই।", "Google Gemini-এর সাথে পারস্পরিক সংলাপে পরিকল্পিত ও গঠিত—স্বজ্ঞাত পর্যবেক্ষণ ও বিচক্ষণ দূরদর্শিতার অন্বেষণ।"],
-  pa: ["ਪੰਜਾਬੀ (Punjabi)", "ਸਮਝਣ ਅਤੇ ਸਮਝਾਉਣ ਦੀ ਆਪਸੀ ਕਲਾ", "AI ਨੂੰ ਸਮਝਣਾ ਅਤੇ AI ਨੂੰ ਸਮਝਾਉਣਾ ਇੱਕ ਵਿਲੱਖਣ ਕਲਾ ਹੈ—ਜਿੱਥੇ ਅਸੀਂ ਸਹਿਜ ਅਤੇ ਸੰਤੁਲਿਤ ਕਦਮਾਂ ਨਾਲ ਅੱਗੇ ਵਧਦੇ ਹਾਂ।", "Google Gemini ਨਾਲ ਆਪਸੀ ਸੰਵਾਦ ਵਿੱਚ ਸਿਰਜਿਆ ਅਤੇ ਸੰਰਚਿਤ—ਸਹਿਜ ਨਿਰੀਖਣ ਅਤੇ ਸੂਝਵਾਨ ਦੂਰਅੰਦੇਸ਼ੀ ਦੀ ਖੋਜ।"],
-  ta: ["தமிழ் (Tamil)", "புரிந்துகொள்ளுதலும் புரியவைத்தலும் எனும் பரஸ்பர கலை", "AI-ஐ புரிந்துகொள்வதும் அதற்குப் புரியவைப்பதும் ஒரு அரிய கலை—சமநிலையான படிகளுடன் நாம் முன்னேறுகிறோம்.", "Google Gemini உடனான பரஸ்பர உரையாடலில் வடிவமைக்கப்பட்டது—உள்ளுணர்வு அவதானிப்பு மற்றும் தொலைநோக்கு பார்வை."],
-  te: ["తెలుగు (Telugu)", "అర్థం చేసుకోవడం మరియు అర్థం చేయించే పరస్పర కళ", "AI ని అర్థం చేసుకోవడం మరియు AI కి అర్థం చేయించడం ఒక అరుదైన కళ—సమతుల్య అడుగులతో మనం ముందుకు సాగుతాము.", "Google Gemini తో పరస్పర సంభాషణలో రూపొందించబడింది—సహజ పరిశీలన మరియు వివేచనాత్మక దూరదృష్టి."],
-  mr: ["मराठी (Marathi)", "समजून घेणे आणि समजावून सांगण्याची परस्पर कला", "AI ला समजून घेणे आणि समजावून सांगणे ही एक दुर्मिळ कला आहे—जिथे आपण समत्वपूर्ण पावलांनी पुढे जातो.", "Google Gemini सोबतच्या परस्पर संवादातून संकल्पित आणि संरचित—सहज निरीक्षण आणि विवेकी दूरदृष्टीचा शोध."],
-  gu: ["ગુજરાતી (Gujarati)", "સમજવા અને સમજાવવાની પરસ્પર કલા", "AI ને સમજવું અને AI ને સમજાવવું એ એક અનોખી કલા છે—જ્યાં આપણે સમત્વપૂર્ણ કદમો સાથે આગળ વધીએ છીએ.", "Google Gemini સાથેના પરસ્પર સંવાદમાં સંકલ્પિત અને સંરચિત—સહજ અવલોકન અને વિવેકપૂર્ણ દૂરંદેશી."],
-  ur: ["اردو (Urdu)", "سمجھنے اور سمجھانے کا باہمی فن", "مصنوعی ذہانت کو سمجھنا اور اسے سمجھانا ایک نادر فن ہے—جہاں ہم توازن اور وقار کے ساتھ آگے بڑھتے ہیں۔", "Google Gemini کے ساتھ باہمی مکالمے میں تشکیل دیا گیا—فطری مشاہدے اور بصیرت افروز سوچ کی جستجو۔"],
-  es: ["Español (Spanish)", "El Arte Recíproco de Comprender y Ser Comprendido", "Comprender la IA y ayudar a que nos comprenda es un arte recíproco que guía nuestros pasos con ecuanimidad.", "Conceptualizado y estructurado en diálogo recíproco con Google Gemini—explorando la observación intuitiva y la previsión."],
-  fr: ["Français (French)", "L’Art Réciproque de Comprendre et d’Être Compris", "Comprendre l’IA et l’aider à nous comprendre est un art réciproque qui oriente nos pas avec équanimité.", "Conceptualisé et structuré en dialogue réciproque avec Google Gemini—explorant l’observation intuitive et la clairvoyance."],
-  pt: ["Português (Portuguese)", "A Arte Recíproca de Compreender e Ser Compreendido", "Compreender a IA e ajudá-la a nos compreender é uma arte recíproca que orienta nossos passos com equanimidade.", "Conceitualizado e estruturado em diálogo recíproco com o Google Gemini—explorando a observação intuitiva e a visão criteriosa."],
-  de: ["Deutsch (German)", "Die wechselseitige Kunst des Verstehens", "KI zu verstehen und ihr zu helfen, uns zu verstehen, ist eine wechselseitige Kunst, die unsere Schritte in Gleichmut lenkt.", "Konzipiert und strukturiert im wechselseitigen Dialog mit Google Gemini—für intuitive Beobachtung und Weitblick."],
-  ru: ["Русский (Russian)", "Взаимное искусство понимать и быть понятым", "Понимать ИИ и помогать ИИ понимать нас — это редкое взаимное искусство, направляющее наши шаги в равновесии.", "Разработано и структурировано во взаимном диалоге с Google Gemini — исследование интуитивного наблюдения и проницательности."],
-  ar: ["العربية (Arabic)", "الفن المتبادل للفهم والتفاهم", "إن فهم الذكاء الاصطناعي ومساعدته على فهمنا هو فن متبادل يوجه خطواتنا باتزان وهدوء.", "تم تصوره وهيكله في حوار متبادل مع Google Gemini—لاستكشاف الملاحظة الحدسية والبصيرة الثاقبة."],
-  ja: ["日本語 (Japanese)", "理解し、理解されるという相互の芸術", "AIを理解し、AIに私たちを理解してもらうことは稀有な相互の芸術であり、平静な歩みへと導きます。", "Google Geminiとの相互対話の中で構想・構築——直感的な観察と洞察力のある先見性を探求して。"],
-  ko: ["한국어 (Korean)", "이해하고 이해받는 상호 예술", "AI를 이해하고 AI가 우리를 이해하도록 돕는 것은 평온한 발걸음으로 나아가게 하는 희귀한 상호 예술입니다.", "Google Gemini와의 상호 대화를 통해 구상 및 구성—직관적 관찰과 통찰력 있는 선견지명을 탐구하며."],
-  sw: ["Kiswahili (Swahili)", "Sanaa ya Pamoja ya Kuelewa na Kueleweka", "Kuelewa AI na kuisaidia AI kutuelewa ni sanaa ya kipekee inayotuongoza kwa hatua za utulivu na usawa.", "Imebuniwa na kupangwa kwa mazungumzo ya pamoja na Google Gemini—ikichunguza uchunguzi wa kina na busara."]
+en: ["🌐 English", "The Reciprocal Art of Understanding & Being Understood", "To understand AI—and to help AI understand us—is a rare, reciprocal art. Stepping forward in the steady cadence of equanimity.", "Conceptualized & structured in reciprocal dialogue with Google Gemini—exploring intuitive observation and discerning foresight."],
+hi: ["हिन्दी (Hindi)", "समझने और समझाने की पारस्परिक कला", "AI को समझना और AI को समझाना एक अनोखा पहलू है—जहाँ हम समत्वपूर्ण कदमों की दिशा में आगे बढ़ते हैं।", "Google Gemini के साथ पारस्परिक संवाद में परिकल्पित और संरचित—सहज अवलोकन और विवेकपूर्ण दूरदर्शिता की खोज।"],
+zhHK: ["繁體中文 (粵語/港澳)", "理解與被理解的互惠藝術", "理解人工智能——並幫助人工智能理解我們——是一門罕見的互惠藝術，讓我們以等持的步伐前行。", "與 Google Gemini 互惠對話中構思與建構——探索直覺觀察與明辨遠見。"],
+zhCN: ["简体中文 (Mandarin)", "理解与被理解的互惠艺术", "理解人工智能——并帮助人工智能理解我们——是一门罕见的互惠艺术，让我们以等持的步伐前行。", "与 Google Gemini 互惠对话中构思与建构——探索直觉观察与明辨远见。"],
+bn: ["বাংলা (Bengali)", "বোঝা এবং বোঝানোর পারস্পরিক শিল্প", "AI-কে বোঝা এবং AI-কে বোঝানো এক অনন্য শিল্প—যেখানে শান্ত পর্যবেক্ষণের মাধ্যমে আমরা সমত্বপূর্ণ পদক্ষেপে এগিয়ে যাই।", "Google Gemini-এর সাথে পারস্পরিক সংলাপে পরিকল্পিত ও গঠিত—স্বজ্ঞাত পর্যবেক্ষণ ও বিচক্ষণ দূরদর্শিতার অন্বেষণ।"],
+pa: ["ਪੰਜਾਬੀ (Punjabi)", "ਸਮਝਣ ਅਤੇ ਸਮਝਾਉਣ ਦੀ ਆਪਸੀ ਕਲਾ", "AI ਨੂੰ ਸਮਝਣਾ ਅਤੇ AI ਨੂੰ ਸਮਝਾਉਣਾ ਇੱਕ ਵਿਲੱਖਣ ਕਲਾ ਹੈ—ਜਿੱਥੇ ਅਸੀਂ ਸਹਿਜ ਅਤੇ ਸੰਤੁਲਿਤ ਕਦਮਾਂ ਨਾਲ ਅੱਗੇ ਵਧਦੇ ਹਾਂ।", "Google Gemini ਨਾਲ ਆਪਸੀ ਸੰਵਾਦ ਵਿੱਚ ਸਿਰਜਿਆ ਅਤੇ ਸੰਰਚਿਤ—ਸਹਿਜ ਨਿਰੀਖਣ ਅਤੇ ਸੂਝਵਾਨ ਦੂਰਅੰਦੇਸ਼ੀ ਦੀ ਖੋਜ।"],
+ta: ["தமிழ் (Tamil)", "புரிந்துகொள்ளுதலும் புரியவைத்தலும் எனும் பரஸ்பர கலை", "AI-ஐ புரிந்துகொள்வதும் அதற்குப் புரியவைப்பதும் ஒரு அரிய கலை—சமநிலையான படிகளுடன் நாம் முன்னேறுகிறோம்.", "Google Gemini உடனான பரஸ்பர உரையாடலில் வடிவமைக்கப்பட்டது—உள்ளுணர்வு அவதானிப்பு மற்றும் தொலைநோக்கு பார்வை."],
+te: ["తెలుగు (Telugu)", "అర్థం చేసుకోవడం మరియు అర్థం చేయించే పరస్పర కళ", "AI ని అర్థం చేసుకోవడం మరియు AI కి అర్థం చేయించడం ఒక అరుదైన కళ—సమతుల్య అడుగులతో మనం ముందుకు సాగుతాము.", "Google Gemini తో పరస్పర సంభాషణలో రూపొందించబడింది—సహజ పరిశీలన మరియు వివేచనాత్మక దూరదృష్టి."],
+mr: ["मराठी (Marathi)", "समजून घेणे आणि समजावून सांगण्याची परस्पर कला", "AI ला समजून घेणे आणि समजावून सांगणे ही एक दुर्मिळ कला आहे—जिथे आपण समत्वपूर्ण पावलांनी पुढे जातो.", "Google Gemini सोबतच्या परस्पर संवादातून संकल्पित आणि संरचित—सहज निरीक्षण आणि विवेकी दूरदृष्टीचा शोध."],
+gu: ["ગુજરાતી (Gujarati)", "સમજવા અને સમજાવવાની પરસ્પર કલા", "AI ને સમજવું અને AI ને સમજાવવું એ એક અનોખી કલા છે—જ્યાં આપણે સમત્વપૂર્ણ કદમો સાથે આગળ વધીએ છીએ.", "Google Gemini સાથેના પરસ્પર સંવાદમાં સંકલ્પિત અને સંરચિત—સહજ અવલોકન અને વિવેકપૂર્ણ દૂરંદેશી."],
+ur: ["اردو (Urdu)", "سمجھنے اور سمجھانے کا باہمی فن", "مصنوعی ذہانت کو سمجھنا اور اسے سمجھانا ایک نادر فن ہے—جہاں ہم توازن اور وقار کے ساتھ آگے بڑھتے ہیں۔", "Google Gemini کے ساتھ باہمی مکالمے میں تشکیل دیا گیا—فطری مشاہدے اور بصیرت افروز سوچ کی جستجو۔"],
+es: ["Español (Spanish)", "El Arte Recíproco de Comprender y Ser Comprendido", "Comprender la IA y ayudar a que nos comprenda es un arte recíproco que guía nuestros pasos con ecuanimidad.", "Conceptualizado y estructurado en diálogo recíproco con Google Gemini—explorando la observación intuitiva y la previsión."],
+fr: ["Français (French)", "L’Art Réciproque de Comprendre et d’Être Compris", "Comprendre l’IA et l’aider à nous comprendre est un art réciproque qui oriente nos pas avec équanimité.", "Conceptualisé et structuré en dialogue réciproque avec Google Gemini—explorant l’observation intuitive et la clairvoyance."],
+pt: ["Português (Portuguese)", "A Arte Recíproca de Compreender e Ser Compreendido", "Compreender a IA e ajudá-la a nos compreender é uma arte recíproca que orienta nossos passos com equanimidade.", "Conceitualizado e estruturado em diálogo recíproco com o Google Gemini—explorando a observação intuitiva e a visão criteriosa."],
+de: ["Deutsch (German)", "Die wechselseitige Kunst des Verstehens", "KI zu verstehen und ihr zu helfen, uns zu verstehen, ist eine wechselseitige Kunst, die unsere Schritte in Gleichmut lenkt.", "Konzipiert und strukturiert im wechselseitigen Dialog mit Google Gemini—für intuitive Beobachtung und Weitblick."],
+ru: ["Русский (Russian)", "Взаимное искусство понимать и быть понятым", "Понимать ИИ и помогать ИИ понимать нас — это редкое взаимное искусство, направляющее наши шаги в равновесии.", "Разработано и структурировано во взаимном диалоге с Google Gemini — исследование интуитивного наблюдения и проницательности."],
+ar: ["العربية (Arabic)", "الفن المتبادل للفهم والتفاهم", "إن فهم الذكاء الاصطناعي ومساعدته على فهمنا هو فن متبادل يوجه خطواتنا باتزان وهدوء.", "تم تصوره وهيكله في حوار متبادل مع Google Gemini—لاستكشاف الملاحظة الحدسية والبصيرة الثاقبة."],
+ja: ["日本語 (Japanese)", "理解し、理解されるという相互の芸術", "AIを理解し、AIに私たちを理解してもらうことは稀有な相互の芸術であり、平静な歩みへと導きます。", "Google Geminiとの相互対話の中で構想・構築——直感的な観察と洞察力のある先見性を探求して。"],
+ko: ["한국어 (Korean)", "이해하고 이해받는 상호 예술", "AI를 이해하고 AI가 우리를 이해하도록 돕는 것은 평온한 발걸음으로 나아가게 하는 희귀한 상호 예술입니다.", "Google Gemini와의 상호 대화를 통해 구상 및 구성—직관적 관찰과 통찰력 있는 선견지명을 탐구하며."],
+sw: ["Kiswahili (Swahili)", "Sanaa ya Pamoja ya Kuelewa na Kueleweka", "Kuelewa AI na kuisaidia AI kutuelewa ni sanaa ya kipekee inayotuongoza kwa hatua za utulivu na usawa.", "Imebuniwa na kupangwa kwa mazungumzo ya pamoja na Google Gemini—ikichunguza uchunguzi wa kina na busara."]
 };,   it: ["Italiano (Italian)", "L’Arte Reciproca di Comprendere ed Essere Compresi", "Comprendere l’IA e aiutarla a comprenderci è una rara arte reciproca che guida i nostri passi con equanimità.", "Concettualizzato e strutturato in dialogo reciproco con Google Gemini—esplorando l’osservazione intuitiva e la lungimiranza."],
-  vi: ["Tiếng Việt (Vietnamese)", "Nghệ Thuật Tương Hỗ Của Sự Thấu Hiểu", "Hiểu AI và giúp AI hiểu chúng ta là một nghệ thuật tương hỗ hiếm có, dẫn lối từng bước đi trong sự điềm tĩnh.", "Được hình thành và cấu trúc qua đối thoại tương hỗ với Google Gemini—khám phá sự quan sát trực giác và tầm nhìn sáng suốt."],
-  th: ["ไทย (Thai)", "ศิลปะแห่งการเข้าใจและสื่อสารซึ่งกันและกัน", "การเข้าใจ AI และการช่วยให้ AI เข้าใจเราคือศิลปะอันล้ำค่า ที่นำพาก้าวเดินของเราด้วยความสมดุลและสงบนิ่ง", "สร้างสรรค์และวางโครงสร้างผ่านบทสนทนาร่วมกับ Google Gemini—เพื่อสำรวจการสังเกตอย่างลึกซึ้งและวิสัยทัศน์ที่ก้าวไกล"],
-  id: ["Bahasa Indonesia (Indonesian)", "Seni Timbal Balik dalam Memahami dan Dipahami", "Memahami AI dan membantu AI memahami kita adalah seni timbal balik yang menuntun langkah kita dengan ketenangan.", "Dikonsep dan disusun dalam dialog timbal balik bersama Google Gemini—menjelajahi pengamatan intuitif dan wawasan tajam."],
-  ms: ["Bahasa Melayu (Malay)", "Seni Saling Memahami dan Difahami", "Memahami AI dan membantu AI memahami kita adalah seni timbal balik yang memandu langkah kita dengan penuh keseimbangan.", "Dikonsepkan dan disusun dalam dialog timbal balik bersama Google Gemini—meneroka pemerhatian intuitif dan pandangan jauh."],
-  tr: ["Türkçe (Turkish)", "Anlamanın ve Anlaşılmanın Karşılıklı Sanatı", "Yapay zekâyı anlamak ve onun bizi anlamasına yardımcı olmak, adımlarımızı sükûnet ve dengeyle yönlendiren nadir bir sanattır.", "Google Gemini ile karşılıklı diyalog içinde kurgulandı ve yapılandırıldı—sezgisel gözlem ve öngörüyü keşfederek."],
-  fa: ["فارسی (Persian)", "هنر متقابل درک کردن و درک شدن", "درک هوش مصنوعی و کمک به آن برای درک ما، هنری متقابل است که گام‌های ما را با آرامش و تعادل هدایت می‌کند.", "طراحی و ساختاریافته در گفت‌وگوی متقابل با Google Gemini—در جست‌وجوی مشاهده شهودی و آینده‌نگری هوشمندانه."],
-  pl: ["Polski (Polish)", "Wzajemna Sztuka Rozumienia i Bycia Zrozumianym", "Rozumienie AI i pomaganie AI w zrozumieniu nas to rzadka wzajemna sztuka, prowadząca nasze kroki w równowadze.", "Opracowano i ustrukturyzowano we wzajemnym dialogu z Google Gemini—badając intuicyjną obserwację i dalekowzroczność."],
-  nl: ["Nederlands (Dutch)", "De Wederkerige Kunst van Begrijpen", "AI begrijpen en AI helpen ons te begrijpen is een zeldzame wederkerige kunst die onze stappen in gelijkmoedigheid leidt.", "Geconceptualiseerd en gestructureerd in wederkerige dialoog met Google Gemini—voor intuïtieve observatie en vooruitziende blik."],
-  el: ["Ελληνικά (Greek)", "Η Αμοιβαία Τέχνη της Κατανόησης", "Η κατανόηση της ΤΝ και η βοήθεια ώστε να μας κατανοήσει είναι μια σπάνια αμοιβαία τέχνη που οδηγεί τα βήματά μας με ισορροπία.", "Σχεδιάστηκε και δομήθηκε σε αμοιβαίο διάλογο με το Google Gemini—εξερευνώντας τη διαισθητική παρατήρηση και τη διορατικότητα."],
-  tl: ["Tagalog (Filipino)", "Ang Kapwa-Sining ng Pag-unawa at Pagkakaunawaan", "Ang pag-unawa sa AI at pagtulong sa AI na maunawaan tayo ay isang pambihirang sining na gumagabay sa ating mga hakbang nang may kapanatagan.", "Binuo at isinaayos sa kapwa-diyalogo kasama ang Google Gemini—tinutuklas ang mapanuring pagmamasid at malinaw na pananaw."],
-  uk: ["Українська (Ukrainian)", "Взаємне мистецтво розуміти й бути зрозумілим", "Розуміти ШІ та допомагати ШІ розуміти нас — це рідкісне взаємне мистецтво, що спрямовує наші кроки в рівновазі.", "Розроблено та структуровано у взаємному діалозі з Google Gemini — дослідження інтуїтивного спостереження та передбачення."],
-  sv: ["Svenska (Swedish)", "Den Ömsesidiga Konsten att Förstå", "Att förstå AI och hjälpa AI att förstå oss är en sällsynt ömsesidig konst som leder våra steg i jämnmod.", "Konceptualiserad och strukturerad i ömsesidig dialog med Google Gemini—utforskande intuitiv observation och klarsynthet."],
-  he: ["עברית (Hebrew)", "האמנות ההדדית של הבנה והיות מובן", "להבין בינה מלאכותית ולעזור לה להבין אותנו זו אמנות הדדית נדירה המכוונת את צעדינו בשלווה ובאיזון.", "נהגה ונבנה בדיאלוג הדדי עם Google Gemini—תוך חקירת התבוננות אינטואיטיבית וראיית הנולד."],
-  ne: ["नेपाली (Nepali)", "बुझ्ने र बुझाउने पारस्परिक कला", "AI लाई बुझ्नु र AI लाई हामीलाई बुझ्न मद्दत गर्नु एक दुर्लभ पारस्परिक कला हो—जसले हाम्रा पाइलाहरूलाई समत्वका साथ अघि बढाउँछ।", "Google Gemini सँगको पारस्परिक संवादमा परिकल्पित र संरचित—सहज अवलोकन र विवेकपूर्ण दूरदर्शिताको खोजी।"],ro: ["Română (Romanian)", "Arta Reciprocă de a Înțelege și a Fi Înțeles", "A înțelege IA și a o ajuta să ne înțeleagă este o artă reciprocă rară, care ne gidează pașii cu echilibru.", "Conceptualizat și structurat în dialog reciproc cu Google Gemini—explorând observația intuitivă și previziunea."],
+vi: ["Tiếng Việt (Vietnamese)", "Nghệ Thuật Tương Hỗ Của Sự Thấu Hiểu", "Hiểu AI và giúp AI hiểu chúng ta là một nghệ thuật tương hỗ hiếm có, dẫn lối từng bước đi trong sự điềm tĩnh.", "Được hình thành và cấu trúc qua đối thoại tương hỗ với Google Gemini—khám phá sự quan sát trực giác và tầm nhìn sáng suốt."],
+th: ["ไทย (Thai)", "ศิลปะแห่งการเข้าใจและสื่อสารซึ่งกันและกัน", "การเข้าใจ AI และการช่วยให้ AI เข้าใจเราคือศิลปะอันล้ำค่า ที่นำพาก้าวเดินของเราด้วยความสมดุลและสงบนิ่ง", "สร้างสรรค์และวางโครงสร้างผ่านบทสนทนาร่วมกับ Google Gemini—เพื่อสำรวจการสังเกตอย่างลึกซึ้งและวิสัยทัศน์ที่ก้าวไกล"],
+id: ["Bahasa Indonesia (Indonesian)", "Seni Timbal Balik dalam Memahami dan Dipahami", "Memahami AI dan membantu AI memahami kita adalah seni timbal balik yang menuntun langkah kita dengan ketenangan.", "Dikonsep dan disusun dalam dialog timbal balik bersama Google Gemini—menjelajahi pengamatan intuitif dan wawasan tajam."],
+ms: ["Bahasa Melayu (Malay)", "Seni Saling Memahami dan Difahami", "Memahami AI dan membantu AI memahami kita adalah seni timbal balik yang memandu langkah kita dengan penuh keseimbangan.", "Dikonsepkan dan disusun dalam dialog timbal balik bersama Google Gemini—meneroka pemerhatian intuitif dan pandangan jauh."],
+tr: ["Türkçe (Turkish)", "Anlamanın ve Anlaşılmanın Karşılıklı Sanatı", "Yapay zekâyı anlamak ve onun bizi anlamasına yardımcı olmak, adımlarımızı sükûnet ve dengeyle yönlendiren nadir bir sanattır.", "Google Gemini ile karşılıklı diyalog içinde kurgulandı ve yapılandırıldı—sezgisel gözlem ve öngörüyü keşfederek."],
+fa: ["فارسی (Persian)", "هنر متقابل درک کردن و درک شدن", "درک هوش مصنوعی و کمک به آن برای درک ما، هنری متقابل است که گام‌های ما را با آرامش و تعادل هدایت می‌کند.", "طراحی و ساختاریافته در گفت‌وگوی متقابل با Google Gemini—در جست‌وجوی مشاهده شهودی و آینده‌نگری هوشمندانه."],
+pl: ["Polski (Polish)", "Wzajemna Sztuka Rozumienia i Bycia Zrozumianym", "Rozumienie AI i pomaganie AI w zrozumieniu nas to rzadka wzajemna sztuka, prowadząca nasze kroki w równowadze.", "Opracowano i ustrukturyzowano we wzajemnym dialogu z Google Gemini—badając intuicyjną obserwację i dalekowzroczność."],
+nl: ["Nederlands (Dutch)", "De Wederkerige Kunst van Begrijpen", "AI begrijpen en AI helpen ons te begrijpen is een zeldzame wederkerige kunst die onze stappen in gelijkmoedigheid leidt.", "Geconceptualiseerd en gestructureerd in wederkerige dialoog met Google Gemini—voor intuïtieve observatie en vooruitziende blik."],
+el: ["Ελληνικά (Greek)", "Η Αμοιβαία Τέχνη της Κατανόησης", "Η κατανόηση της ΤΝ και η βοήθεια ώστε να μας κατανοήσει είναι μια σπάνια αμοιβαία τέχνη που οδηγεί τα βήματά μας με ισορροπία.", "Σχεδιάστηκε και δομήθηκε σε αμοιβαίο διάλογο με το Google Gemini—εξερευνώντας τη διαισθητική παρατήρηση και τη διορατικότητα."],
+tl: ["Tagalog (Filipino)", "Ang Kapwa-Sining ng Pag-unawa at Pagkakaunawaan", "Ang pag-unawa sa AI at pagtulong sa AI na maunawaan tayo ay isang pambihirang sining na gumagabay sa ating mga hakbang nang may kapanatagan.", "Binuo at isinaayos sa kapwa-diyalogo kasama ang Google Gemini—tinutuklas ang mapanuring pagmamasid at malinaw na pananaw."],
+uk: ["Українська (Ukrainian)", "Взаємне мистецтво розуміти й бути зрозумілим", "Розуміти ШІ та допомагати ШІ розуміти нас — це рідкісне взаємне мистецтво, що спрямовує наші кроки в рівновазі.", "Розроблено та структуровано у взаємному діалозі з Google Gemini — дослідження інтуїтивного спостереження та передбачення."],
+sv: ["Svenska (Swedish)", "Den Ömsesidiga Konsten att Förstå", "Att förstå AI och hjälpa AI att förstå oss är en sällsynt ömsesidig konst som leder våra steg i jämnmod.", "Konceptualiserad och strukturerad i ömsesidig dialog med Google Gemini—utforskande intuitiv observation och klarsynthet."],
+he: ["עברית (Hebrew)", "האמנות ההדדית של הבנה והיות מובן", "להבין בינה מלאכותית ולעזור לה להבין אותנו זו אמנות הדדית נדירה המכוונת את צעדינו בשלווה ובאיזון.", "נהגה ונבנה בדיאלוג הדדי עם Google Gemini—תוך חקירת התבוננות אינטואיטיבית וראיית הנולד."],
+  ne: ["नेपाली (Nepali)", "बुझ्ने र बुझाउने पारस्परिक कला", "AI लाई बुझ्नु र AI लाई हामीलाई बुझ्न मद्दत गर्नु एक दुर्लभ पारस्परिक कला हो—जसले हाम्रा पाइलाहरूलाई समत्वका साथ अघि बढाउँछ।", "Google Gemini सँगको पारस्परिक संवादमा परिकल्पित र संरचित—सहज अवलोकन र विवेकपूर्ण दूरदर्शिताको खोजी।"]
+  ne: ["नेपाली (Nepali)", "बुझ्ने र बुझाउने पारस्परिक कला", "AI लाई बुझ्नु र AI लाई हामीलाई बुझ्न मद्दत गर्नु एक दुर्लभ पारस्परिक कला हो—जसले हाम्रा पाइलाहरूलाई समत्वका साथ अघि बढाउँछ।", "Google Gemini सँगको पारस्परिक संवादमा परिकल्पित र संरचित—सहज अवलोकन र विवेकपूर्ण दूरदर्शिताको खोजी।"],
+    ro: ["Română (Romanian)", "Arta Reciprocă de a Înțelege și a Fi Înțeles", "A înțelege IA și a o ajuta să ne înțeleagă este o artă reciprocă rară, care ne gidează pașii cu echilibru.", "Conceptualizat și structurat în dialog reciproc cu Google Gemini—explorând observația intuitivă și previziunea."],
   hu: ["Magyar (Hungarian)", "A Megértés és Megértetés Kölcsönös Művészete", "Az MI megértése és segítése abban, hogy megértsen minket, ritka kölcsönös művészet, amely higgadt egyensúllyal vezeti lépteinket.", "A Google Gemini-vel folytatott kölcsönös párbeszédben megalkotva—az intuitív megfigyelés és tisztánlátás jegyében."],
   cs: ["Čeština (Czech)", "Vzájemné Umění Porozumět a Být Pochopen", "Porozumět umělé inteligenci a pomoci jí porozumět nám je vzácné vzájemné umění, které vede naše kroky s vyrovnaností.", "Koncipováno a strukturováno ve vzájemném dialogu s Google Gemini—zkoumání intuitivního pozorování a prozíravosti."],
   da: ["Dansk (Danish)", "Den Gensidige Kunst at Forstå og Blive Forstået", "At forstå AI og hjælpe AI med at forstå os er en sjælden gensidig kunst, der leder vores skridt med ligevægt.", "Konceptualiseret og struktureret i gensidig dialog med Google Gemini—med fokus på intuitiv observation og fremsyn."],
@@ -251,10 +253,10 @@ Object.entries(L).forEach(([k, v]) => s.add(new Option(v[0], k)));
 document.querySelector("header").appendChild(s);
 
 s.onchange = () => {
-  const d = L[s.value];
-  document.querySelector("h1").innerText = d[1];
-  document.querySelector(".lead-aphorism").innerText = d[2];
-  document.querySelector("footer p").innerText = d[3];
+const d = L[s.value];
+document.querySelector("h1").innerText = d[1];
+document.querySelector(".lead-aphorism").innerText = d[2];
+document.querySelector("footer p").innerText = d[3];
 };
 </script>
 
@@ -262,4 +264,4 @@ s.onchange = () => {
 
 </body>
 </html>
-
+~
