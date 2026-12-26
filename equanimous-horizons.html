@@ -142,4 +142,17 @@
   <span>©</span> 2026 @Lifexcels / Vashi Chandi
 </footer>
 </div>
+  <script>
+const L={en:["🌐 English","Reciprocal Understanding","AI clarity grows through steady dialogue."],hi:["हिन्दी","पारस्परिक समझ","स्थिर संवाद से स्पष्टता बढ़ती है।"],zh:["繁體中文","互惠理解","穩健對話帶來清晰洞察。"]};
+const h=document.querySelector("header")||document.body,b=document.createElement("div");b.style.cssText="display:inline-flex;gap:6px;margin-left:0.75rem";
+const s=document.createElement("select");Object.entries(L).forEach(([k,v])=>s.add(new Option(v[0],k)));
+s.onchange=()=>{const d=L[s.value];document.querySelector("h1").innerText=d[1];document.querySelector(".lead-aphorism").innerText=d[2]};b.appendChild(s);
+let z=100,l=0;const btn=(t,f)=>{const e=document.createElement("button");e.innerText=t;e.onclick=f;b.appendChild(e);return e};
+btn("A−",()=>{z=Math.max(90,z-10);document.documentElement.style.fontSize=z+"%"});btn("A+",()=>{z=Math.min(140,z+10);document.documentElement.style.fontSize=z+"%"});
+const dBtn=btn("☀️",()=>{l=!l;document.body.style.background=l?"#f7f4eb":"#0b0e14";document.body.style.color=l?"#1c212b":"#e6eaf2";dBtn.innerText=l?"🌙":"☀️"});
+h.appendChild(b);
+</script>
+</body>
+</html>
+
 
