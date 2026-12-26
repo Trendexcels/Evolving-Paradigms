@@ -79,105 +79,122 @@
 <body>
   <div class="container">
     <header>
-      <div><a href="/" style="color: inherit; text-decoration: none;">🔭 Spheres of Evolving Perception</a></div>
+      <div><a href="/" style="color: inherit; text-decoration: none;">ð­ Spheres of Evolving Perception</a></div>
       <nav>
         <a href="#reciprocity">Reciprocity</a>
         <a href="#illumination">Illumination</a>
         <a href="#equanimity">Equanimity</a>
       </nav>
-    </header>
+    <div style="display: inline-flex; gap: 6px; margin-left: 0.75rem; flex-wrap: wrap;"><select id="langMenu" style="background: rgb(18, 23, 34); color: rgb(226, 184, 107); border: 1px solid rgb(226, 184, 107); padding: 4px 8px; border-radius: 6px; font-size: 0.8rem;">
+<option value="en|The Reciprocal Art of Understanding &amp; Being Understood|To understand AIâand to help AI understand usâis a rare, reciprocal art. Stepping forward in the steady cadence of equanimity.">ð English</option>
+<option value="hi|à¤¸à¤®à¤à¤¨à¥ à¤à¤° à¤¸à¤®à¤à¤¾à¤¨à¥ à¤à¥ à¤ªà¤¾à¤°à¤¸à¥à¤ªà¤°à¤¿à¤ à¤à¤²à¤¾|AI à¤à¥ à¤¸à¤®à¤à¤¨à¤¾ à¤à¤° AI à¤à¥ à¤¸à¤®à¤à¤¾à¤¨à¤¾ à¤à¤ à¤à¤¨à¥à¤à¤¾ à¤ªà¤¹à¤²à¥ à¤¹à¥âà¤à¤¹à¤¾à¤ à¤¹à¤® à¤¸à¤®à¤¤à¥à¤µà¤ªà¥à¤°à¥à¤£ à¤à¤¦à¤®à¥à¤ à¤à¥ à¤¦à¤¿à¤¶à¤¾ à¤®à¥à¤ à¤à¤à¥ à¤¬à¤¢à¤¼à¤¤à¥ à¤¹à¥à¤à¥¤">à¤¹à¤¿à¤¨à¥à¤¦à¥ (Hindi)</option>
+<option value="zhHK|çè§£èè¢«çè§£çäºæ èè¡|çè§£äººå·¥æºè½ââä¸¦å¹«å©äººå·¥æºè½çè§£æåââæ¯ä¸éç½è¦çäºæ èè¡ï¼è®æåä»¥ç­æçæ­¥ä¼åè¡ã">ç¹é«ä¸­æ (ç²µèª/æ¸¯æ¾³)</option>
+<option value="zhCN|çè§£ä¸è¢«çè§£çäºæ èºæ¯|çè§£äººå·¥æºè½ââå¹¶å¸®å©äººå·¥æºè½çè§£æä»¬ââæ¯ä¸é¨ç½è§çäºæ èºæ¯ï¼è®©æä»¬ä»¥ç­æçæ­¥ä¼åè¡ã">ç®ä½ä¸­æ (Mandarin)</option>
+<option value="bn|à¦¬à§à¦à¦¾ à¦à¦¬à¦ à¦¬à§à¦à¦¾à¦¨à§à¦° à¦ªà¦¾à¦°à¦¸à§à¦ªà¦°à¦¿à¦ à¦¶à¦¿à¦²à§à¦ª|AI-à¦à§ à¦¬à§à¦à¦¾ à¦à¦¬à¦ AI-à¦à§ à¦¬à§à¦à¦¾à¦¨à§ à¦à¦ à¦à¦¨à¦¨à§à¦¯ à¦¶à¦¿à¦²à§à¦ªâà¦¯à§à¦à¦¾à¦¨à§ à¦¶à¦¾à¦¨à§à¦¤ à¦ªà¦°à§à¦¯à¦¬à§à¦à§à¦·à¦£à§à¦° à¦®à¦¾à¦§à§à¦¯à¦®à§ à¦à¦®à¦°à¦¾ à¦¸à¦®à¦¤à§à¦¬à¦ªà§à¦°à§à¦£ à¦ªà¦¦à¦à§à¦·à§à¦ªà§ à¦à¦à¦¿à¦¯à¦¼à§ à¦¯à¦¾à¦à¥¤">à¦¬à¦¾à¦à¦²à¦¾ (Bengali)</option>
+<option value="pa|à¨¸à¨®à¨à¨£ à¨à¨¤à© à¨¸à¨®à¨à¨¾à¨à¨£ à¨¦à© à¨à¨ªà¨¸à© à¨à¨²à¨¾|AI à¨¨à©à©° à¨¸à¨®à¨à¨£à¨¾ à¨à¨¤à© AI à¨¨à©à©° à¨¸à¨®à¨à¨¾à¨à¨£à¨¾ à¨à©±à¨ à¨µà¨¿à¨²à©±à¨à¨£ à¨à¨²à¨¾ à¨¹à©âà¨à¨¿à©±à¨¥à© à¨à¨¸à©à¨ à¨¸à¨¹à¨¿à¨ à¨à¨¤à© à¨¸à©°à¨¤à©à¨²à¨¿à¨¤ à¨à¨¦à¨®à¨¾à¨ à¨¨à¨¾à¨² à¨à©±à¨à© à¨µà¨§à¨¦à© à¨¹à¨¾à¨à¥¤">à¨ªà©°à¨à¨¾à¨¬à© (Punjabi)</option>
+<option value="ta|à®ªà¯à®°à®¿à®¨à¯à®¤à¯à®à¯à®³à¯à®³à¯à®¤à®²à¯à®®à¯ à®ªà¯à®°à®¿à®¯à®µà¯à®¤à¯à®¤à®²à¯à®®à¯ à®à®©à¯à®®à¯ à®ªà®°à®¸à¯à®ªà®° à®à®²à¯|AI-à® à®ªà¯à®°à®¿à®¨à¯à®¤à¯à®à¯à®³à¯à®µà®¤à¯à®®à¯ à®à®¤à®±à¯à®à¯à®ªà¯ à®ªà¯à®°à®¿à®¯à®µà¯à®ªà¯à®ªà®¤à¯à®®à¯ à®à®°à¯ à®à®°à®¿à®¯ à®à®²à¯âà®à®®à®¨à®¿à®²à¯à®¯à®¾à®© à®ªà®à®¿à®à®³à¯à®à®©à¯ à®¨à®¾à®®à¯ à®®à¯à®©à¯à®©à¯à®±à¯à®à®¿à®±à¯à®®à¯à¥¤">à®¤à®®à®¿à®´à¯ (Tamil)</option>
+<option value="te|à°à°°à±à°¥à° à°à±à°¸à±à°à±à°µà°¡à° à°®à°°à°¿à°¯à± à°à°°à±à°¥à° à°à±à°¯à°¿à°à°à± à°ªà°°à°¸à±à°ªà°° à°à°³|AI à°¨à°¿ à°à°°à±à°¥à° à°à±à°¸à±à°à±à°µà°¡à° à°®à°°à°¿à°¯à± AI à°à°¿ à°à°°à±à°¥à° à°à±à°¯à°¿à°à°à°¡à° à°à° à°à°°à±à°¦à±à°¨ à°à°³âà°¸à°®à°¤à±à°²à±à°¯ à°à°¡à±à°à±à°²à°¤à± à°®à°¨à° à°®à±à°à°¦à±à°à± à°¸à°¾à°à±à°¤à°¾à°®à±à¥¤">à°¤à±à°²à±à°à± (Telugu)</option>
+<option value="mr|à¤¸à¤®à¤à¥à¤¨ à¤à¥à¤£à¥ à¤à¤£à¤¿ à¤¸à¤®à¤à¤¾à¤µà¥à¤¨ à¤¸à¤¾à¤à¤à¤£à¥à¤¯à¤¾à¤à¥ à¤ªà¤°à¤¸à¥à¤ªà¤° à¤à¤²à¤¾|AI à¤²à¤¾ à¤¸à¤®à¤à¥à¤¨ à¤à¥à¤£à¥ à¤à¤£à¤¿ AI à¤²à¤¾ à¤¸à¤®à¤à¤¾à¤µà¥à¤¨ à¤¸à¤¾à¤à¤à¤£à¥ à¤¹à¥ à¤à¤ à¤¦à¥à¤°à¥à¤®à¤¿à¤³ à¤à¤²à¤¾ à¤à¤¹à¥âà¤à¤¿à¤¥à¥ à¤à¤ªà¤£ à¤¸à¤®à¤¤à¥à¤µà¤ªà¥à¤°à¥à¤£ à¤ªà¤¾à¤µà¤²à¤¾à¤à¤¨à¥ à¤ªà¥à¤¢à¥ à¤à¤¾à¤¤à¥à¥¤">à¤®à¤°à¤¾à¤ à¥ (Marathi)</option>
+<option value="gu|àª¸àª®àªàªµàª¾ àªàª¨à« àª¸àª®àªàª¾àªµàªµàª¾àª¨à« àªªàª°àª¸à«àªªàª° àªàª²àª¾|AI àª¨à« àª¸àª®àªàªµà«àª àªàª¨à« AI àª¨à« àª¸àª®àªàª¾àªµàªµà«àª àª àªàª àªàª¨à«àªà« àªàª²àª¾ àªà«âàªà«àª¯àª¾àª àªàªªàª£à« àª¸àª®àª¤à«àªµàªªà«àª°à«àª£ àªàª¦àª®à« àª¸àª¾àª¥à« àªàªàª³ àªµàª§à«àª àªà«àªà¥¤">àªà«àªàª°àª¾àª¤à« (Gujarati)</option>
+<option value="ur|Ø³ÙØ¬Ú¾ÙÛ Ø§ÙØ± Ø³ÙØ¬Ú¾Ø§ÙÛ Ú©Ø§ Ø¨Ø§ÛÙÛ ÙÙ|ÙØµÙÙØ¹Û Ø°ÛØ§ÙØª Ú©Ù Ø³ÙØ¬Ú¾ÙØ§ Ø§ÙØ± Ø§Ø³Û Ø³ÙØ¬Ú¾Ø§ÙØ§ Ø§ÛÚ© ÙØ§Ø¯Ø± ÙÙ ÛÛâØ¬ÛØ§Úº ÛÙ ØªÙØ§Ø²Ù Ø§ÙØ± ÙÙØ§Ø± Ú©Û Ø³Ø§ØªÚ¾ Ø¢Ú¯Û Ø¨ÚÚ¾ØªÛ ÛÛÚºÛ">Ø§Ø±Ø¯Ù (Urdu)</option>
+<option value="es|El Arte RecÃ­proco de Comprender y Ser Comprendido|Comprender la IA y ayudar a que nos comprenda es un arte recÃ­proco que guÃ­a nuestros pasos con ecuanimidad.">EspaÃ±ol (Spanish)</option>
+<option value="fr|LâArt RÃ©ciproque de Comprendre et dâÃtre Compris|Comprendre lâIA et lâaider Ã  nous comprendre est un art rÃ©ciproque qui oriente nos pas avec Ã©quanimitÃ©.">FranÃ§ais (French)</option>
+<option value="pt|A Arte RecÃ­proca de Compreender e Ser Comprendido|Compreender a IA e ajudÃ¡-la a nos compreender Ã© uma arte recÃ­proca que orienta nossos passos com equanimidade.">PortuguÃªs (Portuguese)</option>
+<option value="de|Die wechselseitige Kunst des Verstehens|KI zu verstehen und ihr zu helfen, uns zu verstehen, ist eine wechselseitige Kunst, die unsere Schritte in Gleichmut lenkt.">Deutsch (German)</option>
+<option value="ru|ÐÐ·Ð°Ð¸Ð¼Ð½Ð¾Ðµ Ð¸ÑÐºÑÑÑÑÐ²Ð¾ Ð¿Ð¾Ð½Ð¸Ð¼Ð°ÑÑ Ð¸ Ð±ÑÑÑ Ð¿Ð¾Ð½ÑÑÑÐ¼|ÐÐ¾Ð½Ð¸Ð¼Ð°ÑÑ ÐÐ Ð¸ Ð¿Ð¾Ð¼Ð¾Ð³Ð°ÑÑ ÐÐ Ð¿Ð¾Ð½Ð¸Ð¼Ð°ÑÑ Ð½Ð°Ñ â ÑÑÐ¾ ÑÐµÐ´ÐºÐ¾Ðµ Ð²Ð·Ð°Ð¸Ð¼Ð½Ð¾Ðµ Ð¸ÑÐºÑÑÑÑÐ²Ð¾, Ð½Ð°Ð¿ÑÐ°Ð²Ð»ÑÑÑÐµÐµ Ð½Ð°ÑÐ¸ ÑÐ°Ð³Ð¸ Ð² ÑÐ°Ð²Ð½Ð¾Ð²ÐµÑÐ¸Ð¸.">Ð ÑÑÑÐºÐ¸Ð¹ (Russian)</option>
+<option value="ar|Ø§ÙÙÙ Ø§ÙÙØªØ¨Ø§Ø¯Ù ÙÙÙÙÙ ÙØ§ÙØªÙØ§ÙÙ|Ø¥Ù ÙÙÙ Ø§ÙØ°ÙØ§Ø¡ Ø§ÙØ§ØµØ·ÙØ§Ø¹Ù ÙÙØ³Ø§Ø¹Ø¯ØªÙ Ø¹ÙÙ ÙÙÙÙØ§ ÙÙ ÙÙ ÙØªØ¨Ø§Ø¯Ù ÙÙØ¬Ù Ø®Ø·ÙØ§ØªÙØ§ Ø¨Ø§ØªØ²Ø§Ù ÙÙØ¯ÙØ¡.">Ø§ÙØ¹Ø±Ø¨ÙØ© (Arabic)</option>
+<option value="ja|çè§£ããçè§£ãããã¨ããç¸äºã®è¸è¡|AIãçè§£ããAIã«ç§ãã¡ãçè§£ãã¦ããããã¨ã¯ç¨æãªç¸äºã®è¸è¡ã§ãããå¹³éãªæ­©ã¿ã¸ã¨å°ãã¾ãã">æ¥æ¬èª (Japanese)</option>
+<option value="ko|ì´í´íê³  ì´í´ë°ë ìí¸ ìì |AIë¥¼ ì´í´íê³  AIê° ì°ë¦¬ë¥¼ ì´í´íëë¡ ëë ê²ì íì¨í ë°ê±¸ìì¼ë¡ ëìê°ê² íë í¬ê·í ìí¸ ìì ìëë¤.">íêµ­ì´ (Korean)</option>
+<option value="sw|Sanaa ya Pamoja ya Kuelewa na Kueleweka|Kuelewa AI na kuisaidia AI kutuelewa ni sanaa ya kipekee inayotuongoza kwa hatua za utulivu na usawa.">Kiswahili (Swahili)</option>
+</select><button style="background: rgb(18, 23, 34); color: rgb(226, 184, 107); border: 1px solid rgb(226, 184, 107); padding: 4px 8px; border-radius: 6px; font-size: 0.8rem;">Aâ</button><button style="background: rgb(18, 23, 34); color: rgb(226, 184, 107); border: 1px solid rgb(226, 184, 107); padding: 4px 8px; border-radius: 6px; font-size: 0.8rem;">A+</button><button style="background: rgb(18, 23, 34); color: rgb(226, 184, 107); border: 1px solid rgb(226, 184, 107); padding: 4px 8px; border-radius: 6px; font-size: 0.8rem;">âï¸</button></div></header>
     <section class="hero">
       <div>
-        <div class="eyebrow"><span>✦</span> Pioneering Alignment &amp; Discernment</div>
+        <div class="eyebrow"><span>â¦</span> Pioneering Alignment &amp; Discernment</div>
         <h1>The Reciprocal Art of Understanding &amp; Being Understood</h1>
-        <p class="lead-aphorism">“To understand AI—and to help AI understand us—is a rare, reciprocal art. Stepping forward in the steady cadence of equanimity.”</p>
+        <p class="lead-aphorism">âTo understand AIâand to help AI understand usâis a rare, reciprocal art. Stepping forward in the steady cadence of equanimity.â</p>
         <p style="color: var(--text-muted); font-size: 0.95rem;">Moving beyond reactive engagement, this framework maps how human intent, illuminated observation, and balanced cadence orient our path.</p>
             <div class="hero-visual">
         <svg viewBox="0 0 280 220" width="100%" height="auto" aria-label="Metaphorical Prism of Equanimity">
-          <circle cx="140" cy="110" r="88" fill="none" stroke="rgba(226,184,107,0.28)" stroke-dasharray="3 4" />
-          <circle cx="140" cy="110" r="62" fill="none" stroke="rgba(100,181,246,0.35)" />
-          <polygon points="140,68 178,136 102,136" fill="rgba(226,184,107,0.12)" stroke="#e2b86b" stroke-width="1.5" />
-          <line x1="20" y1="35" x2="140" y2="110" stroke="#e2b86b" stroke-width="2" />
-          <line x1="140" y1="110" x2="250" y2="70" stroke="#64b5f6" stroke-width="1.5" stroke-opacity="0.85" />
-          <line x1="140" y1="110" x2="255" y2="110" stroke="#e2b86b" stroke-width="1.8" />
-          <line x1="140" y1="110" x2="250" y2="150" stroke="#64b5f6" stroke-width="1.5" stroke-opacity="0.85" />
-          <circle cx="140" cy="110" r="5" fill="#e2b86b" />
+          <circle cx="140" cy="110" r="88" fill="none" stroke="rgba(226,184,107,0.28)" stroke-dasharray="3 4"></circle>
+          <circle cx="140" cy="110" r="62" fill="none" stroke="rgba(100,181,246,0.35)"></circle>
+          <polygon points="140,68 178,136 102,136" fill="rgba(226,184,107,0.12)" stroke="#e2b86b" stroke-width="1.5"></polygon>
+          <line x1="20" y1="35" x2="140" y2="110" stroke="#e2b86b" stroke-width="2"></line>
+          <line x1="140" y1="110" x2="250" y2="70" stroke="#64b5f6" stroke-width="1.5" stroke-opacity="0.85"></line>
+          <line x1="140" y1="110" x2="255" y2="110" stroke="#e2b86b" stroke-width="1.8"></line>
+          <line x1="140" y1="110" x2="250" y2="150" stroke="#64b5f6" stroke-width="1.5" stroke-opacity="0.85"></line>
+          <circle cx="140" cy="110" r="5" fill="#e2b86b"></circle>
         </svg>
-        <div class="caption">Fig 1.0 — The Prism of Discernment: Unboxing light into equanimous vectors.</div>
+        <div class="caption">Fig 1.0 â The Prism of Discernment: Unboxing light into equanimous vectors.</div>
       </div>
-    </section>
+    </div></section>
 <div class="main-grid">
   <main>
     <article class="pillar-card" id="reciprocity">
-      <div class="pillar-header"><span class="icon-badge">⇄</span><h2>I. Reciprocal Cognition</h2></div>
+      <div class="pillar-header"><span class="icon-badge">â</span><h2>I. Reciprocal Cognition</h2></div>
       <span class="pillar-sub">Samajhna &amp; Samjhana</span>
       <p>Fluency with AI works both ways when clear human syntax guides machine patterns.</p>
       <div class="pragmatic-cue"><strong>Anchor:</strong> Frame prompts as clear hypotheses.</div>
     </article>
     <article class="pillar-card" id="illumination">
-      <div class="pillar-header"><span class="icon-badge">☀</span><h2>II. Illuminated Observation</h2></div>
+      <div class="pillar-header"><span class="icon-badge">â</span><h2>II. Illuminated Observation</h2></div>
       <span class="pillar-sub">Clarity Without Hype</span>
       <p>Calm scrutiny under clear light separates durable patterns from fleeting noise.</p>
       <div class="pragmatic-cue"><strong>Anchor:</strong> Verify insights across contexts before scaling.</div>
     </article>
     <article class="pillar-card" id="equanimity">
-      <div class="pillar-header"><span class="icon-badge">⚖</span><h2>III. Equanimous Trajectory</h2></div>
+      <div class="pillar-header"><span class="icon-badge">â</span><h2>III. Equanimous Trajectory</h2></div>
       <span class="pillar-sub">Samtvapuran Kadam</span>
       <p>Measured steps keep human judgment ahead of rapid release cycles.</p>
       <div class="pragmatic-cue"><strong>Anchor:</strong> Let direction precede speed.</div>
     </article>
   </main>
   <aside>
-    <div class="context-box"><h3>🧭 Word Roots</h3><p><em>Samajhna</em> and <em>Samjhana</em> unite comprehension with mutual clarity.</p></div>
-    <div class="context-box"><h3>◈ Posture</h3><p>Pioneering inquiry over reactive drift.</p></div>
+    <div class="context-box"><h3>ð§­ Word Roots</h3><p><em>Samajhna</em> and <em>Samjhana</em> unite comprehension with mutual clarity.</p></div>
+    <div class="context-box"><h3>â Posture</h3><p>Pioneering inquiry over reactive drift.</p></div>
   </aside>
 </div>
 <section id="aphorisms" style="border-top: 1px solid var(--border-subtle); padding: 2.5rem 0;">
   <h2>Cross-Linguistic Cadences</h2>
-  <p style="font-style: italic; margin: 1rem 0;">“AI ko samajhna aur AI ko samjhana ek anokha pehlu hai—samtvapuran kadmon ki disha mein.”</p>
-  <p>“To understand AI—and help AI understand us—is to orient human agency with poise rather than haste.”</p>
+  <p style="font-style: italic; margin: 1rem 0;">âAI ko samajhna aur AI ko samjhana ek anokha pehlu haiâsamtvapuran kadmon ki disha mein.â</p>
+  <p>âTo understand AIâand help AI understand usâis to orient human agency with poise rather than haste.â</p>
 </section>
 <footer>
   <p style="font-size: 0.82rem; margin-bottom: 0.5rem; font-style: italic;">Conceptualized &amp; structured in reciprocal dialogue with Google Gemini.</p>
-  <span>©</span> 2026 @Lifexcels / Vashi Chandi
+  <span>Â©</span> 2026 @Lifexcels / Vashi Chandi
 </footer>
 </div>
   <script>
-const L={en:["🌐 English","Reciprocal Understanding","AI clarity grows through steady dialogue."],hi:["हिन्दी","पारस्परिक समझ","स्थिर संवाद से स्पष्टता बढ़ती है।"],zh:["繁體中文","互惠理解","穩健對話帶來清晰洞察。"]};
-const h=document.querySelector("header")||document.body,b=document.createElement("div");b.style.cssText="display:inline-flex;gap:6px;margin-left:0.75rem";
-const s=document.createElement("select");Object.entries(L).forEach(([k,v])=>s.add(new Option(v[0],k)));
-s.onchange=()=>{const d=L[s.value];document.querySelector("h1").innerText=d[1];document.querySelector(".lead-aphorism").innerText=d[2]};b.appendChild(s);
-let z=100,l=0;const btn=(t,f)=>{const e=document.createElement("button");e.innerText=t;e.onclick=f;b.appendChild(e);return e};
 const h=document.querySelector("header")||document.body,b=document.createElement("div");b.style.cssText="display:inline-flex;gap:6px;margin-left:0.75rem;flex-wrap:wrap;";
 const s=document.createElement("select");s.id="langMenu";s.style.cssText="background:#121722;color:#e2b86b;border:1px solid #e2b86b;padding:4px 8px;border-radius:6px;font-size:0.8rem;";
 s.innerHTML=`
-<option value="en|The Reciprocal Art of Understanding & Being Understood|To understand AI—and to help AI understand us—is a rare, reciprocal art. Stepping forward in the steady cadence of equanimity.">🌐 English</option>
-<option value="hi|समझने और समझाने की पारस्परिक कला|AI को समझना और AI को समझाना एक अनोखा पहलू है—जहाँ हम समत्वपूर्ण कदमों की दिशा में आगे बढ़ते हैं।">हिन्दी (Hindi)</option>
-<option value="zhHK|理解與被理解的互惠藝術|理解人工智能——並幫助人工智能理解我們——是一門罕見的互惠藝術，讓我們以等持的步伐前行。">繁體中文 (粵語/港澳)</option>
-<option value="zhCN|理解与被理解的互惠艺术|理解人工智能——并帮助人工智能理解我们——是一门罕见的互惠艺术，让我们以等持的步伐前行。">简体中文 (Mandarin)</option>
-<option value="bn|বোঝা এবং বোঝানোর পারস্পরিক শিল্প|AI-কে বোঝা এবং AI-কে বোঝানো এক অনন্য শিল্প—যেখানে শান্ত পর্যবেক্ষণের মাধ্যমে আমরা সমত্বপূর্ণ পদক্ষেপে এগিয়ে যাই।">বাংলা (Bengali)</option>
-<option value="pa|ਸਮਝਣ ਅਤੇ ਸਮਝਾਉਣ ਦੀ ਆਪਸੀ ਕਲਾ|AI ਨੂੰ ਸਮਝਣਾ ਅਤੇ AI ਨੂੰ ਸਮਝਾਉਣਾ ਇੱਕ ਵਿਲੱਖਣ ਕਲਾ ਹੈ—ਜਿੱਥੇ ਅਸੀਂ ਸਹਿਜ ਅਤੇ ਸੰਤੁਲਿਤ ਕਦਮਾਂ ਨਾਲ ਅੱਗੇ ਵਧਦੇ ਹਾਂ।">ਪੰਜਾਬੀ (Punjabi)</option>
-<option value="ta|புரிந்துகொள்ளுதலும் புரியவைத்தலும் எனும் பரஸ்பர கலை|AI-ஐ புரிந்துகொள்வதும் அதற்குப் புரியவைப்பதும் ஒரு அரிய கலை—சமநிலையான படிகளுடன் நாம் முன்னேறுகிறோம்।">தமிழ் (Tamil)</option>
-<option value="te|అర్థం చేసుకోవడం మరియు అర్థం చేయించే పరస్పర కళ|AI ని అర్థం చేసుకోవడం మరియు AI కి అర్థం చేయించడం ఒక అరుదైన కళ—సమతుల్య అడుగులతో మనం ముందుకు సాగుతాము।">తెలుగు (Telugu)</option>
-<option value="mr|समजून घेणे आणि समजावून सांगण्याची परस्पर कला|AI ला समजून घेणे आणि AI ला समजावून सांगणे ही एक दुर्मिळ कला आहे—जिथे आपण समत्वपूर्ण पावलांनी पुढे जातो।">मराठी (Marathi)</option>
-<option value="gu|સમજવા અને સમજાવવાની પરસ્પર કલા|AI ને સમજવું અને AI ને સમજાવવું એ એક અનોખી કલા છે—જ્યાં આપણે સમત્વપૂર્ણ કદમો સાથે આગળ વધીએ છીએ।">ગુજરાતી (Gujarati)</option>
-<option value="ur|سمجھنے اور سمجھانے کا باہمی فن|مصنوعی ذہانت کو سمجھنا اور اسے سمجھانا ایک نادر فن ہے—جہاں ہم توازن اور وقار کے ساتھ آگے بڑھتے ہیں۔">اردو (Urdu)</option>
-<option value="es|El Arte Recíproco de Comprender y Ser Comprendido|Comprender la IA y ayudar a que nos comprenda es un arte recíproco que guía nuestros pasos con ecuanimidad.">Español (Spanish)</option>
-<option value="fr|L’Art Réciproque de Comprendre et d’Être Compris|Comprendre l’IA et l’aider à nous comprendre est un art réciproque qui oriente nos pas avec équanimité.">Français (French)</option>
-<option value="pt|A Arte Recíproca de Compreender e Ser Comprendido|Compreender a IA e ajudá-la a nos compreender é uma arte recíproca que orienta nossos passos com equanimidade.">Português (Portuguese)</option>
+<option value="en|The Reciprocal Art of Understanding & Being Understood|To understand AIâand to help AI understand usâis a rare, reciprocal art. Stepping forward in the steady cadence of equanimity.">ð English</option>
+<option value="hi|à¤¸à¤®à¤à¤¨à¥ à¤à¤° à¤¸à¤®à¤à¤¾à¤¨à¥ à¤à¥ à¤ªà¤¾à¤°à¤¸à¥à¤ªà¤°à¤¿à¤ à¤à¤²à¤¾|AI à¤à¥ à¤¸à¤®à¤à¤¨à¤¾ à¤à¤° AI à¤à¥ à¤¸à¤®à¤à¤¾à¤¨à¤¾ à¤à¤ à¤à¤¨à¥à¤à¤¾ à¤ªà¤¹à¤²à¥ à¤¹à¥âà¤à¤¹à¤¾à¤ à¤¹à¤® à¤¸à¤®à¤¤à¥à¤µà¤ªà¥à¤°à¥à¤£ à¤à¤¦à¤®à¥à¤ à¤à¥ à¤¦à¤¿à¤¶à¤¾ à¤®à¥à¤ à¤à¤à¥ à¤¬à¤¢à¤¼à¤¤à¥ à¤¹à¥à¤à¥¤">à¤¹à¤¿à¤¨à¥à¤¦à¥ (Hindi)</option>
+<option value="zhHK|çè§£èè¢«çè§£çäºæ èè¡|çè§£äººå·¥æºè½ââä¸¦å¹«å©äººå·¥æºè½çè§£æåââæ¯ä¸éç½è¦çäºæ èè¡ï¼è®æåä»¥ç­æçæ­¥ä¼åè¡ã">ç¹é«ä¸­æ (ç²µèª/æ¸¯æ¾³)</option>
+<option value="zhCN|çè§£ä¸è¢«çè§£çäºæ èºæ¯|çè§£äººå·¥æºè½ââå¹¶å¸®å©äººå·¥æºè½çè§£æä»¬ââæ¯ä¸é¨ç½è§çäºæ èºæ¯ï¼è®©æä»¬ä»¥ç­æçæ­¥ä¼åè¡ã">ç®ä½ä¸­æ (Mandarin)</option>
+<option value="bn|à¦¬à§à¦à¦¾ à¦à¦¬à¦ à¦¬à§à¦à¦¾à¦¨à§à¦° à¦ªà¦¾à¦°à¦¸à§à¦ªà¦°à¦¿à¦ à¦¶à¦¿à¦²à§à¦ª|AI-à¦à§ à¦¬à§à¦à¦¾ à¦à¦¬à¦ AI-à¦à§ à¦¬à§à¦à¦¾à¦¨à§ à¦à¦ à¦à¦¨à¦¨à§à¦¯ à¦¶à¦¿à¦²à§à¦ªâà¦¯à§à¦à¦¾à¦¨à§ à¦¶à¦¾à¦¨à§à¦¤ à¦ªà¦°à§à¦¯à¦¬à§à¦à§à¦·à¦£à§à¦° à¦®à¦¾à¦§à§à¦¯à¦®à§ à¦à¦®à¦°à¦¾ à¦¸à¦®à¦¤à§à¦¬à¦ªà§à¦°à§à¦£ à¦ªà¦¦à¦à§à¦·à§à¦ªà§ à¦à¦à¦¿à¦¯à¦¼à§ à¦¯à¦¾à¦à¥¤">à¦¬à¦¾à¦à¦²à¦¾ (Bengali)</option>
+<option value="pa|à¨¸à¨®à¨à¨£ à¨à¨¤à© à¨¸à¨®à¨à¨¾à¨à¨£ à¨¦à© à¨à¨ªà¨¸à© à¨à¨²à¨¾|AI à¨¨à©à©° à¨¸à¨®à¨à¨£à¨¾ à¨à¨¤à© AI à¨¨à©à©° à¨¸à¨®à¨à¨¾à¨à¨£à¨¾ à¨à©±à¨ à¨µà¨¿à¨²à©±à¨à¨£ à¨à¨²à¨¾ à¨¹à©âà¨à¨¿à©±à¨¥à© à¨à¨¸à©à¨ à¨¸à¨¹à¨¿à¨ à¨à¨¤à© à¨¸à©°à¨¤à©à¨²à¨¿à¨¤ à¨à¨¦à¨®à¨¾à¨ à¨¨à¨¾à¨² à¨à©±à¨à© à¨µà¨§à¨¦à© à¨¹à¨¾à¨à¥¤">à¨ªà©°à¨à¨¾à¨¬à© (Punjabi)</option>
+<option value="ta|à®ªà¯à®°à®¿à®¨à¯à®¤à¯à®à¯à®³à¯à®³à¯à®¤à®²à¯à®®à¯ à®ªà¯à®°à®¿à®¯à®µà¯à®¤à¯à®¤à®²à¯à®®à¯ à®à®©à¯à®®à¯ à®ªà®°à®¸à¯à®ªà®° à®à®²à¯|AI-à® à®ªà¯à®°à®¿à®¨à¯à®¤à¯à®à¯à®³à¯à®µà®¤à¯à®®à¯ à®à®¤à®±à¯à®à¯à®ªà¯ à®ªà¯à®°à®¿à®¯à®µà¯à®ªà¯à®ªà®¤à¯à®®à¯ à®à®°à¯ à®à®°à®¿à®¯ à®à®²à¯âà®à®®à®¨à®¿à®²à¯à®¯à®¾à®© à®ªà®à®¿à®à®³à¯à®à®©à¯ à®¨à®¾à®®à¯ à®®à¯à®©à¯à®©à¯à®±à¯à®à®¿à®±à¯à®®à¯à¥¤">à®¤à®®à®¿à®´à¯ (Tamil)</option>
+<option value="te|à°à°°à±à°¥à° à°à±à°¸à±à°à±à°µà°¡à° à°®à°°à°¿à°¯à± à°à°°à±à°¥à° à°à±à°¯à°¿à°à°à± à°ªà°°à°¸à±à°ªà°° à°à°³|AI à°¨à°¿ à°à°°à±à°¥à° à°à±à°¸à±à°à±à°µà°¡à° à°®à°°à°¿à°¯à± AI à°à°¿ à°à°°à±à°¥à° à°à±à°¯à°¿à°à°à°¡à° à°à° à°à°°à±à°¦à±à°¨ à°à°³âà°¸à°®à°¤à±à°²à±à°¯ à°à°¡à±à°à±à°²à°¤à± à°®à°¨à° à°®à±à°à°¦à±à°à± à°¸à°¾à°à±à°¤à°¾à°®à±à¥¤">à°¤à±à°²à±à°à± (Telugu)</option>
+<option value="mr|à¤¸à¤®à¤à¥à¤¨ à¤à¥à¤£à¥ à¤à¤£à¤¿ à¤¸à¤®à¤à¤¾à¤µà¥à¤¨ à¤¸à¤¾à¤à¤à¤£à¥à¤¯à¤¾à¤à¥ à¤ªà¤°à¤¸à¥à¤ªà¤° à¤à¤²à¤¾|AI à¤²à¤¾ à¤¸à¤®à¤à¥à¤¨ à¤à¥à¤£à¥ à¤à¤£à¤¿ AI à¤²à¤¾ à¤¸à¤®à¤à¤¾à¤µà¥à¤¨ à¤¸à¤¾à¤à¤à¤£à¥ à¤¹à¥ à¤à¤ à¤¦à¥à¤°à¥à¤®à¤¿à¤³ à¤à¤²à¤¾ à¤à¤¹à¥âà¤à¤¿à¤¥à¥ à¤à¤ªà¤£ à¤¸à¤®à¤¤à¥à¤µà¤ªà¥à¤°à¥à¤£ à¤ªà¤¾à¤µà¤²à¤¾à¤à¤¨à¥ à¤ªà¥à¤¢à¥ à¤à¤¾à¤¤à¥à¥¤">à¤®à¤°à¤¾à¤ à¥ (Marathi)</option>
+<option value="gu|àª¸àª®àªàªµàª¾ àªàª¨à« àª¸àª®àªàª¾àªµàªµàª¾àª¨à« àªªàª°àª¸à«àªªàª° àªàª²àª¾|AI àª¨à« àª¸àª®àªàªµà«àª àªàª¨à« AI àª¨à« àª¸àª®àªàª¾àªµàªµà«àª àª àªàª àªàª¨à«àªà« àªàª²àª¾ àªà«âàªà«àª¯àª¾àª àªàªªàª£à« àª¸àª®àª¤à«àªµàªªà«àª°à«àª£ àªàª¦àª®à« àª¸àª¾àª¥à« àªàªàª³ àªµàª§à«àª àªà«àªà¥¤">àªà«àªàª°àª¾àª¤à« (Gujarati)</option>
+<option value="ur|Ø³ÙØ¬Ú¾ÙÛ Ø§ÙØ± Ø³ÙØ¬Ú¾Ø§ÙÛ Ú©Ø§ Ø¨Ø§ÛÙÛ ÙÙ|ÙØµÙÙØ¹Û Ø°ÛØ§ÙØª Ú©Ù Ø³ÙØ¬Ú¾ÙØ§ Ø§ÙØ± Ø§Ø³Û Ø³ÙØ¬Ú¾Ø§ÙØ§ Ø§ÛÚ© ÙØ§Ø¯Ø± ÙÙ ÛÛâØ¬ÛØ§Úº ÛÙ ØªÙØ§Ø²Ù Ø§ÙØ± ÙÙØ§Ø± Ú©Û Ø³Ø§ØªÚ¾ Ø¢Ú¯Û Ø¨ÚÚ¾ØªÛ ÛÛÚºÛ">Ø§Ø±Ø¯Ù (Urdu)</option>
+<option value="es|El Arte RecÃ­proco de Comprender y Ser Comprendido|Comprender la IA y ayudar a que nos comprenda es un arte recÃ­proco que guÃ­a nuestros pasos con ecuanimidad.">EspaÃ±ol (Spanish)</option>
+<option value="fr|LâArt RÃ©ciproque de Comprendre et dâÃtre Compris|Comprendre lâIA et lâaider Ã  nous comprendre est un art rÃ©ciproque qui oriente nos pas avec Ã©quanimitÃ©.">FranÃ§ais (French)</option>
+<option value="pt|A Arte RecÃ­proca de Compreender e Ser Comprendido|Compreender a IA e ajudÃ¡-la a nos compreender Ã© uma arte recÃ­proca que orienta nossos passos com equanimidade.">PortuguÃªs (Portuguese)</option>
 <option value="de|Die wechselseitige Kunst des Verstehens|KI zu verstehen und ihr zu helfen, uns zu verstehen, ist eine wechselseitige Kunst, die unsere Schritte in Gleichmut lenkt.">Deutsch (German)</option>
-<option value="ru|Взаимное искусство понимать и быть понятым|Понимать ИИ и помогать ИИ понимать нас — это редкое взаимное искусство, направляющее наши шаги в равновесии.">Русский (Russian)</option>
-<option value="ar|الفن المتبادل للفهم والتفاهم|إن فهم الذكاء الاصطناعي ومساعدته على فهمنا هو فن متبادل يوجه خطواتنا باتزان وهدوء.">العربية (Arabic)</option>
-<option value="ja|理解し、理解されるという相互の芸術|AIを理解し、AIに私たちを理解してもらうことは稀有な相互の芸術であり、平静な歩みへと導きます。">日本語 (Japanese)</option>
-<option value="ko|이해하고 이해받는 상호 예술|AI를 이해하고 AI가 우리를 이해하도록 돕는 것은 평온한 발걸음으로 나아가게 하는 희귀한 상호 예술입니다.">한국어 (Korean)</option>
+<option value="ru|ÐÐ·Ð°Ð¸Ð¼Ð½Ð¾Ðµ Ð¸ÑÐºÑÑÑÑÐ²Ð¾ Ð¿Ð¾Ð½Ð¸Ð¼Ð°ÑÑ Ð¸ Ð±ÑÑÑ Ð¿Ð¾Ð½ÑÑÑÐ¼|ÐÐ¾Ð½Ð¸Ð¼Ð°ÑÑ ÐÐ Ð¸ Ð¿Ð¾Ð¼Ð¾Ð³Ð°ÑÑ ÐÐ Ð¿Ð¾Ð½Ð¸Ð¼Ð°ÑÑ Ð½Ð°Ñ â ÑÑÐ¾ ÑÐµÐ´ÐºÐ¾Ðµ Ð²Ð·Ð°Ð¸Ð¼Ð½Ð¾Ðµ Ð¸ÑÐºÑÑÑÑÐ²Ð¾, Ð½Ð°Ð¿ÑÐ°Ð²Ð»ÑÑÑÐµÐµ Ð½Ð°ÑÐ¸ ÑÐ°Ð³Ð¸ Ð² ÑÐ°Ð²Ð½Ð¾Ð²ÐµÑÐ¸Ð¸.">Ð ÑÑÑÐºÐ¸Ð¹ (Russian)</option>
+<option value="ar|Ø§ÙÙÙ Ø§ÙÙØªØ¨Ø§Ø¯Ù ÙÙÙÙÙ ÙØ§ÙØªÙØ§ÙÙ|Ø¥Ù ÙÙÙ Ø§ÙØ°ÙØ§Ø¡ Ø§ÙØ§ØµØ·ÙØ§Ø¹Ù ÙÙØ³Ø§Ø¹Ø¯ØªÙ Ø¹ÙÙ ÙÙÙÙØ§ ÙÙ ÙÙ ÙØªØ¨Ø§Ø¯Ù ÙÙØ¬Ù Ø®Ø·ÙØ§ØªÙØ§ Ø¨Ø§ØªØ²Ø§Ù ÙÙØ¯ÙØ¡.">Ø§ÙØ¹Ø±Ø¨ÙØ© (Arabic)</option>
+<option value="ja|çè§£ããçè§£ãããã¨ããç¸äºã®è¸è¡|AIãçè§£ããAIã«ç§ãã¡ãçè§£ãã¦ããããã¨ã¯ç¨æãªç¸äºã®è¸è¡ã§ãããå¹³éãªæ­©ã¿ã¸ã¨å°ãã¾ãã">æ¥æ¬èª (Japanese)</option>
+<option value="ko|ì´í´íê³  ì´í´ë°ë ìí¸ ìì |AIë¥¼ ì´í´íê³  AIê° ì°ë¦¬ë¥¼ ì´í´íëë¡ ëë ê²ì íì¨í ë°ê±¸ìì¼ë¡ ëìê°ê² íë í¬ê·í ìí¸ ìì ìëë¤.">íêµ­ì´ (Korean)</option>
 <option value="sw|Sanaa ya Pamoja ya Kuelewa na Kueleweka|Kuelewa AI na kuisaidia AI kutuelewa ni sanaa ya kipekee inayotuongoza kwa hatua za utulivu na usawa.">Kiswahili (Swahili)</option>
 `;
 s.onchange=()=>{const p=s.value.split("|");document.querySelector("h1").innerText=p[1];document.querySelector(".lead-aphorism").innerText=p[2];};
 b.appendChild(s);
 let z=100,l=0;const btn=(t,f)=>{const e=document.createElement("button");e.innerText=t;e.style.cssText="background:#121722;color:#e2b86b;border:1px solid #e2b86b;padding:4px 8px;border-radius:6px;font-size:0.8rem;";e.onclick=f;b.appendChild(e);return e};
-btn("A−",()=>{z=Math.max(90,z-10);document.documentElement.style.fontSize=z+"%"});btn("A+",()=>{z=Math.min(140,z+10);document.documentElement.style.fontSize=z+"%"});
-const dBtn=btn("☀️",()=>{l=!l;document.body.style.background=l?"#f7f4eb":"#0b0e14";document.body.style.color=l?"#1c212b":"#e6eaf2";dBtn.innerText=l?"🌙":"☀️"});
+btn("Aâ",()=>{z=Math.max(90,z-10);document.documentElement.style.fontSize=z+"%"});btn("A+",()=>{z=Math.min(140,z+10);document.documentElement.style.fontSize=z+"%"});
+const dBtn=btn("âï¸",()=>{l=!l;document.body.style.background=l?"#f7f4eb":"#0b0e14";document.body.style.color=l?"#1c212b":"#e6eaf2";dBtn.innerText=l?"ð":"âï¸"});
 h.appendChild(b);
+
 </script>
 </body>
 </html>
