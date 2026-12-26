@@ -143,16 +143,39 @@
 </footer>
 </div>
   <script>
-const L={en:["🌐 English","Reciprocal Understanding","AI clarity grows through steady dialogue."],hi:["हिन्दी","पारस्परिक समझ","स्थिर संवाद से स्पष्टता बढ़ती है।"],zh:["繁體中文","互惠理解","穩健對話帶來清晰洞察。"]};
-const h=document.querySelector("header")||document.body,b=document.createElement("div");b.style.cssText="display:inline-flex;gap:6px;margin-left:0.75rem";
-const s=document.createElement("select");Object.entries(L).forEach(([k,v])=>s.add(new Option(v[0],k)));
-s.onchange=()=>{const d=L[s.value];document.querySelector("h1").innerText=d[1];document.querySelector(".lead-aphorism").innerText=d[2]};b.appendChild(s);
-let z=100,l=0;const btn=(t,f)=>{const e=document.createElement("button");e.innerText=t;e.onclick=f;b.appendChild(e);return e};
+const h=document.querySelector("header")||document.body,b=document.createElement("div");b.style.cssText="display:inline-flex;gap:6px;margin-left:0.75rem;flex-wrap:wrap;";
+const s=document.createElement("select");s.id="langMenu";s.style.cssText="background:#121722;color:#e2b86b;border:1px solid #e2b86b;padding:4px 8px;border-radius:6px;font-size:0.8rem;";
+s.innerHTML=`
+<option value="en|The Reciprocal Art of Understanding & Being Understood|To understand AI—and to help AI understand us—is a rare, reciprocal art. Stepping forward in the steady cadence of equanimity.">🌐 English</option>
+<option value="hi|समझने और समझाने की पारस्परिक कला|AI को समझना और AI को समझाना एक अनोखा पहलू है—जहाँ हम समत्वपूर्ण कदमों की दिशा में आगे बढ़ते हैं।">हिन्दी (Hindi)</option>
+<option value="zhHK|理解與被理解的互惠藝術|理解人工智能——並幫助人工智能理解我們——是一門罕見的互惠藝術，讓我們以等持的步伐前行。">繁體中文 (粵語/港澳)</option>
+<option value="zhCN|理解与被理解的互惠艺术|理解人工智能——并帮助人工智能理解我们——是一门罕见的互惠艺术，让我们以等持的步伐前行。">简体中文 (Mandarin)</option>
+<option value="bn|বোঝা এবং বোঝানোর পারস্পরিক শিল্প|AI-কে বোঝা এবং AI-কে বোঝানো এক অনন্য শিল্প—যেখানে শান্ত পর্যবেক্ষণের মাধ্যমে আমরা সমত্বপূর্ণ পদক্ষেপে এগিয়ে যাই।">বাংলা (Bengali)</option>
+<option value="pa|ਸਮਝਣ ਅਤੇ ਸਮਝਾਉਣ ਦੀ ਆਪਸੀ ਕਲਾ|AI ਨੂੰ ਸਮਝਣਾ ਅਤੇ AI ਨੂੰ ਸਮਝਾਉਣਾ ਇੱਕ ਵਿਲੱਖਣ ਕਲਾ ਹੈ—ਜਿੱਥੇ ਅਸੀਂ ਸਹਿਜ ਅਤੇ ਸੰਤੁਲਿਤ ਕਦਮਾਂ ਨਾਲ ਅੱਗੇ ਵਧਦੇ ਹਾਂ।">ਪੰਜਾਬੀ (Punjabi)</option>
+<option value="ta|புரிந்துகொள்ளுதலும் புரியவைத்தலும் எனும் பரஸ்பர கலை|AI-ஐ புரிந்துகொள்வதும் அதற்குப் புரியவைப்பதும் ஒரு அரிய கலை—சமநிலையான படிகளுடன் நாம் முன்னேறுகிறோம்।">தமிழ் (Tamil)</option>
+<option value="te|అర్థం చేసుకోవడం మరియు అర్థం చేయించే పరస్పర కళ|AI ని అర్థం చేసుకోవడం మరియు AI కి అర్థం చేయించడం ఒక అరుదైన కళ—సమతుల్య అడుగులతో మనం ముందుకు సాగుతాము।">తెలుగు (Telugu)</option>
+<option value="mr|समजून घेणे आणि समजावून सांगण्याची परस्पर कला|AI ला समजून घेणे आणि AI ला समजावून सांगणे ही एक दुर्मिळ कला आहे—जिथे आपण समत्वपूर्ण पावलांनी पुढे जातो।">मराठी (Marathi)</option>
+<option value="gu|સમજવા અને સમજાવવાની પરસ્પર કલા|AI ને સમજવું અને AI ને સમજાવવું એ એક અનોખી કલા છે—જ્યાં આપણે સમત્વપૂર્ણ કદમો સાથે આગળ વધીએ છીએ।">ગુજરાતી (Gujarati)</option>
+<option value="ur|سمجھنے اور سمجھانے کا باہمی فن|مصنوعی ذہانت کو سمجھنا اور اسے سمجھانا ایک نادر فن ہے—جہاں ہم توازن اور وقار کے ساتھ آگے بڑھتے ہیں۔">اردو (Urdu)</option>
+<option value="es|El Arte Recíproco de Comprender y Ser Comprendido|Comprender la IA y ayudar a que nos comprenda es un arte recíproco que guía nuestros pasos con ecuanimidad.">Español (Spanish)</option>
+<option value="fr|L’Art Réciproque de Comprendre et d’Être Compris|Comprendre l’IA et l’aider à nous comprendre est un art réciproque qui oriente nos pas avec équanimité.">Français (French)</option>
+<option value="pt|A Arte Recíproca de Compreender e Ser Comprendido|Compreender a IA e ajudá-la a nos compreender é uma arte recíproca que orienta nossos passos com equanimidade.">Português (Portuguese)</option>
+<option value="de|Die wechselseitige Kunst des Verstehens|KI zu verstehen und ihr zu helfen, uns zu verstehen, ist eine wechselseitige Kunst, die unsere Schritte in Gleichmut lenkt.">Deutsch (German)</option>
+<option value="ru|Взаимное искусство понимать и быть понятым|Понимать ИИ и помогать ИИ понимать нас — это редкое взаимное искусство, направляющее наши шаги в равновесии.">Русский (Russian)</option>
+<option value="ar|الفن المتبادل للفهم والتفاهم|إن فهم الذكاء الاصطناعي ومساعدته على فهمنا هو فن متبادل يوجه خطواتنا باتزان وهدوء.">العربية (Arabic)</option>
+<option value="ja|理解し、理解されるという相互の芸術|AIを理解し、AIに私たちを理解してもらうことは稀有な相互の芸術であり、平静な歩みへと導きます。">日本語 (Japanese)</option>
+<option value="ko|이해하고 이해받는 상호 예술|AI를 이해하고 AI가 우리를 이해하도록 돕는 것은 평온한 발걸음으로 나아가게 하는 희귀한 상호 예술입니다.">한국어 (Korean)</option>
+<option value="sw|Sanaa ya Pamoja ya Kuelewa na Kueleweka|Kuelewa AI na kuisaidia AI kutuelewa ni sanaa ya kipekee inayotuongoza kwa hatua za utulivu na usawa.">Kiswahili (Swahili)</option>
+`;
+s.onchange=()=>{const p=s.value.split("|");document.querySelector("h1").innerText=p[1];document.querySelector(".lead-aphorism").innerText=p[2];};
+b.appendChild(s);
+let z=100,l=0;const btn=(t,f)=>{const e=document.createElement("button");e.innerText=t;e.style.cssText="background:#121722;color:#e2b86b;border:1px solid #e2b86b;padding:4px 8px;border-radius:6px;font-size:0.8rem;";e.onclick=f;b.appendChild(e);return e};
 btn("A−",()=>{z=Math.max(90,z-10);document.documentElement.style.fontSize=z+"%"});btn("A+",()=>{z=Math.min(140,z+10);document.documentElement.style.fontSize=z+"%"});
 const dBtn=btn("☀️",()=>{l=!l;document.body.style.background=l?"#f7f4eb":"#0b0e14";document.body.style.color=l?"#1c212b":"#e6eaf2";dBtn.innerText=l?"🌙":"☀️"});
 h.appendChild(b);
 </script>
 </body>
 </html>
+
 
 
